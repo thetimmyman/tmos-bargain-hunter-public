@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Hardware catalog</h1>
+<form class="toolbar" method="get">
+  <input name="q" value="{{ q }}" placeholder="SKU, family or model" style="max-width:260px">
+  <select name="min_cores" onchange="this.form.submit()">{% for n in [0, 4, 6, 8, 12] %}<option value="{{ n }}" {{ 'selected' if min_cores == n }}>{{ n ~ '+ cores' if n else 'any cores' }}</option>{% endfor %}</select>
+  <button>Filter</button>
+  <span class="muted small">{{ cpus|length }} CPUs · {{ models|length }} models</span>
+</form>
+<p class="small muted">The catalog is what turns a listing's CPU name into a verified core count. Entries marked <span class="prov verified">verified</span>
+  were checked against the linked manufacturer specifications; any approved source exception appears in the entry notes. Anything else is treated as inferred by the evaluator.</p>
+
+<div class="panel">
+  <h2 style="margin-top:0">Laptop models</h2>
+  <div class="tablewrap" tabindex="0"><table>
+    <tr><th>Model</th><th>CPU options</th><th>Slots</th><th>Max RAM</th><th>Ethernet</th><th>Notes</th><th></th></tr>
+    {% for m in models %}
+    <tr><td>{{ m.model }}</td><td class="small">{{ m.cpu_options|join(', ') }}</td>
+      <td>{{ m.memory_slots if m.memory_slots is not none else '?' }}{% if m.soldered_memory_gb %} + {{ m.soldered_label }}{% endif %}</td>
+      <td>{{ (m.max_memory_gb ~ ' GB') if m.max_memory_gb else '?' }} {{ m.memory_type }}</td><td>{{ m.ethernet or '?' }}</td>
+      <td class="small muted">{{ m.note }}{% if m.cooling_note %} {{ m.cooling_note }}{% endif %}</td>
+      <td><span class="prov {{ 'verified' if m.verified else 'unknown' }}">{{ m.verification }}</span>{% if m.source_url %} <a class="small" href="{{ m.source_url }}" target="_blank" rel="noopener">source</a>{% endif %}</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">CPUs</h2>
+  <div class="tablewrap" tabindex="0"><table>
+    <tr><th>SKU</th><th>Cores / threads</th><th>Family</th><th>Arch</th><th>TDP</th><th>Memory</th><th></th></tr>
+    {% for c in cpus %}
+    <tr><td>{{ c.sku }}</td><td>{{ c.cores }}{% if c.p_cores %} ({{ c.p_cores }}P+{{ c.e_cores }}E){% endif %} / {{ c.threads }}</td>
+      <td class="small">{{ c.family }} {{ c.generation }}</td><td class="small">{{ c.architecture }}</td>
+      <td>{{ (c.tdp_w|int ~ ' W') if c.tdp_w else '' }}</td><td class="small">{{ c.memory_types|join(', ') }}</td>
+      <td><span class="prov {{ 'verified' if c.verification == 'verified' else 'unknown' }}">{{ c.verification }}</span>{% if c.source_url %} <a class="small" href="{{ c.source_url }}" target="_blank" rel="noopener">source</a>{% endif %}</td></tr>
+    {% endfor %}
+  </table></div>
+</div>
+
+<details class="panel"><summary><b>Damage vocabulary</b></summary>
+  <div class="tablewrap" tabindex="0"><table><tr><th>Key</th><th>Label</th><th>Severity</th></tr>
+  {% for k, v in defects.items() %}<tr><td><code>{{ k }}</code></td><td>{{ v[0] }}</td><td>{{ v[1] }}</td></tr>{% endfor %}</table></div>
+</details>
+{% endblock %}

@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+{% macro reqfield(f) %}
+  {% set v = req.get(f.key) %}
+  <div class="field">
+    <label for="req-{{ f.key }}">{{ f.label }}{% if f.help %} <span class="help">{{ f.help }}</span>{% endif %}</label>
+    {% if f.type == 'multiselect' %}
+      <div class="checks" id="req-{{ f.key }}" role="group">{% for o in f.options %}<label><input type="checkbox" name="req.{{ f.key }}" value="{{ o.value }}" {{ 'checked' if v and o.value in v }}> {{ o.label }}</label>{% endfor %}</div>
+    {% elif f.type == 'select' %}
+      <select id="req-{{ f.key }}" name="req.{{ f.key }}">{% for o in f.options %}<option value="{{ o.value }}" {{ 'selected' if v == o.value }}>{{ o.label }}</option>{% endfor %}</select>
+    {% elif f.type == 'bool' %}
+      <input type="checkbox" id="req-{{ f.key }}" name="req.{{ f.key }}" {{ 'checked' if v }}>
+    {% else %}
+      <input id="req-{{ f.key }}" name="req.{{ f.key }}" inputmode="{{ 'numeric' if f.type in ('int', 'number') else 'text' }}" value="{{ v if v is not none else '' }}">
+    {% endif %}
+  </div>
+{% endmacro %}
+{% block body %}
+<h1>{{ 'Edit search' if s.id else 'New search' }}</h1>
+<form method="post" action="/searches/save">
+  <input type="hidden" name="id" value="{{ s.id or '' }}">
+  <input type="hidden" name="evaluator" value="{{ ev.name }}">
+  <div class="panel">
+    <div class="grid2">
+      <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" required value="{{ s.name }}"></div>
+      <div class="field"><label for="f-enabled">Enabled</label><input id="f-enabled" type="checkbox" name="enabled" {{ 'checked' if s.enabled }}></div>
+    </div>
+    <div class="field"><label for="f-description">Description</label><input id="f-description" name="description" value="{{ s.description }}"></div>
+    <div class="grid2">
+      <div class="field"><label for="f-keywords">Keywords <span class="help">max 100 chars; (a, b) means a OR b</span></label><input id="f-keywords" name="keywords" required maxlength="100" value="{{ s.keywords }}"></div>
+      <div class="field"><label for="f-exclude_keywords">Exclude if title contains <span class="help">comma-separated</span></label><input id="f-exclude_keywords" name="exclude_keywords" value="{{ s.exclude_keywords|join(', ') }}"></div>
+      <div class="field"><label for="f-max_delivered_price">Maximum delivered price ($, before tax)</label><input id="f-max_delivered_price" name="max_delivered_price" inputmode="decimal" value="{{ s.max_delivered_price or '' }}"></div>
+      <div class="field"><label for="f-source">Marketplace</label><select id="f-source" name="source"><option value="ebay">eBay (Browse API)</option></select></div>
+    </div>
+    <div class="field"><label>Listing types</label>
+      <div class="checks">{% for v, lbl in listing_types %}<label><input type="checkbox" name="listing_types" value="{{ v }}" {{ 'checked' if v in s.listing_types }}> {{ lbl }}</label>{% endfor %}</div></div>
+    <div class="grid2">
+      <div class="field"><label for="f-poll_interval_s">Poll every (seconds) <span class="help">≥ 60; stretched automatically if the daily API budget is short</span></label><input id="f-poll_interval_s" name="poll_interval_s" inputmode="numeric" value="{{ s.poll_interval_s }}"></div>
+      <div class="field"><label for="f-priority">Priority</label><select id="f-priority" name="priority">{% for p, lbl in [(1, '1 — high'), (2, '2 — normal'), (3, '3 — low')] %}<option value="{{ p }}" {{ 'selected' if s.priority == p }}>{{ lbl }}</option>{% endfor %}</select></div>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h2 style="margin-top:0">{{ ev.label }} requirements</h2>
+    {% for f in fields if not f.advanced %}{{ reqfield(f) }}{% endfor %}
+    <details><summary>More requirements</summary>
+      {% for f in fields if f.advanced %}{{ reqfield(f) }}{% endfor %}
+    </details>
+  </div>
+
+  <div class="panel">
+    <h2 style="margin-top:0">Alerts</h2>
+    <div class="field"><label>Send to</label>
+      {% if not channels %}<p class="small muted">No channels yet — add one in <a href="/settings">Settings</a>. Matches still appear in the dashboard.</p>{% endif %}
+      <div class="checks">{% for c in channels %}<label><input type="checkbox" name="notify_channel_ids" value="{{ c.id }}" {{ 'checked' if c.id in s.notify_channel_ids }}> {{ c.name }}{% if not c.enabled %} (disabled){% endif %}</label>{% endfor %}</div></div>
+    <div class="grid2">
+      <div class="field"><label for="f-notify_min_tier">Alert from tier</label><select id="f-notify_min_tier" name="notify_min_tier">{% for t, lbl in [('exceptional', 'Exceptional only'), ('strong', 'Strong and above'), ('review', 'Everything incl. review'), ('none', 'Dashboard only')] %}<option value="{{ t }}" {{ 'selected' if s.notify_min_tier == t }}>{{ lbl }}</option>{% endfor %}</select></div>
+      <div class="field"><label for="f-notify_min_score">Minimum score</label><input id="f-notify_min_score" name="notify_min_score" inputmode="numeric" value="{{ s.notify_min_score }}"></div>
+      <div class="field"><label for="f-price_drop_alert_pct">Re-alert on price drop of (%)</label><input id="f-price_drop_alert_pct" name="price_drop_alert_pct" inputmode="decimal" value="{{ s.price_drop_alert_pct }}"></div>
+    </div>
+  </div>
+
+  <details class="panel"><summary>Advanced</summary>
+    <div class="grid2">
+      <div class="field"><label for="f-category_ids">eBay category ID <span class="help">one only; 177 = PC Laptops &amp; Netbooks</span></label><input id="f-category_ids" name="category_ids" value="{{ s.category_ids|join(',') }}"></div>
+      <div class="field"><label for="f-item_location_country">Item location country</label><input id="f-item_location_country" name="item_location_country" maxlength="2" value="{{ s.item_location_country or '' }}"></div>
+      <div class="field"><label for="f-seller_min_feedback_pct">Seller min feedback %</label><input id="f-seller_min_feedback_pct" name="seller_min_feedback_pct" inputmode="decimal" value="{{ s.seller_min_feedback_pct or '' }}"></div>
+      <div class="field"><label for="f-seller_min_feedback_score">Seller min feedback score</label><input id="f-seller_min_feedback_score" name="seller_min_feedback_score" inputmode="numeric" value="{{ s.seller_min_feedback_score or '' }}"></div>
+      <div class="field"><label for="f-seller_exclude">Excluded sellers <span class="help">comma-separated usernames</span></label><input id="f-seller_exclude" name="seller_exclude" value="{{ s.seller_exclude|join(', ') }}"></div>
+      <div class="field"><label for="f-expires_at">Expires at <span class="help">auto-disables</span></label><input id="f-expires_at" type="datetime-local" name="expires_at" value="{{ s.expires_at.strftime('%Y-%m-%dT%H:%M') if s.expires_at else '' }}"></div>
+      <div class="field"><label for="f-pause_after_matches">Pause after N matches</label><input id="f-pause_after_matches" name="pause_after_matches" inputmode="numeric" value="{{ s.pause_after_matches or '' }}"></div>
+    </div>
+    <div class="field"><label>Conditions <span class="help">none ticked = any</span></label>
+      <div class="checks">{% for v, lbl in conditions %}<label><input type="checkbox" name="condition_ids" value="{{ v }}" {{ 'checked' if v in s.condition_ids }}> {{ lbl }}</label>{% endfor %}</div></div>
+    <div class="field"><label><input type="checkbox" name="use_json"> Use raw requirements JSON instead of the form above</label>
+      <textarea name="requirements_json">{{ req_json }}</textarea></div>
+  </details>
+
+  <div class="row"><button class="primary">Save</button><a class="btn" href="/searches">Cancel</a>
+    <span class="muted small">Saved changes apply on the worker's next cycle — no restart.</span></div>
+</form>
+{% endblock %}

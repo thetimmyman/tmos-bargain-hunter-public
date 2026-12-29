@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block body %}
+<div class="row"><h1>Saved searches</h1><span class="spacer"></span>
+  <a class="btn primary" href="/searches/new?evaluator=hardware">New hardware search</a>
+  <a class="btn" href="/searches/new?evaluator=generic">New generic search</a></div>
+{% for s in rows %}
+<div class="panel">
+  <div class="row">
+    <a href="/searches/{{ s.id }}"><b>{{ s.name }}</b></a>
+    {% if not s.enabled %}<span class="chip">{{ 'paused: ' ~ s.paused_reason if s.paused_reason else 'disabled' }}</span>{% endif %}
+    <span class="chip">P{{ s.priority }}</span><span class="chip">every {{ (s.poll_interval_s / 60)|round(1) }} min</span>
+    <span class="chip">{{ s.evaluator }}</span>
+    <span class="spacer"></span>
+    <form class="inline" method="post" action="/searches/{{ s.id }}/toggle"><button>{{ 'Disable' if s.enabled else 'Enable' }}</button></form>
+    <form class="inline" method="post" action="/searches/{{ s.id }}/run"><button>Run now</button></form>
+    <form class="inline" method="post" action="/searches/{{ s.id }}/clone"><button>Clone</button></form>
+    <form class="inline" method="post" action="/searches/{{ s.id }}/delete" onsubmit="return confirm('Delete {{ s.name }} and its match history?')"><button class="danger">Delete</button></form>
+  </div>
+  <div class="small muted" style="margin-top:6px">
+    “{{ s.keywords }}”{% if s.category_ids %} · category {{ s.category_ids|join(',') }}{% endif %}
+    {% if s.max_delivered_price %} · ≤ {{ s.max_delivered_price|money }} delivered{% endif %}
+    · {{ s.n_match }} matches · {{ s.n_review }} in review
+    · last ok {{ s.last_success_at|ago }} · next {{ s.next_run_at|ago }}
+  </div>
+  {% if s.last_error %}<div class="small" style="color:var(--exc)">{{ s.last_error }}</div>{% endif %}
+</div>
+{% endfor %}
+{% endblock %}

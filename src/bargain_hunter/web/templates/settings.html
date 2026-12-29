@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Settings</h1>
+{% if saved %}<div class="notice ok">Saved {{ saved }}. The worker picks it up on its next cycle.</div>{% endif %}
+{% if error %}<div class="notice warn">{{ error }}</div>{% endif %}
+
+<div class="panel">
+  <h2 style="margin-top:0">Credentials</h2>
+  <div class="kv">
+    <div>eBay keyset</div><div>{{ 'configured' if creds.ebay else 'missing — set EBAY_CLIENT_ID and EBAY_CLIENT_SECRET in the env file' }} ({{ creds.ebay_env }})</div>
+    <div>Buyer ZIP for shipping</div><div>{{ 'set' if creds.buyer_postal else 'not set — calculated shipping will often be unknown' }}</div>
+  </div>
+  <p class="small muted">Secrets live in the environment file only; they are never stored in the database or shown here.</p>
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">Notification channels</h2>
+  <div class="tablewrap" tabindex="0"><table>
+  {% for c in channels %}
+    <tr><td colspan="3">
+      <form class="row" method="post" action="/channels/save">
+        <input type="hidden" name="id" value="{{ c.id }}">
+        <input name="name" value="{{ c.name }}" style="max-width:160px">
+        <input name="url" value="{{ c.url }}" style="flex:1">
+        <label class="small"><input type="checkbox" name="enabled" {{ 'checked' if c.enabled }}> on</label>
+        <button>Save</button>
+        <button formaction="/channels/{{ c.id }}/test">Test</button>
+        <button class="danger" formaction="/channels/{{ c.id }}/delete" onclick="return confirm('Delete channel?')">Delete</button>
+      </form>
+    </td></tr>
+  {% endfor %}
+  </table></div>
+  <form class="row" method="post" action="/channels/save" style="margin-top:8px">
+    <input name="name" placeholder="name" style="max-width:160px" required>
+    <input name="url" placeholder="ntfy://host/topic, discord://…, or env:VAR_NAME" style="flex:1" required>
+    <input type="hidden" name="enabled" value="on">
+    <button class="primary">Add</button>
+  </form>
+  <p class="small muted">Any <a href="https://github.com/caronc/apprise/wiki" target="_blank" rel="noopener">Apprise URL</a>.
+    <code>ntfy+http://host:port/topic</code> is sent directly with a tap-to-open link and priority.
+    Use <code>env:NAME</code> to keep a webhook secret in the env file instead of the database.</p>
+</div>
+
+{% for key, value in sections.items() %}
+<details class="panel" {{ 'open' if saved == key or (error and error.startswith(key)) }}>
+  <summary><b>{{ key }}</b></summary>
+  <form method="post" action="/settings/{{ key }}">
+    <textarea name="value" spellcheck="false">{{ value }}</textarea>
+    <div class="row"><button class="primary">Save {{ key }}</button>
+      <button formaction="/settings/{{ key }}/reset" onclick="return confirm('Reset {{ key }} to defaults?')">Reset to defaults</button></div>
+  </form>
+</details>
+{% endfor %}
+<p class="small muted">Sections are merged over built-in defaults, so you only need to keep the keys you change.
+  Scoring weights are normalised; tier thresholds are on the 0–100 score.</p>
+{% endblock %}

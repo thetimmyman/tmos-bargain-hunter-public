@@ -1,0 +1,4425 @@
+# Seed CPU catalog. Generated 2026-10-08/09.
+# verification: verified  => every spec field (cores, threads, clocks, TDP, memory, igpu, launch year) was read from the manufacturer page named in source_url.
+#   Catalog labels (aliases, family, generation, segment) are not from the source. Fields the source does not state are null, and `note` lists any value taken
+#   from outside the source (e.g. architecture name when the page gives only a codename).
+# ctdp_w: configurable TDP range as stated by the vendor page (extra field). tdp_w is the vendor's default/nominal TDP and is null when the page states none.
+# AMD sources are AMD's per-processor driver/downloads pages (amd.com/en/support/downloads/...), which embed AMD's product specification table.
+# Intel sources are Intel product (ARK) specification pages on intel.com.
+- sku: AMD Ryzen 5 3500U
+  vendor: AMD
+  aliases:
+  - 3500U
+  - R5 3500U
+  - Ryzen 5 3500U
+  - AMD Ryzen 5 3500U
+  - Ryzen 5-3500U
+  family: Ryzen 5
+  generation: Ryzen 3000 (Picasso)
+  architecture: Zen+
+  launch_year: 2019
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.1
+  boost_ghz: 3.7
+  tdp_w: 15
+  ctdp_w: 12-35 W
+  memory_types: []
+  max_memory_gb: null
+  igpu: Radeon Vega 8 Graphics
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-5-3500u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '4-core part (negative example for 6/8-core searches). Source: default TDP 15 W, cTDP 12-35 W. Architecture ''Zen+'' is not stated on the source page (page gives codename Picasso); taken from general
+    knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source page lists no memory type (memory_types empty). Source is AMD''s driver/downloads page for
+    this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 3700U
+  vendor: AMD
+  aliases:
+  - 3700U
+  - R7 3700U
+  - Ryzen 7 3700U
+  - AMD Ryzen 7 3700U
+  - Ryzen 7-3700U
+  family: Ryzen 7
+  generation: Ryzen 3000 (Picasso)
+  architecture: Zen+
+  launch_year: 2019
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: 12-35 W
+  memory_types:
+  - DDR4
+  max_memory_gb: null
+  igpu: Radeon RX Vega 10 Graphics
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-3000-series/amd-ryzen-7-3700u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '4-core part (negative example for 6/8-core searches). Source: default TDP 15 W, cTDP 12-35 W. Architecture ''Zen+'' is not stated on the source page (page gives codename Picasso); taken from general
+    knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source lists memory type as ''DDR4'' with no speed. Source is AMD''s driver/downloads page for
+    this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 4500U
+  vendor: AMD
+  aliases:
+  - 4500U
+  - R5 4500U
+  - Ryzen 5 4500U
+  - AMD Ryzen 5 4500U
+  - Ryzen 5-4500U
+  family: Ryzen 5
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 6
+  threads: 6
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4500u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '6 cores / 6 threads (no SMT) per source. Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge,
+    not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 4600U
+  vendor: AMD
+  aliases:
+  - 4600U
+  - R5 4600U
+  - Ryzen 5 4600U
+  - AMD Ryzen 5 4600U
+  - Ryzen 5-4600U
+  family: Ryzen 5
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.1
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4600u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 7 4700U
+  vendor: AMD
+  aliases:
+  - 4700U
+  - R7 4700U
+  - Ryzen 7 4700U
+  - AMD Ryzen 7 4700U
+  - Ryzen 7-4700U
+  family: Ryzen 7
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 8
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.1
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4700u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '8 cores / 8 threads (no SMT) per source. Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge,
+    not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 4800U
+  vendor: AMD
+  aliases:
+  - 4800U
+  - R7 4800U
+  - Ryzen 7 4800U
+  - AMD Ryzen 7 4800U
+  - Ryzen 7-4800U
+  family: Ryzen 7
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.8
+  boost_ghz: 4.2
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4800u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 5 4600H
+  vendor: AMD
+  aliases:
+  - 4600H
+  - R5 4600H
+  - Ryzen 5 4600H
+  - AMD Ryzen 5 4600H
+  - Ryzen 5-4600H
+  family: Ryzen 5
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.0
+  boost_ghz: 4.0
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-5-4600h.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 7 4800H
+  vendor: AMD
+  aliases:
+  - 4800H
+  - R7 4800H
+  - Ryzen 7 4800H
+  - AMD Ryzen 7 4800H
+  - Ryzen 7-4800H
+  family: Ryzen 7
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.2
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4800h.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 5 5500U
+  vendor: AMD
+  aliases:
+  - 5500U
+  - R5 5500U
+  - Ryzen 5 5500U
+  - AMD Ryzen 5 5500U
+  - Ryzen 5-5500U
+  family: Ryzen 5
+  generation: Ryzen 5000 (Lucienne)
+  architecture: Zen 2
+  launch_year: 2021
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.1
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5500u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Lucienne); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 5 5600U
+  vendor: AMD
+  aliases:
+  - 5600U
+  - R5 5600U
+  - Ryzen 5 5600U
+  - AMD Ryzen 5 5600U
+  - Ryzen 5-5600U
+  family: Ryzen 5
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.2
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5600u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product
+    specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 5700U
+  vendor: AMD
+  aliases:
+  - 5700U
+  - R7 5700U
+  - Ryzen 7 5700U
+  - AMD Ryzen 7 5700U
+  - Ryzen 7-5700U
+  family: Ryzen 7
+  generation: Ryzen 5000 (Lucienne)
+  architecture: Zen 2
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.8
+  boost_ghz: 4.3
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5700u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Lucienne); taken from general knowledge, not from the source. Source page does
+    not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 7 5800U
+  vendor: AMD
+  aliases:
+  - 5800U
+  - R7 5800U
+  - Ryzen 7 5800U
+  - AMD Ryzen 7 5800U
+  - Ryzen 7-5800U
+  family: Ryzen 7
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.9
+  boost_ghz: 4.4
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5800u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 15 W, cTDP 10-25 W. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product
+    specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 5625U
+  vendor: AMD
+  aliases:
+  - 5625U
+  - R5 5625U
+  - Ryzen 5 5625U
+  - AMD Ryzen 5 5625U
+  - Ryzen 5-5625U
+  family: Ryzen 5
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.3
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-5-5625u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 5825U
+  vendor: AMD
+  aliases:
+  - 5825U
+  - R7 5825U
+  - Ryzen 7 5825U
+  - AMD Ryzen 7 5825U
+  - Ryzen 7-5825U
+  family: Ryzen 7
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5825u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 6600U
+  vendor: AMD
+  aliases:
+  - 6600U
+  - R5 6600U
+  - Ryzen 5 6600U
+  - AMD Ryzen 5 6600U
+  - Ryzen 5-6600U
+  family: Ryzen 5
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: 2022
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.5
+  tdp_w: null
+  ctdp_w: 15-28 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 660M (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-5-6600u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-28 W); no default TDP is stated, so tdp_w is null. Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 6800U
+  vendor: AMD
+  aliases:
+  - 6800U
+  - R7 6800U
+  - Ryzen 7 6800U
+  - AMD Ryzen 7 6800U
+  - Ryzen 7-6800U
+  family: Ryzen 7
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: 2022
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.7
+  tdp_w: null
+  ctdp_w: 15-28 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-7-6800u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-28 W); no default TDP is stated, so tdp_w is null. Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 7530U
+  vendor: AMD
+  aliases:
+  - 7530U
+  - R5 7530U
+  - Ryzen 5 7530U
+  - AMD Ryzen 5 7530U
+  - Ryzen 5-7530U
+  family: Ryzen 5
+  generation: Ryzen 7030 (Barcelo-R)
+  architecture: Zen 3
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7530u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 7730U
+  vendor: AMD
+  aliases:
+  - 7730U
+  - R7 7730U
+  - Ryzen 7 7730U
+  - AMD Ryzen 7 7730U
+  - Ryzen 7-7730U
+  family: Ryzen 7
+  generation: Ryzen 7030 (Barcelo-R)
+  architecture: Zen 3
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7730u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 7535U
+  vendor: AMD
+  aliases:
+  - 7535U
+  - R5 7535U
+  - Ryzen 5 7535U
+  - AMD Ryzen 5 7535U
+  - Ryzen 5-7535U
+  family: Ryzen 5
+  generation: Ryzen 7035 (Rembrandt-R)
+  architecture: Zen 3+
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.55
+  tdp_w: 28
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 660M (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7535u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 28 W, cTDP 15-30 W. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this processor, which
+    embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 7735U
+  vendor: AMD
+  aliases:
+  - 7735U
+  - R7 7735U
+  - Ryzen 7 7735U
+  - AMD Ryzen 7 7735U
+  - Ryzen 7-7735U
+  family: Ryzen 7
+  generation: Ryzen 7035 (Rembrandt-R)
+  architecture: Zen 3+
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.75
+  tdp_w: 28
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7735u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 28 W, cTDP 15-30 W. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this processor, which
+    embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 7540U
+  vendor: AMD
+  aliases:
+  - 7540U
+  - R5 7540U
+  - Ryzen 5 7540U
+  - AMD Ryzen 5 7540U
+  - Ryzen 5-7540U
+  family: Ryzen 5
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.9
+  tdp_w: 28
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 740M (4 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7540u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 28 W, cTDP 15-30 W. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform
+    maximums). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 7640U
+  vendor: AMD
+  aliases:
+  - 7640U
+  - R5 7640U
+  - Ryzen 5 7640U
+  - AMD Ryzen 5 7640U
+  - Ryzen 5-7640U
+  family: Ryzen 5
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.5
+  boost_ghz: 4.9
+  tdp_w: 28
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 760M (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7640u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 28 W, cTDP 15-30 W. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform
+    maximums). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 7840U
+  vendor: AMD
+  aliases:
+  - 7840U
+  - R7 7840U
+  - Ryzen 7 7840U
+  - AMD Ryzen 7 7840U
+  - Ryzen 7-7840U
+  family: Ryzen 7
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 5.1
+  tdp_w: 28
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7840u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: default TDP 28 W, cTDP 15-30 W. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform
+    maximums). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 5 PRO 4650U
+  vendor: AMD
+  aliases:
+  - 4650U
+  - PRO 4650U
+  - Pro 4650U
+  - R5 PRO 4650U
+  - R5 Pro 4650U
+  - Ryzen 5 PRO 4650U
+  - Ryzen 5 Pro 4650U
+  - AMD Ryzen 5 PRO 4650U
+  - Ryzen 5 4650U
+  - R5 4650U
+  family: Ryzen 5 PRO
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.1
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-4000-series/amd-ryzen-5-pro-4650u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Architecture 'Zen 2' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb
+    null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 4750U
+  vendor: AMD
+  aliases:
+  - 4750U
+  - PRO 4750U
+  - Pro 4750U
+  - R7 PRO 4750U
+  - R7 Pro 4750U
+  - Ryzen 7 PRO 4750U
+  - Ryzen 7 Pro 4750U
+  - AMD Ryzen 7 PRO 4750U
+  - Ryzen 7 4750U
+  - R7 4750U
+  family: Ryzen 7 PRO
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.7
+  boost_ghz: 4.1
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-4000-series/amd-ryzen-7-pro-4750u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Architecture 'Zen 2' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb
+    null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 5650U
+  vendor: AMD
+  aliases:
+  - 5650U
+  - PRO 5650U
+  - Pro 5650U
+  - R5 PRO 5650U
+  - R5 Pro 5650U
+  - Ryzen 5 PRO 5650U
+  - Ryzen 5 Pro 5650U
+  - AMD Ryzen 5 PRO 5650U
+  - Ryzen 5 5650U
+  - R5 5650U
+  family: Ryzen 5 PRO
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.2
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-5-pro-5650u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Architecture 'Zen 3' is not stated on the source page (page gives codename Cezanne); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb
+    null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 5850U
+  vendor: AMD
+  aliases:
+  - 5850U
+  - PRO 5850U
+  - Pro 5850U
+  - R7 PRO 5850U
+  - R7 Pro 5850U
+  - Ryzen 7 PRO 5850U
+  - Ryzen 7 Pro 5850U
+  - AMD Ryzen 7 PRO 5850U
+  - Ryzen 7 5850U
+  - R7 5850U
+  family: Ryzen 7 PRO
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.9
+  boost_ghz: 4.4
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-7-pro-5850u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Architecture 'Zen 3' is not stated on the source page (page gives codename Cezanne); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb
+    null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 5675U
+  vendor: AMD
+  aliases:
+  - 5675U
+  - PRO 5675U
+  - Pro 5675U
+  - R5 PRO 5675U
+  - R5 Pro 5675U
+  - Ryzen 5 PRO 5675U
+  - Ryzen 5 Pro 5675U
+  - AMD Ryzen 5 PRO 5675U
+  - Ryzen 5 5675U
+  - R5 5675U
+  family: Ryzen 5 PRO
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.3
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-5-pro-5675u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 5875U
+  vendor: AMD
+  aliases:
+  - 5875U
+  - PRO 5875U
+  - Pro 5875U
+  - R7 PRO 5875U
+  - R7 Pro 5875U
+  - Ryzen 7 PRO 5875U
+  - Ryzen 7 Pro 5875U
+  - AMD Ryzen 7 PRO 5875U
+  - Ryzen 7 5875U
+  - R7 5875U
+  family: Ryzen 7 PRO
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-7-pro-5875u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 6650U
+  vendor: AMD
+  aliases:
+  - 6650U
+  - PRO 6650U
+  - Pro 6650U
+  - R5 PRO 6650U
+  - R5 Pro 6650U
+  - Ryzen 5 PRO 6650U
+  - Ryzen 5 Pro 6650U
+  - AMD Ryzen 5 PRO 6650U
+  - Ryzen 5 6650U
+  - R5 6650U
+  family: Ryzen 5 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: 2022
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.5
+  tdp_w: null
+  ctdp_w: 15-28 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 660M (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-5-pro-6650u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-28 W); no default TDP is stated, so tdp_w is null. Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 6850U
+  vendor: AMD
+  aliases:
+  - 6850U
+  - PRO 6850U
+  - Pro 6850U
+  - R7 PRO 6850U
+  - R7 Pro 6850U
+  - Ryzen 7 PRO 6850U
+  - Ryzen 7 Pro 6850U
+  - AMD Ryzen 7 PRO 6850U
+  - Ryzen 7 6850U
+  - R7 6850U
+  family: Ryzen 7 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.7
+  tdp_w: null
+  ctdp_w: 15-28 W
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-7-pro-6850u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-28 W); no default TDP is stated, so tdp_w is null. Source page states no launch date (launch_year null). Memory speeds are AMD's 'Max Memory Speed' figures from the source
+    (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 7530U
+  vendor: AMD
+  aliases:
+  - PRO 7530U
+  - Pro 7530U
+  - R5 PRO 7530U
+  - R5 Pro 7530U
+  - Ryzen 5 PRO 7530U
+  - Ryzen 5 Pro 7530U
+  - AMD Ryzen 5 PRO 7530U
+  family: Ryzen 5 PRO
+  generation: Ryzen 7030 (Barcelo-R)
+  architecture: Zen 3
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7530u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 7730U
+  vendor: AMD
+  aliases:
+  - PRO 7730U
+  - Pro 7730U
+  - R7 PRO 7730U
+  - R7 Pro 7730U
+  - Ryzen 7 PRO 7730U
+  - Ryzen 7 Pro 7730U
+  - AMD Ryzen 7 PRO 7730U
+  family: Ryzen 7 PRO
+  generation: Ryzen 7030 (Barcelo-R)
+  architecture: Zen 3
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.0
+  boost_ghz: 4.5
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-7-pro-7730u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases,
+    family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 7535U
+  vendor: AMD
+  aliases:
+  - PRO 7535U
+  - Pro 7535U
+  - R5 PRO 7535U
+  - R5 Pro 7535U
+  - Ryzen 5 PRO 7535U
+  - Ryzen 5 Pro 7535U
+  - AMD Ryzen 5 PRO 7535U
+  family: Ryzen 5 PRO
+  generation: Ryzen 7035 (Rembrandt-R)
+  architecture: Zen 3+
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.55
+  tdp_w: null
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-4800
+  max_memory_gb: 64
+  igpu: AMD Radeon 660M (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7535u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-30 W); no default TDP is stated, so tdp_w is null. Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 7735U
+  vendor: AMD
+  aliases:
+  - PRO 7735U
+  - Pro 7735U
+  - R7 PRO 7735U
+  - R7 Pro 7735U
+  - Ryzen 7 PRO 7735U
+  - Ryzen 7 Pro 7735U
+  - AMD Ryzen 7 PRO 7735U
+  family: Ryzen 7 PRO
+  generation: Ryzen 7035 (Rembrandt-R)
+  architecture: Zen 3+
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.75
+  tdp_w: null
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-4800
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-7-pro-7735u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-30 W); no default TDP is stated, so tdp_w is null. Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 5 PRO 7540U
+  vendor: AMD
+  aliases:
+  - PRO 7540U
+  - Pro 7540U
+  - R5 PRO 7540U
+  - R5 Pro 7540U
+  - Ryzen 5 PRO 7540U
+  - Ryzen 5 Pro 7540U
+  - AMD Ryzen 5 PRO 7540U
+  family: Ryzen 5 PRO
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.9
+  tdp_w: null
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 740M (4 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7540u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-30 W); no default TDP is stated, so tdp_w is null. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD's 'Max Memory
+    Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are
+    catalog labels.
+- sku: AMD Ryzen 5 PRO 7640U
+  vendor: AMD
+  aliases:
+  - PRO 7640U
+  - Pro 7640U
+  - R5 PRO 7640U
+  - R5 Pro 7640U
+  - Ryzen 5 PRO 7640U
+  - Ryzen 5 Pro 7640U
+  - AMD Ryzen 5 PRO 7640U
+  family: Ryzen 5 PRO
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.5
+  boost_ghz: 4.9
+  tdp_w: null
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 760M (8 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-5-pro-7640u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-30 W); no default TDP is stated, so tdp_w is null. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD's 'Max Memory
+    Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are
+    catalog labels.
+- sku: AMD Ryzen 7 PRO 7840U
+  vendor: AMD
+  aliases:
+  - PRO 7840U
+  - Pro 7840U
+  - R7 PRO 7840U
+  - R7 Pro 7840U
+  - Ryzen 7 PRO 7840U
+  - Ryzen 7 Pro 7840U
+  - AMD Ryzen 7 PRO 7840U
+  family: Ryzen 7 PRO
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 5.1
+  tdp_w: null
+  ctdp_w: 15-30 W
+  memory_types:
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-7-pro-7840u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source states only cTDP (15-30 W); no default TDP is stated, so tdp_w is null. Max memory is as stated by AMD for the platform; not a practical laptop limit. Memory speeds are AMD's 'Max Memory
+    Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are
+    catalog labels.
+- sku: AMD Ryzen 3 4300U
+  vendor: AMD
+  aliases:
+  - 4300U
+  - R3 4300U
+  - Ryzen 3 4300U
+  - AMD Ryzen 3 4300U
+  - Ryzen 3-4300U
+  family: Ryzen 3
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 4
+  threads: 4
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 3.7
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (5 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-3-4300u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '4 cores / 4 threads (no SMT) per source. 4-core part (negative example for 6/8-core searches). Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page
+    gives codename Renoir); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 3 5300U
+  vendor: AMD
+  aliases:
+  - 5300U
+  - R3 5300U
+  - Ryzen 3 5300U
+  - AMD Ryzen 3 5300U
+  - Ryzen 3-5300U
+  family: Ryzen 3
+  generation: Ryzen 5000 (Lucienne)
+  architecture: Zen 2
+  launch_year: 2021
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 3.8
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5300u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '4-core part (negative example for 6/8-core searches). Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Lucienne); taken from
+    general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification
+    table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 3 5400U
+  vendor: AMD
+  aliases:
+  - 5400U
+  - R3 5400U
+  - Ryzen 3 5400U
+  - AMD Ryzen 3 5400U
+  - Ryzen 3-5400U
+  family: Ryzen 3
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: 10-25 W
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5400u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: '4-core part (negative example for 6/8-core searches). Source: default TDP 15 W, cTDP 10-25 W. Architecture ''Zen 3'' is not stated on the source page (page gives codename Cezanne); taken from general
+    knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source is AMD''s driver/downloads page for this processor, which embeds the product specification
+    table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 3 5425U
+  vendor: AMD
+  aliases:
+  - 5425U
+  - R3 5425U
+  - Ryzen 3 5425U
+  - AMD Ryzen 3 5425U
+  - Ryzen 3-5425U
+  family: Ryzen 3
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.1
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-3-5425u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 4-core part (negative example for 6/8-core searches). Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 3 PRO 4450U
+  vendor: AMD
+  aliases:
+  - 4450U
+  - PRO 4450U
+  - Pro 4450U
+  - R3 PRO 4450U
+  - R3 Pro 4450U
+  - Ryzen 3 PRO 4450U
+  - Ryzen 3 Pro 4450U
+  - AMD Ryzen 3 PRO 4450U
+  - Ryzen 3 4450U
+  - R3 4450U
+  family: Ryzen 3 PRO
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.5
+  boost_ghz: 3.7
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (5 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-4000-series/amd-ryzen-3-pro-4450u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 4-core part (negative example for 6/8-core searches). Architecture 'Zen 2' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source
+    page does not state a maximum memory size (max_memory_gb null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and
+    segment are catalog labels.
+- sku: AMD Ryzen 3 PRO 5450U
+  vendor: AMD
+  aliases:
+  - 5450U
+  - PRO 5450U
+  - Pro 5450U
+  - R3 PRO 5450U
+  - R3 Pro 5450U
+  - Ryzen 3 PRO 5450U
+  - Ryzen 3 Pro 5450U
+  - AMD Ryzen 3 PRO 5450U
+  - Ryzen 3 5450U
+  - R3 5450U
+  family: Ryzen 3 PRO
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 4.0
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-3-pro-5450u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 4-core part (negative example for 6/8-core searches). Architecture 'Zen 3' is not stated on the source page (page gives codename Cezanne); taken from general knowledge, not from the source. Source
+    page does not state a maximum memory size (max_memory_gb null). Source is AMD's driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and
+    segment are catalog labels.
+- sku: AMD Ryzen 3 PRO 5475U
+  vendor: AMD
+  aliases:
+  - 5475U
+  - PRO 5475U
+  - Pro 5475U
+  - R3 PRO 5475U
+  - R3 Pro 5475U
+  - Ryzen 3 PRO 5475U
+  - Ryzen 3 Pro 5475U
+  - AMD Ryzen 3 PRO 5475U
+  - Ryzen 3 5475U
+  - R3 5475U
+  family: Ryzen 3 PRO
+  generation: Ryzen 5000 (Barcelo)
+  architecture: Zen 3
+  launch_year: 2022
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 4.1
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-5000-series/amd-ryzen-3-pro-5475u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 4-core part (negative example for 6/8-core searches). Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 3 PRO 7330U
+  vendor: AMD
+  aliases:
+  - 7330U
+  - PRO 7330U
+  - Pro 7330U
+  - R3 PRO 7330U
+  - R3 Pro 7330U
+  - Ryzen 3 PRO 7330U
+  - Ryzen 3 Pro 7330U
+  - AMD Ryzen 3 PRO 7330U
+  - Ryzen 3 7330U
+  - R3 7330U
+  family: Ryzen 3 PRO
+  generation: Ryzen 7030 (Barcelo-R)
+  architecture: Zen 3
+  launch_year: 2023
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 4.3
+  tdp_w: 15
+  ctdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4X-4267
+  max_memory_gb: 64
+  igpu: AMD Radeon Graphics (6 graphics cores)
+  segment: mobile-u
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-7000-series/amd-ryzen-3-pro-7330u.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 4-core part (negative example for 6/8-core searches). Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 7 PRO 6850HS
+  vendor: AMD
+  aliases:
+  - 6850HS
+  - PRO 6850HS
+  - Pro 6850HS
+  - R7 PRO 6850HS
+  - R7 Pro 6850HS
+  - Ryzen 7 PRO 6850HS
+  - Ryzen 7 Pro 6850HS
+  - AMD Ryzen 7 PRO 6850HS
+  - Ryzen 7 6850HS
+  - R7 6850HS
+  family: Ryzen 7 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.7
+  tdp_w: 35
+  ctdp_w: null
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-7-pro-6850hs.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source page states no launch date (launch_year null). Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: AMD Ryzen 9 PRO 6950HS
+  vendor: AMD
+  aliases:
+  - 6950HS
+  - PRO 6950HS
+  - Pro 6950HS
+  - R9 PRO 6950HS
+  - R9 Pro 6950HS
+  - Ryzen 9 PRO 6950HS
+  - Ryzen 9 Pro 6950HS
+  - AMD Ryzen 9 PRO 6950HS
+  - Ryzen 9 6950HS
+  - R9 6950HS
+  family: Ryzen 9 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.9
+  tdp_w: 35
+  ctdp_w: null
+  memory_types:
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-9-pro-6950hs.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Source page states no launch date (launch_year null). Memory speeds are AMD's 'Max Memory Speed' figures from the source (platform maximums). Source is AMD's driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.
+- sku: Intel Core i5-10210U
+  vendor: Intel
+  aliases:
+  - i5-10210U
+  - 10210U
+  - Core i5-10210U
+  family: Core i5
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2019
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.6
+  boost_ghz: 4.2
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/195436/intel-core-i510210u-processor-6m-cache-up-to-4-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W, cTDP-down 10 W (from source).
+  ctdp_w: 10-25 W
+- sku: Intel Core i5-10310U
+  vendor: Intel
+  aliases:
+  - i5-10310U
+  - 10310U
+  - Core i5-10310U
+  family: Core i5
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.7
+  boost_ghz: 4.4
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201892/intel-core-i510310u-processor-6m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W (2.2 GHz base), cTDP-down 10 W (0.8 GHz base) per source.
+  ctdp_w: 10-25 W
+- sku: Intel Core i7-10510U
+  vendor: Intel
+  aliases:
+  - i7-10510U
+  - 10510U
+  - Core i7-10510U
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2019
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.8
+  boost_ghz: 4.9
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/196449/intel-core-i710510u-processor-8m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W, cTDP-down 10 W (from source).
+  ctdp_w: 10-25 W
+- sku: Intel Core i7-10610U
+  vendor: Intel
+  aliases:
+  - i7-10610U
+  - 10610U
+  - Core i7-10610U
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.8
+  boost_ghz: 4.9
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201896/intel-core-i710610u-processor-8m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W, cTDP-down 10 W (from source). vPro part.
+  ctdp_w: 10-25 W
+- sku: Intel Core i7-10810U
+  vendor: Intel
+  aliases:
+  - i7-10810U
+  - 10810U
+  - Core i7-10810U
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.1
+  boost_ghz: 4.9
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201888/intel-core-i710810u-processor-12m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 6-core part. Base 1.1 GHz at 15 W; cTDP-up 25 W (1.6 GHz base), cTDP-down 12.5 W (0.8 GHz base) per source.
+  ctdp_w: 12.5-25 W
+- sku: Intel Core i5-1135G7
+  vendor: Intel
+  aliases:
+  - i5-1135G7
+  - 1135G7
+  - Core i5-1135G7
+  family: Core i5
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.2
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/208658/intel-core-i51135g7-processor-8m-cache-up-to-4-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (28 W at 2.4 GHz) and cTDP-down (12 W at 0.9 GHz), so tdp_w and base_ghz are null. Laptops commonly ship at a 15 W configuration,
+    which the page does not state. '
+  ctdp_w: 12-28 W
+- sku: Intel Core i5-1145G7
+  vendor: Intel
+  aliases:
+  - i5-1145G7
+  - 1145G7
+  - Core i5-1145G7
+  family: Core i5
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/208660/intel-core-i51145g7-processor-8m-cache-up-to-4-40-ghz-with-ipu/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (28 W at 2.6 GHz) and cTDP-down (12 W at 1.1 GHz), so tdp_w and base_ghz are null. Laptops commonly ship at a 15 W configuration,
+    which the page does not state. '
+  ctdp_w: 12-28 W
+- sku: Intel Core i7-1165G7
+  vendor: Intel
+  aliases:
+  - i7-1165G7
+  - 1165G7
+  - Core i7-1165G7
+  family: Core i7
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/208662/intel-core-i71165g7-processor-12m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (28 W at 2.8 GHz) and cTDP-down (12 W at 1.2 GHz), so tdp_w and base_ghz are null. Laptops commonly ship at a 15 W configuration,
+    which the page does not state. '
+  ctdp_w: 12-28 W
+- sku: Intel Core i7-1185G7
+  vendor: Intel
+  aliases:
+  - i7-1185G7
+  - 1185G7
+  - Core i7-1185G7
+  family: Core i7
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/208664/intel-core-i71185g7-processor-12m-cache-up-to-4-80-ghz-with-ipu/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (28 W at 3.0 GHz) and cTDP-down (12 W at 1.2 GHz), so tdp_w and base_ghz are null. Laptops commonly ship at a 15 W configuration,
+    which the page does not state. '
+  ctdp_w: 12-28 W
+- sku: Intel Core i5-1235U
+  vendor: Intel
+  aliases:
+  - i5-1235U
+  - 1235U
+  - Core i5-1235U
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 15
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226266/intel-core-i51235u-processor-12m-cache-up-to-4-40-ghz-with-ipu/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Iris Xe applies only with dual-channel memory ('eligible' per source). Page fetched is the 'with IPU' listing (SKU 226266). Minimum Assured Power 12 W.
+  ctdp_w: null
+- sku: Intel Core i5-1245U
+  vendor: Intel
+  aliases:
+  - i5-1245U
+  - 1245U
+  - Core i5-1245U
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 15
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226260/intel-core-i51245u-processor-12m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro-capable part.
+  ctdp_w: null
+- sku: Intel Core i7-1255U
+  vendor: Intel
+  aliases:
+  - i7-1255U
+  - 1255U
+  - Core i7-1255U
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 15
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226259/intel-core-i71255u-processor-12m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i7-1265U
+  vendor: Intel
+  aliases:
+  - i7-1265U
+  - 1265U
+  - Core i7-1265U
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: 15
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226258/intel-core-i71265u-processor-12m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro-capable part.
+  ctdp_w: null
+- sku: Intel Core i5-1240P
+  vendor: Intel
+  aliases:
+  - i5-1240P
+  - 1240P
+  - Core i5-1240P
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 28
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/132221/intel-core-i51240p-processor-12m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (28 W); Maximum Turbo Power 64
+    W. 4P+8E, 16 threads. Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i7-1260P
+  vendor: Intel
+  aliases:
+  - i7-1260P
+  - 1260P
+  - Core i7-1260P
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 28
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226254/intel-core-i71260p-processor-18m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (28 W); Maximum Turbo Power 64
+    W. 4P+8E, 16 threads. Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i5-1335U
+  vendor: Intel
+  aliases:
+  - i5-1335U
+  - 1335U
+  - Core i5-1335U
+  family: Core i5
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.6
+  tdp_w: 15
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232153/intel-core-i51335u-processor-12m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Max memory 96 GB depends on memory type (per source). Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i5-1345U
+  vendor: Intel
+  aliases:
+  - i5-1345U
+  - 1345U
+  - Core i5-1345U
+  family: Core i5
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 15
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232127/intel-core-i51345u-processor-12m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Max memory 96 GB depends on memory type (per source). Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i7-1365U
+  vendor: Intel
+  aliases:
+  - i7-1365U
+  - 1365U
+  - Core i7-1365U
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 10
+  threads: 12
+  p_cores: 2
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.2
+  tdp_w: 15
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232141/intel-core-i71365u-processor-12m-cache-up-to-5-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). Memory type speeds are the page's 'up to' MT/s figures. tdp_w = ark Processor Base Power (15 W); Maximum Turbo Power 55
+    W. 2P+8E, 12 threads. Max memory 96 GB depends on memory type (per source). Iris Xe applies only with dual-channel memory ('eligible' per source).
+  ctdp_w: null
+- sku: Intel Core i7-8750H
+  vendor: Intel
+  aliases:
+  - i7-8750H
+  - 8750H
+  - Core i7-8750H
+  family: Core i7
+  generation: 8th Gen (Coffee Lake)
+  architecture: Coffee Lake
+  launch_year: 2018
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.2
+  boost_ghz: 4.1
+  tdp_w: 45
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics 630
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/134906/intel-core-i78750h-processor-9m-cache-up-to-4-10-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-down 35 W (from source).
+  ctdp_w: null
+- sku: Intel Core i7-9750H
+  vendor: Intel
+  aliases:
+  - i7-9750H
+  - 9750H
+  - Core i7-9750H
+  family: Core i7
+  generation: 9th Gen (Coffee Lake Refresh)
+  architecture: Coffee Lake Refresh
+  launch_year: 2019
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 4.5
+  tdp_w: 45
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics 630
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/191045/intel-core-i79750h-processor-12m-cache-up-to-4-50-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-down 35 W (from source). Intel's code name on the page is 'Coffee Lake'; the 'Refresh' label in generation/architecture is the common name, not from the page.
+  ctdp_w: null
+- sku: Intel Core i7-10750H
+  vendor: Intel
+  aliases:
+  - i7-10750H
+  - 10750H
+  - Core i7-10750H
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 5.0
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201837/intel-core-i710750h-processor-12m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-down 35 W (from source). Max turbo 5.0 GHz (page); Turbo Boost Max 3.0 frequency 4.8 GHz per search listing, not re-verified.
+  ctdp_w: null
+- sku: Intel Core i7-10850H
+  vendor: Intel
+  aliases:
+  - i7-10850H
+  - 10850H
+  - Core i7-10850H
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.7
+  boost_ghz: 5.1
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201897/intel-core-i710850h-processor-12m-cache-up-to-5-10-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-down 35 W (from source).
+  ctdp_w: null
+- sku: Intel Core i5-10400H
+  vendor: Intel
+  aliases:
+  - i5-10400H
+  - 10400H
+  - Core i5-10400H
+  family: Core i5
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.6
+  boost_ghz: 4.6
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201895/intel-core-i510400h-processor-8m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-down 35 W (from source). 4 cores / 8 threads.
+  ctdp_w: null
+- sku: Intel Core i5-11400H
+  vendor: Intel
+  aliases:
+  - i5-11400H
+  - 11400H
+  - Core i5-11400H
+  family: Core i5
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake-H
+  launch_year: 2021
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.5
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213805/intel-core-i511400h-processor-12m-cache-up-to-4-50-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (45 W at 2.7 GHz) and cTDP-down (35 W at 2.2 GHz), so tdp_w and base_ghz are null.  Memory type is not named on the page;
+    DDR4-3200 is assumed from the platform (not from the source).
+  ctdp_w: 35-45 W
+- sku: Intel Core i7-11800H
+  vendor: Intel
+  aliases:
+  - i7-11800H
+  - 11800H
+  - Core i7-11800H
+  family: Core i7
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake-H
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.6
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213803/intel-core-i711800h-processor-24m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: Intel page lists no plain TDP and no Processor Base Frequency; only cTDP-up (45 W at 2.3 GHz) and cTDP-down (35 W at 1.9 GHz), so tdp_w and base_ghz are null.  Memory type is not named on the page;
+    DDR4-3200 is assumed from the platform (not from the source).
+  ctdp_w: 35-45 W
+- sku: Intel Core i5-8350U
+  vendor: Intel
+  aliases:
+  - i5-8350U
+  - 8350U
+  - Core i5-8350U
+  family: Core i5
+  generation: 8th Gen (Kaby Lake R)
+  architecture: Kaby Lake R
+  launch_year: 2017
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.7
+  boost_ghz: 3.6
+  tdp_w: 15
+  memory_types:
+  - DDR4-2400
+  - LPDDR3-2133
+  max_memory_gb: 32
+  igpu: Intel UHD Graphics 620
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/124969/intel-core-i58350u-processor-6m-cache-up-to-3-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W, cTDP-down 10 W (from source). vPro part.
+  ctdp_w: 10-25 W
+- sku: Intel Core i7-8650U
+  vendor: Intel
+  aliases:
+  - i7-8650U
+  - 8650U
+  - Core i7-8650U
+  family: Core i7
+  generation: 8th Gen (Kaby Lake R)
+  architecture: Kaby Lake R
+  launch_year: 2017
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.9
+  boost_ghz: 4.2
+  tdp_w: 15
+  memory_types:
+  - DDR4-2400
+  - LPDDR3-2133
+  max_memory_gb: 32
+  igpu: Intel UHD Graphics 620
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/124968/intel-core-i78650u-processor-8m-cache-up-to-4-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-08'
+  note: cTDP-up 25 W, cTDP-down 10 W (from source). vPro part.
+  ctdp_w: 10-25 W
+- sku: Intel Core i5-10300H
+  vendor: Intel
+  aliases:
+  - 10300H
+  - i5-10300H
+  - Core i5-10300H
+  family: Core i5
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.5
+  boost_ghz: 4.5
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: null
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201839/intel-core-i510300h-processor-8m-cache-up-to-4-50-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-09'
+  note: Configurable TDP-down 35 W.
+  ctdp_w: null
+- sku: Intel Core i5-11500H
+  vendor: Intel
+  aliases:
+  - 11500H
+  - i5-11500H
+  - Core i5-11500H
+  family: Core i5
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 6
+  threads: 12
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.6
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: null
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213804/intel-core-i511500h-processor-12m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Configurable TDP-up Base 2.90 GHz at 45 W; TDP-down Base 2.40 GHz at 35 W. Memory Types on Intel page: "Up to 3200 MT/s" (type DDR4 from Dell). Values read through a summarising fetch tool; the
+    i5-11400H page of the same family was cross-checked by a structured scrape and matched in format. memory_types DDR4 is from the Dell manuals, not Intel.'
+  ctdp_w: 35-45 W
+- sku: Intel Core i7-11850H
+  vendor: Intel
+  aliases:
+  - 11850H
+  - i7-11850H
+  - Core i7-11850H
+  family: Core i7
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: null
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213799/intel-core-i711850h-processor-24m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Configurable TDP-up Base 2.50 GHz at 45 W; TDP-down Base 2.10 GHz at 35 W. Memory Types on Intel page: "Up to 3200 MT/s" (type DDR4 from Dell). 24 MB cache. memory_types DDR4 is from the Dell manuals,
+    not Intel.'
+  ctdp_w: 35-45 W
+- sku: Intel Core i3-10110U
+  vendor: Intel
+  aliases:
+  - 10110U
+  - i3-10110U
+  - Core i3-10110U
+  family: Core i3
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2019
+  cores: 2
+  threads: 4
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.1
+  boost_ghz: 4.1
+  tdp_w: 15
+  memory_types:
+  - DDR4-2666
+  - LPDDR3-2133
+  - LPDDR4-2933
+  max_memory_gb: 64
+  igpu: null
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/196451/intel-core-i310110u-processor-4m-cache-up-to-4-10-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-09'
+  note: Launch Q3'19. cTDP-up 25 W (2.60 GHz), cTDP-down 10 W. Listed as a Latitude 5410/5510 option.
+  ctdp_w: 10-25 W
+- sku: Intel Core i5-8365U
+  vendor: Intel
+  aliases:
+  - 8365U
+  - i5-8365U
+  - Core i5-8365U
+  family: Core i5
+  generation: 8th Gen (Whiskey Lake)
+  architecture: Whiskey Lake
+  launch_year: 2019
+  cores: 4
+  threads: 8
+  p_cores: null
+  e_cores: null
+  base_ghz: 1.6
+  boost_ghz: 4.1
+  tdp_w: 15
+  memory_types: null
+  max_memory_gb: null
+  igpu: null
+  segment: mobile-u
+  source_url: https://www.intel.com/content/www/us/en/products/sku/193555/intel-core-i58365u-processor-6m-cache-up-to-4-10-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-09'
+  note: Launch Q2'19. cTDP-up 25 W (1.90 GHz), cTDP-down 10 W. The fetched page excerpt had no Memory Specifications section, so memory fields are null. Listed as a Latitude 5410/5510 option.
+  ctdp_w: 10-25 W
+# Added 2026-10-12: 8+ core mobile H/HS/HX and 12+ core P parts.
+- sku: AMD Ryzen 7 4800HS
+  vendor: AMD
+  aliases:
+  - 4800HS
+  - R7 4800HS
+  - Ryzen 7 4800HS
+  - AMD Ryzen 7 4800HS
+  - Ryzen 7-4800HS
+  family: Ryzen 7
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.9
+  boost_ghz: 4.2
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: &id001
+  - DDR4-3200
+  - LPDDR4-4266
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (7 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-7-4800hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page states
+    no launch date (launch_year null). Source page does not state a maximum memory size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads
+    page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 4900H
+  vendor: AMD
+  aliases:
+  - 4900H
+  - R9 4900H
+  - Ryzen 9 4900H
+  - AMD Ryzen 9 4900H
+  - Ryzen 9-4900H
+  family: Ryzen 9
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.4
+  tdp_w: null
+  ctdp_w: 35-54 W
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-9-4900h.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35-54 W; no separate cTDP field, so ctdp_w repeats the range. Source states default TDP as the range ''35-54W'' (no single default), so tdp_w is null. Architecture ''Zen 2''
+    is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source. Source page does not state a maximum memory size (max_memory_gb null). Source page gives
+    memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 9 4900HS
+  vendor: AMD
+  aliases:
+  - 4900HS
+  - R9 4900HS
+  - Ryzen 9 4900HS
+  - AMD Ryzen 9 4900HS
+  - Ryzen 9-4900HS
+  family: Ryzen 9
+  generation: Ryzen 4000 (Renoir)
+  architecture: Zen 2
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.0
+  boost_ghz: 4.3
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-4000-series/amd-ryzen-9-4900hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 2'' is not stated on the source page (page gives codename Renoir); taken from general knowledge, not from the source.
+    Source page states no launch date (launch_year null). Source page does not state a maximum memory size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source
+    is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 5800H
+  vendor: AMD
+  aliases:
+  - 5800H
+  - R7 5800H
+  - Ryzen 7 5800H
+  - AMD Ryzen 7 5800H
+  - Ryzen 7-5800H
+  family: Ryzen 7
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.4
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5800h.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture''). Source page does not state a maximum memory size (max_memory_gb null).
+    Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation
+    and segment are catalog labels.'
+- sku: AMD Ryzen 7 5800HS
+  vendor: AMD
+  aliases:
+  - 5800HS
+  - R7 5800HS
+  - Ryzen 7 5800HS
+  - AMD Ryzen 7 5800HS
+  - Ryzen 7-5800HS
+  family: Ryzen 7
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.8
+  boost_ghz: 4.4
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-7-5800hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture''). Source page does not state a maximum memory
+    size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table.
+    aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 5900HX
+  vendor: AMD
+  aliases:
+  - 5900HX
+  - R9 5900HX
+  - Ryzen 9 5900HX
+  - AMD Ryzen 9 5900HX
+  - Ryzen 9-5900HX
+  family: Ryzen 9
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.6
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-9-5900hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45+ W, cTDP 35-54 W. Source states default TDP as ''45+W''; tdp_w 45 is the numeric part. Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture'').
+    Source page does not state a maximum memory size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 5900HS
+  vendor: AMD
+  aliases:
+  - 5900HS
+  - R9 5900HS
+  - Ryzen 9 5900HS
+  - AMD Ryzen 9 5900HS
+  - Ryzen 9-5900HS
+  family: Ryzen 9
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.0
+  boost_ghz: 4.6
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-9-5900hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Source page states no graphics core count. Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture'').
+    Source page does not state a maximum memory size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 5980HX
+  vendor: AMD
+  aliases:
+  - 5980HX
+  - R9 5980HX
+  - Ryzen 9 5980HX
+  - AMD Ryzen 9 5980HX
+  - Ryzen 9-5980HX
+  family: Ryzen 9
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.8
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-9-5980hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45+ W, cTDP 35-54 W. Source states default TDP as ''45+W''; tdp_w 45 is the numeric part. Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture'').
+    Source page does not state a maximum memory size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor,
+    which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 5980HS
+  vendor: AMD
+  aliases:
+  - 5980HS
+  - R9 5980HS
+  - Ryzen 9 5980HS
+  - AMD Ryzen 9 5980HS
+  - Ryzen 9-5980HS
+  family: Ryzen 9
+  generation: Ryzen 5000 (Cezanne)
+  architecture: Zen 3
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.0
+  boost_ghz: 4.8
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id001
+  max_memory_gb: null
+  igpu: AMD Radeon Graphics (8 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-5000-series/amd-ryzen-9-5980hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3'' is stated on the source page (''AMD Zen 3 Core Architecture''). Source page does not state a maximum memory
+    size (max_memory_gb null). Source page gives memory as ''DDR4 - Up to 3200, LPDDR4 - Up to 4266''. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table.
+    aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 6800H
+  vendor: AMD
+  aliases:
+  - 6800H
+  - R7 6800H
+  - Ryzen 7 6800H
+  - AMD Ryzen 7 6800H
+  - Ryzen 7-6800H
+  family: Ryzen 7
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.7
+  tdp_w: 45
+  ctdp_w: null
+  memory_types: &id002
+  - DDR5-4800
+  - LPDDR5-6400
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-7-6800h.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 6800HS
+  vendor: AMD
+  aliases:
+  - 6800HS
+  - R7 6800HS
+  - Ryzen 7 6800HS
+  - AMD Ryzen 7 6800HS
+  - Ryzen 7-6800HS
+  family: Ryzen 7
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.7
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-7-6800hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 6900HX
+  vendor: AMD
+  aliases:
+  - 6900HX
+  - R9 6900HX
+  - Ryzen 9 6900HX
+  - AMD Ryzen 9 6900HX
+  - Ryzen 9-6900HX
+  family: Ryzen 9
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.9
+  tdp_w: 45
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-9-6900hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 6900HS
+  vendor: AMD
+  aliases:
+  - 6900HS
+  - R9 6900HS
+  - Ryzen 9 6900HS
+  - AMD Ryzen 9 6900HS
+  - Ryzen 9-6900HS
+  family: Ryzen 9
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.9
+  tdp_w: 35
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-9-6900hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 6980HX
+  vendor: AMD
+  aliases:
+  - 6980HX
+  - R9 6980HX
+  - Ryzen 9 6980HX
+  - AMD Ryzen 9 6980HX
+  - Ryzen 9-6980HX
+  family: Ryzen 9
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 5.0
+  tdp_w: 45
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-6000-series/amd-ryzen-9-6980hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 7735HS
+  vendor: AMD
+  aliases:
+  - 7735HS
+  - R7 7735HS
+  - Ryzen 7 7735HS
+  - AMD Ryzen 7 7735HS
+  - Ryzen 7-7735HS
+  family: Ryzen 7
+  generation: Ryzen 7035 (Rembrandt-R)
+  architecture: Zen 3+
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.75
+  tdp_w: null
+  ctdp_w: 35-54 W
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7735hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35-54 W, cTDP 35-54 W. Source states default TDP as the range ''35-54W'' (no single default), so tdp_w is null. Architecture ''Zen 3+'' is not stated on the source page (page
+    gives codename Rembrandt R); taken from general knowledge, not from the source. Launch year from the source''s Launch Date field (''Q2 2023''). Memory speeds are AMD''s ''Max Memory Speed'' figures
+    from the source (platform maximums). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 7 7840HS
+  vendor: AMD
+  aliases:
+  - 7840HS
+  - R7 7840HS
+  - Ryzen 7 7840HS
+  - AMD Ryzen 7 7840HS
+  - Ryzen 7-7840HS
+  family: Ryzen 7
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.8
+  boost_ghz: 5.1
+  tdp_w: null
+  ctdp_w: 35-54 W
+  memory_types: &id003
+  - DDR5-5600
+  - LPDDR5x-7500
+  max_memory_gb: 256
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7840hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35-54 W, cTDP 35-54 W. Source states default TDP as the range ''35-54W'' (no single default), so tdp_w is null. Architecture ''Zen 4'' is not stated on the source page (page
+    gives codename Phoenix); taken from general knowledge, not from the source. Launch year from the source''s Launch Date field (''Q4 2023''). Memory speeds are AMD''s ''Max Memory Speed'' figures from
+    the source (platform maximums). Max memory is as stated by AMD for the platform; not a practical laptop limit. Source is AMD''s driver/downloads page for this processor, which embeds the product specification
+    table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 7940HS
+  vendor: AMD
+  aliases:
+  - 7940HS
+  - R9 7940HS
+  - Ryzen 9 7940HS
+  - AMD Ryzen 9 7940HS
+  - Ryzen 9-7940HS
+  family: Ryzen 9
+  generation: Ryzen 7040 (Phoenix)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 4.0
+  boost_ghz: 5.2
+  tdp_w: null
+  ctdp_w: 35-54 W
+  memory_types: *id003
+  max_memory_gb: 256
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-9-7940hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 35-54 W, cTDP 35-54 W. Source states default TDP as the range ''35-54W'' (no single default), so tdp_w is null. Architecture ''Zen 4'' is not stated on the source page (page
+    gives codename Phoenix); taken from general knowledge, not from the source. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Max memory is as stated by AMD
+    for the platform; not a practical laptop limit. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog
+    labels.'
+- sku: AMD Ryzen 7 7745HX
+  vendor: AMD
+  aliases:
+  - 7745HX
+  - R7 7745HX
+  - Ryzen 7 7745HX
+  - AMD Ryzen 7 7745HX
+  - Ryzen 7-7745HX
+  family: Ryzen 7
+  generation: Ryzen 7045 (Dragon Range)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.6
+  boost_ghz: 5.1
+  tdp_w: 55
+  ctdp_w: 45-75 W
+  memory_types: &id004
+  - DDR5-5200
+  max_memory_gb: 64
+  igpu: AMD Radeon 610M (2 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-7-7745hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 55 W, cTDP 45-75 W. Architecture ''Zen 4'' is not stated on the source page (page gives codename Dragon Range); taken from general knowledge, not from the source. Memory speed
+    is AMD''s ''Max Memory Speed'' figure from the source (DDR5-5200). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation
+    and segment are catalog labels.'
+- sku: AMD Ryzen 9 7845HX
+  vendor: AMD
+  aliases:
+  - 7845HX
+  - R9 7845HX
+  - Ryzen 9 7845HX
+  - AMD Ryzen 9 7845HX
+  - Ryzen 9-7845HX
+  family: Ryzen 9
+  generation: Ryzen 7045 (Dragon Range)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 12
+  threads: 24
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.0
+  boost_ghz: 5.2
+  tdp_w: 55
+  ctdp_w: 45-75 W
+  memory_types: *id004
+  max_memory_gb: 64
+  igpu: AMD Radeon 610M (2 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-9-7845hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 55 W, cTDP 45-75 W. Architecture ''Zen 4'' is not stated on the source page (page gives codename Dragon Range); taken from general knowledge, not from the source. Memory speed
+    is AMD''s ''Max Memory Speed'' figure from the source (DDR5-5200). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation
+    and segment are catalog labels.'
+- sku: AMD Ryzen 9 7945HX
+  vendor: AMD
+  aliases:
+  - 7945HX
+  - R9 7945HX
+  - Ryzen 9 7945HX
+  - AMD Ryzen 9 7945HX
+  - Ryzen 9-7945HX
+  family: Ryzen 9
+  generation: Ryzen 7045 (Dragon Range)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 16
+  threads: 32
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.5
+  boost_ghz: 5.4
+  tdp_w: 55
+  ctdp_w: 55-75 W
+  memory_types: *id004
+  max_memory_gb: 64
+  igpu: AMD Radeon 610M (2 graphics cores)
+  segment: mobile-hx
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-9-7945hx.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 55 W, cTDP 55-75 W. Architecture ''Zen 4'' is not stated on the source page (page gives codename Dragon Range); taken from general knowledge, not from the source. Memory speed
+    is AMD''s ''Max Memory Speed'' figure from the source (DDR5-5200). Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation
+    and segment are catalog labels.'
+- sku: AMD Ryzen 7 8845HS
+  vendor: AMD
+  aliases:
+  - 8845HS
+  - R7 8845HS
+  - Ryzen 7 8845HS
+  - AMD Ryzen 7 8845HS
+  - Ryzen 7-8845HS
+  family: Ryzen 7
+  generation: Ryzen 8040 (Hawk Point)
+  architecture: Zen 4
+  launch_year: 2023
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.8
+  boost_ghz: 5.1
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: *id003
+  max_memory_gb: 256
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen/ryzen-8000-series/amd-ryzen-7-8845hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 4'' is not stated on the source page (page gives codename Hawk Point); taken from general knowledge, not from the source. Launch year
+    from the source''s Launch Date field (12/06/2023). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Max memory is as stated by AMD for the platform; not a practical
+    laptop limit. Source is AMD''s driver/downloads page for this processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 8945HS
+  vendor: AMD
+  aliases:
+  - 8945HS
+  - R9 8945HS
+  - Ryzen 9 8945HS
+  - AMD Ryzen 9 8945HS
+  - Ryzen 9-8945HS
+  family: Ryzen 9
+  generation: Ryzen 8040 (Hawk Point)
+  architecture: Zen 4
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 4.0
+  boost_ghz: 5.2
+  tdp_w: 45
+  ctdp_w: 35-54 W
+  memory_types: *id003
+  max_memory_gb: 96
+  igpu: AMD Radeon 780M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/products/processors/laptop/ryzen/8000-series/amd-ryzen-9-8945hs.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: AMD product page (the AMD driver/downloads URL for this exact SKU, .../ryzen-8000-series/amd-ryzen-9-8945hs.html, returns 404; the AMD driver page is listed under the odd slug ''amd-ryzen--9-8945hs''
+    and was not used for specs). Default TDP 45 W, cTDP 35-54 W. Architecture ''Zen 4'' is stated on the source page. Source page states no launch date (launch_year null). Max memory: the page gives ''Max
+    Memory Size by Type'' as DDR5 96 GB and LPDDR5 64 GB; 96 is the larger. Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). aliases, family, generation and segment
+    are catalog labels.'
+- sku: AMD Ryzen 7 PRO 6850H
+  vendor: AMD
+  aliases:
+  - 6850H
+  - PRO 6850H
+  - Pro 6850H
+  - R7 PRO 6850H
+  - R7 Pro 6850H
+  - Ryzen 7 PRO 6850H
+  - Ryzen 7 Pro 6850H
+  - AMD Ryzen 7 PRO 6850H
+  - Ryzen 7 6850H
+  - R7 6850H
+  family: Ryzen 7 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.2
+  boost_ghz: 4.7
+  tdp_w: 45
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-7-pro-6850h.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: AMD Ryzen 9 PRO 6950H
+  vendor: AMD
+  aliases:
+  - 6950H
+  - PRO 6950H
+  - Pro 6950H
+  - R9 PRO 6950H
+  - R9 Pro 6950H
+  - Ryzen 9 PRO 6950H
+  - Ryzen 9 Pro 6950H
+  - AMD Ryzen 9 PRO 6950H
+  - Ryzen 9 6950H
+  - R9 6950H
+  family: Ryzen 9 PRO
+  generation: Ryzen 6000 (Rembrandt)
+  architecture: Zen 3+
+  launch_year: null
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 3.3
+  boost_ghz: 4.9
+  tdp_w: 45
+  ctdp_w: null
+  memory_types: *id002
+  max_memory_gb: 64
+  igpu: AMD Radeon 680M (12 graphics cores)
+  segment: mobile-h
+  source_url: https://www.amd.com/en/support/downloads/drivers.html/processors/ryzen-pro/ryzen-pro-6000-series/amd-ryzen-9-pro-6950h.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Source: default TDP 45 W. Source states no cTDP (ctdp_w null). Architecture ''Zen 3+'' is not stated on the source page (page gives codename Rembrandt); taken from general knowledge, not from the
+    source. Source page states no launch date (launch_year null). Memory speeds are AMD''s ''Max Memory Speed'' figures from the source (platform maximums). Source is AMD''s driver/downloads page for this
+    processor, which embeds the product specification table. aliases, family, generation and segment are catalog labels.'
+- sku: Intel Core i7-10870H
+  vendor: Intel
+  aliases:
+  - 10870H
+  - i7-10870H
+  - Core i7-10870H
+  - Intel Core i7-10870H
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.2
+  boost_ghz: 5.0
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 10th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/208018/intel-core-i710870h-processor-16m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: TDP 45 W; Configurable TDP-down 35 W (ctdp_w). Base 2.20 GHz is Processor Base Frequency at 45 W. Thermal Velocity Boost 5.00 GHz; Turbo Boost Max 3.0 4.80 GHz. Launch Q3'20. aliases, family, generation,
+    architecture and segment are catalog labels.
+  ctdp_w: 35-45 W
+- sku: Intel Core i7-10875H
+  vendor: Intel
+  aliases:
+  - 10875H
+  - i7-10875H
+  - Core i7-10875H
+  - Intel Core i7-10875H
+  family: Core i7
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.3
+  boost_ghz: 5.1
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 10th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/202329/intel-core-i710875h-processor-16m-cache-up-to-5-10-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: TDP 45 W; Configurable TDP-down 35 W (ctdp_w). Base 2.30 GHz is Processor Base Frequency at 45 W. Thermal Velocity Boost 5.10 GHz; Turbo Boost Max 3.0 4.90 GHz. Launch Q2'20. aliases, family, generation,
+    architecture and segment are catalog labels.
+  ctdp_w: 35-45 W
+- sku: Intel Core i9-10885H
+  vendor: Intel
+  aliases:
+  - 10885H
+  - i9-10885H
+  - Core i9-10885H
+  - Intel Core i9-10885H
+  family: Core i9
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.4
+  boost_ghz: 5.3
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 10th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/203682/intel-core-i910885h-processor-16m-cache-up-to-5-30-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: TDP 45 W; Configurable TDP-down 35 W (ctdp_w). Base 2.40 GHz is Processor Base Frequency at 45 W. Thermal Velocity Boost 5.30 GHz; Turbo Boost Max 3.0 5.10 GHz. Launch Q2'20. aliases, family, generation,
+    architecture and segment are catalog labels.
+  ctdp_w: 35-45 W
+- sku: Intel Core i9-10980HK
+  vendor: Intel
+  aliases:
+  - 10980HK
+  - i9-10980HK
+  - Core i9-10980HK
+  - Intel Core i9-10980HK
+  family: Core i9
+  generation: 10th Gen (Comet Lake)
+  architecture: Comet Lake
+  launch_year: 2020
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: 2.4
+  boost_ghz: 5.3
+  tdp_w: 45
+  memory_types:
+  - DDR4-2933
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 10th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/201838/intel-core-i910980hk-processor-16m-cache-up-to-5-30-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: TDP 45 W; Configurable TDP-up 65 W at 3.10 GHz (ctdp_w). Base 2.40 GHz is Processor Base Frequency at 45 W. Unlocked (K) part. Thermal Velocity Boost 5.30 GHz; Turbo Boost Max 3.0 5.10 GHz. Launch
+    Q2'20. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: 45-65 W
+- sku: Intel Core i9-11900H
+  vendor: Intel
+  aliases:
+  - 11900H
+  - i9-11900H
+  - Core i9-11900H
+  - Intel Core i9-11900H
+  family: Core i9
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 4.9
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 11th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213801/intel-core-i911900h-processor-24m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Configurable TDP-up 45 W (2.50 GHz base); TDP-down 35 W (2.10 GHz base); page states no single base frequency or TDP. Memory Types on Intel page: ''Up to 3200 MT/s'' (type DDR4 is general knowledge
+    for Tiger Lake-H, not stated on the page). 24 MB cache. 32 EU. Launch Q2''21. aliases, family, generation, architecture and segment are catalog labels.'
+  ctdp_w: 35-45 W
+- sku: Intel Core i9-11950H
+  vendor: Intel
+  aliases:
+  - 11950H
+  - i9-11950H
+  - Core i9-11950H
+  - Intel Core i9-11950H
+  family: Core i9
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 11th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213798/intel-core-i911950h-processor-24m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Configurable TDP-up 45 W (2.60 GHz base); TDP-down 35 W (2.10 GHz base); page states no single base frequency or TDP. vPro Platform eligible. Memory Types on Intel page: ''Up to 3200 MT/s'' (type
+    DDR4 is general knowledge for Tiger Lake-H, not stated on the page). 24 MB cache. 32 EU. Launch Q2''21. aliases, family, generation, architecture and segment are catalog labels.'
+  ctdp_w: 35-45 W
+- sku: Intel Core i9-11980HK
+  vendor: Intel
+  aliases:
+  - 11980HK
+  - i9-11980HK
+  - Core i9-11980HK
+  - Intel Core i9-11980HK
+  family: Core i9
+  generation: 11th Gen (Tiger Lake)
+  architecture: Tiger Lake
+  launch_year: 2021
+  cores: 8
+  threads: 16
+  p_cores: null
+  e_cores: null
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: null
+  memory_types:
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 11th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/213800/intel-core-i911980hk-processor-24m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Unlocked (K) part. Configurable TDP-up 65 W (3.30 GHz base); TDP-down 45 W (2.60 GHz base); page states no single base frequency or TDP. Memory Types on Intel page: ''Up to 3200 MT/s'' (type DDR4
+    is general knowledge for Tiger Lake-H, not stated on the page). 24 MB cache. 32 EU. Launch Q2''21. aliases, family, generation, architecture and segment are catalog labels.'
+  ctdp_w: 45-65 W
+- sku: Intel Core i5-12450H
+  vendor: Intel
+  aliases:
+  - 12450H
+  - i5-12450H
+  - Core i5-12450H
+  - Intel Core i5-12450H
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 8
+  threads: 12
+  p_cores: 4
+  e_cores: 4
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/132222/intel-core-i512450h-processor-12m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 95 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+4E, 12 threads, 12 MB cache, 48 EU. Launch Q1'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 95 W
+- sku: Intel Core i5-12500H
+  vendor: Intel
+  aliases:
+  - 12500H
+  - i5-12500H
+  - Core i5-12500H
+  - Intel Core i5-12500H
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.5
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/96141/intel-core-i512500h-processor-18m-cache-up-to-4-50-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 95 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 18 MB cache, 80 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). Launch Q1'22. aliases, family, generation, architecture
+    and segment are catalog labels.
+  ctdp_w: up to 95 W
+- sku: Intel Core i7-12650H
+  vendor: Intel
+  aliases:
+  - 12650H
+  - i7-12650H
+  - Core i7-12650H
+  - Intel Core i7-12650H
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 10
+  threads: 16
+  p_cores: 6
+  e_cores: 4
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226066/intel-core-i712650h-processor-24m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+4E, 16 threads, 24 MB cache, 64 EU. Launch Q1'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i7-12700H
+  vendor: Intel
+  aliases:
+  - 12700H
+  - i7-12700H
+  - Core i7-12700H
+  - Intel Core i7-12700H
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/132228/intel-core-i712700h-processor-24m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). Launch Q1'22. aliases, family, generation, architecture
+    and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i7-12800H
+  vendor: Intel
+  aliases:
+  - 12800H
+  - i7-12800H
+  - Core i7-12800H
+  - Intel Core i7-12800H
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226059/intel-core-i712800h-processor-24m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro Enterprise eligible. Launch Q1'22. aliases, family,
+    generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i9-12900H
+  vendor: Intel
+  aliases:
+  - 12900H
+  - i9-12900H
+  - Core i9-12900H
+  - Intel Core i9-12900H
+  family: Core i9
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/132214/intel-core-i912900h-processor-24m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). Launch Q1'22. aliases, family, generation, architecture
+    and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i9-12900HK
+  vendor: Intel
+  aliases:
+  - 12900HK
+  - i9-12900HK
+  - Core i9-12900HK
+  - Intel Core i9-12900HK
+  family: Core i9
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 45
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/132215/intel-core-i912900hk-processor-24m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). Unlocked (K) part. Launch Q1'22. aliases, family, generation,
+    architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i5-12450HX
+  vendor: Intel
+  aliases:
+  - 12450HX
+  - i5-12450HX
+  - Core i5-12450HX
+  - Intel Core i5-12450HX
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 8
+  threads: 12
+  p_cores: 4
+  e_cores: 4
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/228794/intel-core-i512450hx-processor-12m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+4E, 12 threads, 12 MB cache, 16 EU. Launch Q2'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-12650HX
+  vendor: Intel
+  aliases:
+  - 12650HX
+  - i7-12650HX
+  - Core i7-12650HX
+  - Intel Core i7-12650HX
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/228795/intel-core-i712650hx-processor-24m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 32 EU. Launch Q2'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-12800HX
+  vendor: Intel
+  aliases:
+  - 12800HX
+  - i7-12800HX
+  - Core i7-12800HX
+  - Intel Core i7-12800HX
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 16
+  threads: 24
+  p_cores: 8
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226058/intel-core-i712800hx-processor-25m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 8P+8E, 24 threads, 25 MB cache, 32 EU. Launch Q2'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i9-12900HX
+  vendor: Intel
+  aliases:
+  - 12900HX
+  - i9-12900HX
+  - Core i9-12900HX
+  - Intel Core i9-12900HX
+  family: Core i9
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 16
+  threads: 24
+  p_cores: 8
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 128
+  igpu: Intel UHD Graphics for 12th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/228441/intel-core-i912900hx-processor-30m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 8P+8E, 24 threads, 30 MB cache, 32 EU. Launch Q2'22. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i5-13420H
+  vendor: Intel
+  aliases:
+  - 13420H
+  - i5-13420H
+  - Core i5-13420H
+  - Intel Core i5-13420H
+  family: Core i5
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 8
+  threads: 12
+  p_cores: 4
+  e_cores: 4
+  base_ghz: null
+  boost_ghz: 4.6
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-5200
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232173/intel-core-i513420h-processor-12m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+4E, 12 threads, 12 MB cache, 48 EU. Page lists LPDDR5/x 5200 (recorded as LPDDR5x-5200). Launch Q1'23. aliases, family, generation, architecture and segment are
+    catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i5-13500H
+  vendor: Intel
+  aliases:
+  - 13500H
+  - i5-13500H
+  - Core i5-13500H
+  - Intel Core i5-13500H
+  family: Core i5
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.7
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232147/intel-core-i513500h-processor-18m-cache-up-to-4-70-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 18 MB cache, 80 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro Essentials eligible. Launch Q1'23. aliases, family,
+    generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i7-13620H
+  vendor: Intel
+  aliases:
+  - 13620H
+  - i7-13620H
+  - Core i7-13620H
+  - Intel Core i7-13620H
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 10
+  threads: 16
+  p_cores: 6
+  e_cores: 4
+  base_ghz: null
+  boost_ghz: 4.9
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-5200
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232130/intel-core-i713620h-processor-24m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+4E, 16 threads, 24 MB cache, 64 EU. Page lists LPDDR5/x 5200 (recorded as LPDDR5x-5200). Launch Q1'23. aliases, family, generation, architecture and segment are
+    catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i7-13650HX
+  vendor: Intel
+  aliases:
+  - 13650HX
+  - i7-13650HX
+  - Core i7-13650HX
+  - Intel Core i7-13650HX
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.9
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232101/intel-core-i713650hx-processor-24m-cache-up-to-4-90-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 16 EU. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-13700H
+  vendor: Intel
+  aliases:
+  - 13700H
+  - i7-13700H
+  - Core i7-13700H
+  - Intel Core i7-13700H
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232128/intel-core-i713700h-processor-24m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Essentials eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i7-13700HX
+  vendor: Intel
+  aliases:
+  - 13700HX
+  - i7-13700HX
+  - Core i7-13700HX
+  - Intel Core i7-13700HX
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 16
+  threads: 24
+  p_cores: 8
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 55
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232166/intel-core-i713700hx-processor-30m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 8P+8E, 24 threads, 30 MB cache, 32 EU. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-13800H
+  vendor: Intel
+  aliases:
+  - 13800H
+  - i7-13800H
+  - Core i7-13800H
+  - Intel Core i7-13800H
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.2
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232164/intel-core-i713800h-processor-24m-cache-up-to-5-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Enterprise eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i9-13900H
+  vendor: Intel
+  aliases:
+  - 13900H
+  - i9-13900H
+  - Core i9-13900H
+  - Intel Core i9-13900H
+  family: Core i9
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.4
+  tdp_w: 45
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-h
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232135/intel-core-i913900h-processor-24m-cache-up-to-5-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 45 W; ctdp_w = Maximum Turbo Power 115 W (Minimum Assured Power 35 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Enterprise eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 115 W
+- sku: Intel Core i9-13900HX
+  vendor: Intel
+  aliases:
+  - 13900HX
+  - i9-13900HX
+  - Core i9-13900HX
+  - Intel Core i9-13900HX
+  family: Core i9
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 24
+  threads: 32
+  p_cores: 8
+  e_cores: 16
+  base_ghz: null
+  boost_ghz: 5.4
+  tdp_w: 55
+  memory_types:
+  - DDR5-5600
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232171/intel-core-i913900hx-processor-36m-cache-up-to-5-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 8P+16E, 32 threads, 36 MB cache, 32 EU. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i9-13980HX
+  vendor: Intel
+  aliases:
+  - 13980HX
+  - i9-13980HX
+  - Core i9-13980HX
+  - Intel Core i9-13980HX
+  family: Core i9
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 24
+  threads: 32
+  p_cores: 8
+  e_cores: 16
+  base_ghz: null
+  boost_ghz: 5.6
+  tdp_w: 55
+  memory_types:
+  - DDR5-5600
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 13th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232138/intel-core-i913980hx-processor-36m-cache-up-to-5-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 8P+16E, 32 threads, 36 MB cache, 32 EU. Max turbo 5.60 GHz (Thermal Velocity Boost); Turbo Boost Max 3.0 5.50 GHz. Launch Q1'23. aliases, family, generation, architecture
+    and segment are catalog labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-14650HX
+  vendor: Intel
+  aliases:
+  - 14650HX
+  - i7-14650HX
+  - Core i7-14650HX
+  - Intel Core i7-14650HX
+  family: Core i7
+  generation: 14th Gen (Raptor Lake Refresh)
+  architecture: Raptor Lake Refresh
+  launch_year: 2024
+  cores: 16
+  threads: 24
+  p_cores: 8
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.2
+  tdp_w: 55
+  memory_types:
+  - DDR5-5600
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 14th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/235996/intel-core-i7-processor-14650hx-30m-cache-up-to-5-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. Page lists P-core base 2.2 GHz and E-core base 1.6 GHz. 8P+8E, 24 threads, 30 MB cache, 16 EU. Max turbo 5.2 GHz (Thermal Velocity Boost); Turbo Boost Max 3.0 5.1
+    GHz. Page names the code name 'Products formerly Raptor Lake'; 'Raptor Lake Refresh' is a catalog label, not from the page. Launch Q1'24. aliases, family, generation, architecture and segment are catalog
+    labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i7-14700HX
+  vendor: Intel
+  aliases:
+  - 14700HX
+  - i7-14700HX
+  - Core i7-14700HX
+  - Intel Core i7-14700HX
+  family: Core i7
+  generation: 14th Gen (Raptor Lake Refresh)
+  architecture: Raptor Lake Refresh
+  launch_year: 2024
+  cores: 20
+  threads: 28
+  p_cores: 8
+  e_cores: 12
+  base_ghz: null
+  boost_ghz: 5.5
+  tdp_w: 55
+  memory_types:
+  - DDR5-5600
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 14th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/235997/intel-core-i7-processor-14700hx-33m-cache-up-to-5-50-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. Page lists P-core base 2.1 GHz and E-core base 1.5 GHz. 8P+12E, 28 threads, 33 MB cache, 32 EU. Max turbo 5.5 GHz (Thermal Velocity Boost); Turbo Boost Max 3.0 5.4
+    GHz. Page names the code name 'Products formerly Raptor Lake'; 'Raptor Lake Refresh' is a catalog label, not from the page. Launch Q1'24. aliases, family, generation, architecture and segment are catalog
+    labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i9-14900HX
+  vendor: Intel
+  aliases:
+  - 14900HX
+  - i9-14900HX
+  - Core i9-14900HX
+  - Intel Core i9-14900HX
+  family: Core i9
+  generation: 14th Gen (Raptor Lake Refresh)
+  architecture: Raptor Lake Refresh
+  launch_year: 2024
+  cores: 24
+  threads: 32
+  p_cores: 8
+  e_cores: 16
+  base_ghz: null
+  boost_ghz: 5.8
+  tdp_w: 55
+  memory_types:
+  - DDR5-5600
+  - DDR4-3200
+  max_memory_gb: 192
+  igpu: Intel UHD Graphics for 14th Gen Intel Processors
+  segment: mobile-hx
+  source_url: https://www.intel.com/content/www/us/en/products/sku/235995/intel-core-i9-processor-14900hx-36m-cache-up-to-5-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 55 W; ctdp_w = Maximum Turbo Power 157 W (Minimum Assured Power 45 W). Memory type speeds
+    are the page's 'up to' MT/s figures. Page lists P-core base 2.2 GHz and E-core base 1.6 GHz. 8P+16E, 32 threads, 36 MB cache, 32 EU. Max turbo 5.8 GHz (Thermal Velocity Boost); Turbo Boost Max 3.0 5.7
+    GHz. Page names the code name 'Products formerly Raptor Lake'; 'Raptor Lake Refresh' is a catalog label, not from the page. Launch Q1'24. aliases, family, generation, architecture and segment are catalog
+    labels.
+  ctdp_w: up to 157 W
+- sku: Intel Core i5-1250P
+  vendor: Intel
+  aliases:
+  - 1250P
+  - i5-1250P
+  - Core i5-1250P
+  - Intel Core i5-1250P
+  family: Core i5
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.4
+  tdp_w: 28
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226256/intel-core-i51250p-processor-12m-cache-up-to-4-40-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 12 MB cache, 80 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro Enterprise eligible. Launch Q1'22. aliases, family,
+    generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W
+- sku: Intel Core i7-1270P
+  vendor: Intel
+  aliases:
+  - 1270P
+  - i7-1270P
+  - Core i7-1270P
+  - Intel Core i7-1270P
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: 28
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226255/intel-core-i71270p-processor-18m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 18 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro Enterprise eligible. Launch Q1'22. aliases, family,
+    generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W
+- sku: Intel Core i7-1280P
+  vendor: Intel
+  aliases:
+  - 1280P
+  - i7-1280P
+  - Core i7-1280P
+  - Intel Core i7-1280P
+  family: Core i7
+  generation: 12th Gen (Alder Lake)
+  architecture: Alder Lake
+  launch_year: 2022
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.8
+  tdp_w: 28
+  memory_types:
+  - DDR5-4800
+  - DDR4-3200
+  - LPDDR5-5200
+  - LPDDR4x-4267
+  max_memory_gb: 64
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/226253/intel-core-i71280p-processor-24m-cache-up-to-4-80-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Iris Xe applies only with dual-channel memory ('eligible' per source). vPro Enterprise eligible. Launch Q1'22. aliases, family,
+    generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W
+- sku: Intel Core i5-1340P
+  vendor: Intel
+  aliases:
+  - 1340P
+  - i5-1340P
+  - Core i5-1340P
+  - Intel Core i5-1340P
+  family: Core i5
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 4.6
+  tdp_w: 28
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232126/intel-core-i51340p-processor-12m-cache-up-to-4-60-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 12 MB cache, 80 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Essentials eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W
+- sku: Intel Core i7-1360P
+  vendor: Intel
+  aliases:
+  - 1360P
+  - i7-1360P
+  - Core i7-1360P
+  - Intel Core i7-1360P
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 12
+  threads: 16
+  p_cores: 4
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.0
+  tdp_w: 28
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232155/intel-core-i71360p-processor-18m-cache-up-to-5-00-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 4P+8E, 16 threads, 18 MB cache, 96 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Essentials eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W
+- sku: Intel Core i7-1370P
+  vendor: Intel
+  aliases:
+  - 1370P
+  - i7-1370P
+  - Core i7-1370P
+  - Intel Core i7-1370P
+  family: Core i7
+  generation: 13th Gen (Raptor Lake)
+  architecture: Raptor Lake
+  launch_year: 2023
+  cores: 14
+  threads: 20
+  p_cores: 6
+  e_cores: 8
+  base_ghz: null
+  boost_ghz: 5.2
+  tdp_w: 28
+  memory_types:
+  - DDR5-5200
+  - DDR4-3200
+  - LPDDR5x-6400
+  - LPDDR4x-4267
+  max_memory_gb: 96
+  igpu: Intel Iris Xe Graphics (eligible)
+  segment: mobile-p
+  source_url: https://www.intel.com/content/www/us/en/products/sku/232146/intel-core-i71370p-processor-24m-cache-up-to-5-20-ghz/specifications.html
+  verification: verified
+  verified_on: '2026-10-12'
+  note: Intel page does not list a base frequency for hybrid parts (base_ghz null). tdp_w = Processor Base Power 28 W; ctdp_w = Maximum Turbo Power 64 W (Minimum Assured Power 20 W). Memory type speeds
+    are the page's 'up to' MT/s figures. 6P+8E, 20 threads, 24 MB cache, 96 EU. Page lists LPDDR5/x 6400 (recorded as LPDDR5x-6400). Iris Xe applies only with dual-channel memory ('eligible' per source).
+    vPro Enterprise eligible. Launch Q1'23. aliases, family, generation, architecture and segment are catalog labels.
+  ctdp_w: up to 64 W

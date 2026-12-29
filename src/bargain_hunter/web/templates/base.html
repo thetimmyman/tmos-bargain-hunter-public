@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block title %}Bargain hunter{% endblock %}</title>
+  <link rel="icon" type="image/svg+xml" href="/static/hunters.svg">
+  <link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header>
+  <nav>
+    <a class="brand" href="/"><img src="/static/hunters.svg" width="24" height="24" alt=""> Bargain hunter</a>
+    <a href="/" class="{{ 'on' if path == '/' }}">Deals{% if unread %}<span class="badge">{{ unread }}</span>{% endif %}</a>
+    <a href="/searches" class="{{ 'on' if path.startswith('/searches') }}">Searches</a>
+    <a href="/watchlist" class="{{ 'on' if path == '/watchlist' }}">Watchlist</a>
+    <a href="/performance" class="{{ 'on' if path == '/performance' }}">Performance</a>
+    <a href="/catalog" class="{{ 'on' if path == '/catalog' }}">Catalog</a>
+    <a href="/settings" class="{{ 'on' if path == '/settings' }}">Settings</a>
+  </nav>
+</header>
+<main>
+{% block body %}{% endblock %}
+</main>
+</body>
+</html>

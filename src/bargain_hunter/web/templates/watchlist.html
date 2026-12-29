@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block body %}
+<h1>Watchlist</h1>
+<p class="muted small">Watched listings are re-checked on the schedule in Settings → polling (watchlist_refresh_minutes); a price drop past the search's threshold sends an update alert.</p>
+{% if not rows %}<div class="panel muted">Nothing watched. Open a deal and choose “Add to watchlist”.</div>{% endif %}
+<div class="tablewrap" tabindex="0"><table>
+  <tr><th>Listing</th><th>Delivered</th><th>Was</th><th>Target</th><th>Score</th><th>Ends</th><th>Refreshed</th></tr>
+  {% for r in rows %}
+  <tr>
+    <td><a href="/listings/{{ r.id }}">{{ r.title }}</a>{% if r.status != 'active' %} <span class="chip">{{ r.status }}</span>{% endif %}
+      {% if r.note %}<div class="small muted">{{ r.note }}</div>{% endif %}</td>
+    <td class="price">{{ r.delivered|money }}</td>
+    <td>{% if r.first_delivered is not none and r.first_delivered != r.delivered %}{{ r.first_delivered|money }}{% endif %}</td>
+    <td>{% if r.target_price %}{{ r.target_price|money }}{% if r.delivered <= r.target_price %} <span class="tier strong">hit</span>{% endif %}{% endif %}</td>
+    <td>{{ r.score if r.score is not none else '' }}</td>
+    <td class="small">{{ r.item_end_at|ago if r.item_end_at else '' }}</td>
+    <td class="small muted">{{ r.last_refreshed_at|ago }}</td>
+  </tr>
+  {% endfor %}
+</table></div>
+{% endblock %}

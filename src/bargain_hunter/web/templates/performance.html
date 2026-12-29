@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% macro secs(ms) %}{{ '%.0fs'|format(ms / 1000) if ms is not none else '—' }}{% endmacro %}
+{% block body %}
+<h1>Performance</h1>
+
+<div class="panel">
+  <h2 style="margin-top:0">Searches (last 24 h)</h2>
+  <div class="tablewrap" tabindex="0"><table>
+    <tr><th>Search</th><th>Runs</th><th>Errors</th><th>API calls</th><th>New items</th><th>Match / review / reject</th><th>Not a deal</th><th>Alert latency p50 / p95</th><th>Last OK</th><th>Next</th></tr>
+    {% for r in rows %}
+    <tr>
+      <td><a href="/searches/{{ r.id }}">{{ r.name }}</a>{% if not r.enabled %} <span class="chip">off</span>{% endif %}
+        {% if r.last_error %}<div class="small" style="color:var(--exc)">{{ r.last_error }}</div>{% endif %}</td>
+      <td>{{ r.runs_24h }}</td><td>{{ r.errors_24h }}</td><td>{{ r.calls_24h }}</td><td>{{ r.new_24h }}</td>
+      <td>{{ r.matches }} / {{ r.reviews }} / {{ r.rejects }}</td><td>{{ r.false_pos }}{% if r.matches + r.reviews %} / {{ r.matches + r.reviews }}{% endif %}</td>
+      <td>{{ secs(r.p50_latency) }} / {{ secs(r.p95_latency) }}</td>
+      <td class="small">{{ r.last_success_at|ago }}</td><td class="small">{{ r.next_run_at|ago }}</td>
+    </tr>
+    {% endfor %}
+  </table></div>
+  <p class="small muted">Alert latency runs from the moment this system first saw the listing to the moment the alert was accepted by the channel.
+    It does not include eBay's own indexing delay, shown below.</p>
+</div>
+
+<div class="grid2">
+<div class="panel">
+  <h2 style="margin-top:0">Discovery lag (7 days)</h2>
+  {% if lag and lag.n %}
+  <div class="kv">
+    <div>Listings measured</div><div>{{ lag.n }}</div>
+    <div>Listed → first seen, p50</div><div>{{ '%.1f min'|format(lag.p50 / 60) }}</div>
+    <div>Listed → first seen, p90</div><div>{{ '%.1f min'|format(lag.p90 / 60) }}</div>
+  </div>
+  <p class="small muted">Uses eBay's itemCreationDate, and counts only listings posted while their search was already polling: a search's first poll backfills up to its result limit with older items, which is not lag. Includes eBay's search-index delay plus the poll interval.</p>
+  {% else %}<p class="muted">No data yet.</p>{% endif %}
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">API usage</h2>
+  <div class="tablewrap" tabindex="0"><table><tr><th>Day (eBay Pacific)</th><th>Source</th><th>Calls</th></tr>
+  {% for u in usage %}<tr><td>{{ u.day }}</td><td>{{ u.source }}</td><td>{{ u.calls }}</td></tr>{% endfor %}</table></div>
+  {% for s in srcs %}{% if s.paused_until %}<p class="small" style="color:var(--review)">{{ s.source }} paused until {{ s.paused_until|ago }}: {{ s.last_error or '' }}</p>{% endif %}{% endfor %}
+</div>
+</div>
+
+<div class="grid2">
+<div class="panel">
+  <h2 style="margin-top:0">Top reject reasons</h2>
+  <div class="tablewrap" tabindex="0"><table>{% for r in reasons %}<tr><td>{{ r.reject_reason }}</td><td>{{ r.n }}</td></tr>{% endfor %}</table></div>
+</div>
+<div class="panel">
+  <h2 style="margin-top:0">Workers</h2>
+  <div class="tablewrap" tabindex="0"><table>{% for b in beats %}<tr><td>{{ b.name }}</td><td>{{ b.at|ago }}</td><td class="small muted">{{ b.info if b.info else '' }}</td></tr>{% endfor %}</table></div>
+  <h2>Outcomes</h2>
+  {% if not outcomes %}<p class="muted small">None recorded.</p>{% endif %}
+  <div class="tablewrap" tabindex="0"><table>{% for o in outcomes %}<tr><td>{{ o.decision }}</td><td>{{ 'booted' if o.booted else ('did not boot' if o.booted == false else 'boot ?') }}</td><td>{{ o.n }}</td><td>{{ o.avg_cost|money if o.avg_cost is not none else '' }}</td></tr>{% endfor %}</table></div>
+</div>
+</div>
+{% endblock %}

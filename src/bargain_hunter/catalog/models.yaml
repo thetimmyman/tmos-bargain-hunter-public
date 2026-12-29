@@ -1,0 +1,2272 @@
+# Seed laptop-model catalog. Generated 2026-10-08/09.
+# verification: verified => memory_slots / max_memory_gb / etc. were read from the manufacturer document named in source_url (see note for exceptions and discrepancies).
+# soldered_memory_gb is a list when configurations differ (e.g. [8, 16]). max_memory_gb is the vendor-stated maximum (for soldered+slot designs, the larger stated combination).
+# ethernet: yes = onboard RJ-45; dongle = no RJ-45 on the chassis (adapter/dock needed); null = not determined.
+#
+# Dell Latitude 5410/5510/7410 (10th gen U), 5411/5511 (10th gen H) and 5421/5521 (11th gen H) are included below.
+# NOT INCLUDED (no such model found on dell.com support, which flags these product slugs invalid; web search finds only
+# Vostro/Inspiron/G-series with these numbers, never a Latitude):
+#   Dell Latitude 5415, Latitude 5515, Latitude 5425, Latitude 5525, Latitude 7415.
+# Real AMD Dell models with those numbers (not Latitudes, not verified here): Vostro 14 5415, Vostro 15 5515, Inspiron 14 5415, Inspiron 15 5515, Inspiron 14 5425.
+- model: HP EliteBook 845 G7
+  vendor: HP
+  aliases:
+  - EliteBook 845 G7
+  - HP 845 G7
+  cpu_options:
+  - AMD Ryzen 3 PRO 4450U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 PRO 4750U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: M.2 SATA or PCIe NVMe SSD (128 GB to 1 TB)
+  ethernet: dongle
+  charger: HP Smart 65 W or 45 W external AC adapter; 65 W USB-C adapter
+  cooling_note: null
+  source_url: https://www.rackfinity.com/content/EB845G7-QuickSpecs.pdf
+  verification: verified
+  verified_on: '2026-10-14'
+  note: >-
+    Owner-approved source exception on 2026-10-14 for these exact HP-authored copies:
+    QuickSpecs c06676663, DA16584, Worldwide, Version 7, January 21, 2021, at the linked Rackfinity URL
+    (SHA256 845f1fc71c02500ffe811422d5bafde84c83e486126675eaba9ab5db5183d067),
+    corroborated by the January 2021 HP datasheet c06703370 at
+    https://media.flixcar.com/f360cdn/HP-5084873297-c06703370.pdf
+    (SHA256 442fbb2ced227246d71f6403f891368e02129aa3aac44de6c75b22e2845492a3).
+    QuickSpecs pages 4 and 7 and datasheet page 2 support the three listed Ryzen PRO CPU options,
+    two accessible/upgradeable SODIMM slots, 64 GB DDR4-3200 maximum, and the listed storage and power options;
+    datasheet footnote 42 confirms Ethernet requires accessories. QuickSpecs memory footnote 11 and
+    datasheet footnote 40 recommend HP memory for compatibility and state mixed speeds use the lower speed.
+    HP-hosted downloads remained unavailable when checked; these URLs are third-party copies, not HP-hosted proof.
+    This exception is limited to the pinned documents and this model. Older 32 GB claims were not used.
+    HP copyright is retained; the PDFs are reference material and are not redistributed with the catalog.
+- model: HP EliteBook 845 G8
+  vendor: HP
+  aliases:
+  - EliteBook 845 G8
+  - HP 845 G8
+  cpu_options:
+  - AMD Ryzen 7 PRO 5850U
+  - AMD Ryzen 7 5800U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 3 PRO 5450U
+  - AMD Ryzen 3 5400U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 2280 PCIe NVMe SSD (128 GB Gen3x2 up to 2 TB Gen3x4; TLC, Value and SED options)
+  ethernet: dongle
+  charger: 65W / 45W AC (4.5 mm smart pin); 65W USB-C (standard or slim)
+  cooling_note: 'Internal fan plus heat sink (MSG spare parts list: fan, heat sink with thermal material)'
+  source_url: https://www.hp.com/ctg/Manual/c07067671.pdf
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source is the HP Maintenance and Service Guide (Table 1-1): ''Two customer-accessible memory module slots supporting up to 64 GB'', DDR4-3200 dual-channel. HP CES 2021 spec sheet (https://www.hp.com/content/dam/sites/garage-press/press/press-kits/2021/ces-2021/hp_elitebook_845_g8_media_spec_sheet.pdf,
+    also fetched) agrees: up to 64 GB DDR4-3200, 2 SODIMM, both customer accessible. Port list in both docs has no RJ-45 (2x USB-C, USB-A, HDMI, combo jack), so ethernet recorded as dongle/dock; neither
+    doc states Ethernet explicitly. HP''s QuickSpecs (h20195.www2.hp.com) was unreachable (503) so not used.'
+- model: HP EliteBook 845 G9
+  vendor: HP
+  aliases:
+  - EliteBook 845 G9
+  - HP 845 G9
+  - HP EliteBook 845 14 inch G9
+  cpu_options:
+  - AMD Ryzen 9 PRO 6950HS
+  - AMD Ryzen 7 PRO 6850HS
+  - AMD Ryzen 7 PRO 6850U
+  - AMD Ryzen 5 PRO 6650U
+  - AMD Ryzen 7 6800U
+  - AMD Ryzen 5 6600U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: M.2 2280 PCIe Gen4x4 NVMe SSD (256 GB to 2 TB; TLC, SED and Value options); slot count not stated
+  ethernet: dongle
+  charger: 65W USB-C; 45W USB-C (MSG also lists 110W USB-C + USB-A slim)
+  cooling_note: 'Internal fan plus heat sink (MSG spare parts list: fan, heat sink with thermal material)'
+  source_url: https://support.hp.com/au-en/document/ish_6107105-6107212-16
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Specs page: ''(2) SODIMM slots'', DDR5-4800, Maximum 64 GB. Second source: HP Maintenance and Service Guide https://kaas.hpcloud.hp.com/pdf-public/pdf_6007192_en-US-1.pdf (same memory facts; storage
+    entries are 2280). DISCREPANCY: the specs page lists 6950HS and 6850HS, the MSG lists ''Ryzen9 HS PRO 6950H'' and ''Ryzen7 HS PRO 6850H''; recorded the specs-page names. Port list has no RJ-45 (2x USB4
+    Type-C, 2x USB-A, HDMI 2.0, combo jack), so ethernet recorded as dongle/dock; HP does not state Ethernet explicitly. Soldered memory not mentioned in either doc. HP QuickSpecs (h20195.www2.hp.com) was
+    unreachable (503).'
+- model: HP EliteBook 835 G7
+  vendor: HP
+  aliases:
+  - EliteBook 835 G7
+  - HP 835 G7
+  cpu_options:
+  - AMD Ryzen 7 PRO 4750U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 3 PRO 4450U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 1x M.2 2280 PCIe NVMe SSD (256 GB to 1 TB; TLC, OPAL 2 and Value options)
+  ethernet: dongle
+  charger: 65W / 45W AC (4.5 mm smart pin); 65W USB-C (straight or slim); 45W USB-C
+  cooling_note: 'Internal fan plus heat sink (MSG spare parts list: heat sink with thermal material; fan cycles automatically)'
+  source_url: https://kaas.hpcloud.hp.com/pdf-public/pdf_12632398_en-US-1.pdf
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source is the HP Maintenance and Service Guide (Table 1-1): ''Two customer-accessible memory module slots supporting up to 32 GB of RAM'', DDR4-3200 dual-channel. The same table says ''RJ-45 (network)
+    jack: No direct Ethernet support, available via accessories'' (explicit). The MSG prints the Ryzen 3 PRO 4450U as ''5 cores'' (apparent HP typo; do not use for core count). USB-C charger entry: ''65
+    W, straight, USB Type-C'' and ''slim USB Type-C'' plus 45 W USB-C appears in spare parts. HP QuickSpecs (h20195.www2.hp.com) was unreachable (503).'
+- model: HP EliteBook 835 G8
+  vendor: HP
+  aliases:
+  - EliteBook 835 G8
+  - HP 835 G8
+  cpu_options:
+  - AMD Ryzen 7 PRO 5850U
+  - AMD Ryzen 7 5800U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 3 PRO 5450U
+  - AMD Ryzen 3 5400U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 2280 PCIe NVMe SSD (128 GB Gen3x2 up to 2 TB Gen3x4; TLC, Value and SED options)
+  ethernet: dongle
+  charger: 65W / 45W AC (4.5 mm smart pin); 65W USB-C (standard or slim)
+  cooling_note: 'Internal fan plus heat sink (MSG spare parts list: heat sink with thermal material; fan cycles automatically)'
+  source_url: http://h10032.www1.hp.com/ctg/Manual/c07067670.pdf
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source is the HP Maintenance and Service Guide (Table 1-1): ''Two customer-accessible memory module slots supporting up to 64 GB of RAM'', DDR4-3200 dual-channel (fetched over http as linked from
+    HP support). HP CES 2021 spec sheet (https://www.hp.com/content/dam/sites/garage-press/press/press-kits/2021/ces-2021/hp_elitebook_835_g8_media_spec_sheet.pdf, also fetched) agrees: up to 64 GB DDR4-3200,
+    2 SODIMM, both customer accessible, 65W/45W AC plus 65W USB-C. The MSG has no RJ-45 in the port list, so ethernet recorded as dongle/dock; HP does not state Ethernet explicitly. HP QuickSpecs (h20195.www2.hp.com)
+    was unreachable (503).'
+- model: HP ProBook 445 G7
+  vendor: HP
+  aliases:
+  - ProBook 445 G7
+  - HP 445 G7
+  cpu_options:
+  - AMD Ryzen 7 PRO 4750U
+  - AMD Ryzen 7 4700U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 5 4500U
+  - AMD Ryzen 3 4300U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 16
+  storage: 1x M.2 2280 SSD (PCIe NVMe 256-512 GB, or SATA 128/256 GB) plus 1x 2.5 inch 7 mm SATA HDD (500 GB 7200 rpm or 1 TB 5400 rpm)
+  ethernet: 'yes'
+  charger: 65W / 45W AC (4.5 mm); 65W / 45W USB-C
+  cooling_note: Internal fan controlled by a temperature sensor, plus heat sink
+  source_url: https://support.hp.com/us-en/document/ish_1865294-2473668-16
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Specs page: ''(2) Dual-channel SODIMM slots (both slots are customer accessible/upgradable)'', ''Maximum 16 GB''; the Maintenance and Service Guide (https://kaas.hpcloud.hp.com/pdf-public/pdf_12375106_en-US-1.pdf)
+    also says ''supporting up to 16 GB'' but its configuration list oddly includes 32 GB (16 x 2); recorded the stated maximum, 16. CPU DISCREPANCY: the specs page lists only 4300U, 4500U, 4700U; the MSG
+    lists those plus Ryzen 7 PRO 4750U and Ryzen 5 PRO 4650U; recorded the union. Specs page also lists (1) RJ-45 and Realtek RTL8111EP GbE. Specs page storage: M.2 128 GB SATA, 256/512 GB PCIe NVMe, SATA
+    HDD 500 GB/1 TB; MSG lists M.2 256/128 GB SATA TLC and 512/256 GB NVMe.'
+- model: HP ProBook 445 G8
+  vendor: HP
+  aliases:
+  - ProBook 445 G8
+  - HP 445 G8
+  cpu_options:
+  - AMD Ryzen 3 5400U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 5800U
+  - AMD Ryzen 7 PRO 5850U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 1x M.2 2280 PCIe NVMe SSD (128 GB Gen3x2 to 1 TB Gen3x4; TLC and Value options)
+  ethernet: 'yes'
+  charger: HP Smart 65 W or 45 W external AC adapter; 65 W or 45 W USB-C adapter
+  cooling_note: 'Internal fan plus heat sink (MSG spare parts list: heat sink with thermal material; fan cycles automatically)'
+  source_url: https://www.amd.com/content/dam/amd/en/documents/where-to-buy/partner-tech-docs/data-sheets/hp-probook-445-g8.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Source is the HP "Datasheet HP ProBook 445 G8 Notebook PC: Modern design for today''s workstyles" (4 pages, December 2020) hosted by AMD (amd.com). Quote ("Available Processors"): "AMD Ryzen 3
+    5400U (up to 4.0 GHz max boost clock, 10 MB L3 cache, 4 cores); AMD Ryzen 7 5850U with Radeon Graphics (2.0 GHz base clock, up to 4.4 GHz max boost clock, 16 MB L3 cache, 8 cores); AMD Ryzen 5 5650U
+    with Radeon Graphics (2.3 GHz base clock, up to 4.2 GHz max boost clock, 12 MB L3 cache, 6 cores); AMD Ryzen 7 5800U with Radeon Graphics (2.0 GHz base clock, up to 4.4 GHz max boost clock, 16 MB L3
+    cache, 8 cores); AMD Ryzen 5 5600U with Radeon Graphics (2.3 GHz base clock, up to 4.2 GHz max boost clock, 12 MB L3 cache, 6 cores)". Memory: "Maximum memory 32 GB DDR4-3200 SDRAM  Both slots are accessible/upgradeable
+    by IT or self-maintainers only. Supports dual channel memory." and "Memory slots 2 SODIMM". Ports: "... 1 RJ-45 ..."; Communications: "Realtek 10/100/1000 GbE NIC". Power: "HP Smart 65 W External AC
+    power adapter; HP Smart 65 W EM External AC power adapter; HP Smart 45 W External AC power adapter; HP Smart 65 W USB Type-C adapter; HP Smart 45 W USB Type-C adapter". The datasheet prose also says
+    "optional AMD Ryzen PRO 4-core processor" but names no 4-core PRO SKU, so a Ryzen 3 PRO 5450U is not confirmed by this document. Correction to the MSG: the Maintenance and Service Guide (kaas pdf_12611812,
+    First Edition February 2021) lists "AMD Ryzen 7 PRO 5850U / 7 PRO 5800U / 5 PRO 5650U / 5 PRO 5600U / 3 PRO 5400U", memory "Two customer-accessible (by IT or self-maintainers only) memory module slots
+    supporting up to 32 GB of RAM / DDR4-3200 dual-channel support", and the RJ-45 jack (Realtek RTL8111HSH-CG 10/100/1000). The datasheet differs on the PRO labels: it prints 5850U and 5650U without "PRO"
+    and prints 5800U/5600U/5400U without "PRO", so the two HP documents disagree on naming; the only thing both agree on is the five numbers 5400U, 5600U, 5650U, 5800U, 5850U. Secondary corroboration (HP
+    store page, fetched): https://www.hp.com/th-en/shop/hp-probook-445-g8-notebook-pc-bundle-545g8pa.html lists "AMD Ryzen 5 5600U (up to 4.2 GHz max boost clock, 16 MB L3 cache, 6 cores, 12 threads)" with
+    no PRO. Not fetched: AMD pages for the PRO 5850U / 5650U / 3 PRO 5450U appeared in search results only. cpu_options use the catalog SKU names: AMD sells the 5650U and 5850U only as PRO parts, so they
+    are written as PRO here.'
+- model: HP ProBook 445 G9
+  vendor: HP
+  aliases:
+  - ProBook 445 G9
+  - HP 445 G9
+  - HP ProBook 445 14 inch G9
+  cpu_options:
+  - AMD Ryzen 7 5825U
+  - AMD Ryzen 5 5625U
+  - AMD Ryzen 3 5425U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 PCIe NVMe SSD (128 GB to 1 TB) in primary slot plus optional secondary M.2 PCIe NVMe (128 or 256 GB Value SSD)
+  ethernet: 'yes'
+  charger: 65W / 45W external AC; 65W / 45W USB-C
+  cooling_note: null
+  source_url: https://support.hp.com/ca-en/document/ish_5493150-5493249-16
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Specs page: ''(2) DDR4 SODIMM slots (customer accessible/upgradeable)'', DDR4-3200, Maximum 32 GB; ports include ''(1) RJ-45 connector'' and Realtek RTL8111HSH GbE. This HP document lists Ryzen
+    5000-series (Barcelo-R) CPUs, not Ryzen 6000. Adapters listed: 65 W EM External AC, 65 W USB Type-C, 45 W External AC, 45 W USB Type-C, 65 W External AC. No cooling statement in the fetched spec page;
+    Maintenance and Service Guide not fetched.'
+- model: Lenovo ThinkPad L14 Gen 1 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad L14 Gen 1 AMD
+  - ThinkPad L14 Gen 1
+  - L14 Gen 1 AMD
+  - Lenovo L14 Gen 1 AMD
+  cpu_options:
+  - AMD Ryzen 3 4300U
+  - AMD Ryzen 3 PRO 4450U
+  - AMD Ryzen 5 4500U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 PRO 4750U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 (2242 PCIe 3.0 x4 up to 512GB, or 2280 PCIe 3.0 x4 up to 1TB; one drive)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_L14_Gen_1_AMD/ThinkPad_L14_Gen_1_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF L14 Gen 1 spec PDF (rev June 07 2023). PSREF: ''Two DDR4 SO-DIMM slots, dual-channel capable''; ''Up to 64GB DDR4-3200''. No soldered memory stated. Ethernet: 1x RJ-45 listed under
+    Standard Ports (Realtek RTL8111EPV DASH / RTL8111HN non-DASH). Ports: side docking connector, HDMI 1.4b. Storage slot form factor/count: PSREF says ''One drive'' of M.2 2242 or 2280; a slot-type line
+    is not given.'
+- model: Lenovo ThinkPad L14 Gen 2 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad L14 Gen 2 AMD
+  - ThinkPad L14 Gen 2
+  - L14 Gen 2 AMD
+  - Lenovo L14 Gen 2 AMD
+  cpu_options:
+  - AMD Ryzen 3 5400U
+  - AMD Ryzen 3 PRO 5450U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 PRO 5850U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 (2242 PCIe 3.0 x4 up to 512GB, or 2280 PCIe x4 Opal 2.0 up to 1TB; one drive)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin); 45W and 65W slim not available in EMEA per PSREF
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_L14_Gen_2_AMD/ThinkPad_L14_Gen_2_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF L14 Gen 2 spec PDF (rev July 19 2023). PSREF: ''Two DDR4 SO-DIMM slots, dual-channel capable''; ''Up to 64GB DDR4-3200'' (max is based on Lenovo''s tested memory offerings). Ethernet:
+    1x RJ-45 in Standard Ports (Realtek RTL8111EPV DASH / RTL8111HN non-DASH); the Ethernet section also lists a ''No support'' option, but Standard Ports list RJ-45 without qualification.'
+- model: Lenovo ThinkPad L14 Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad L14 Gen 3 AMD
+  - ThinkPad L14 Gen 3
+  - L14 Gen 3 AMD
+  - Lenovo L14 Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 3 5425U
+  - AMD Ryzen 3 PRO 5475U
+  - AMD Ryzen 5 5625U
+  - AMD Ryzen 5 PRO 5675U
+  - AMD Ryzen 7 5825U
+  - AMD Ryzen 7 PRO 5875U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 2242 PCIe 3.0 x4 slot (up to 1TB; 128GB PCIe 3.0 x4, or 256GB/512GB/1TB PCIe 4.0 x4 running near 3.0 speed)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin); 45W and 65W slim not available in EMEA per PSREF
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_L14_Gen_3_AMD/ThinkPad_L14_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF L14 Gen 3 spec PDF (rev April 16 2024). PSREF: ''Two DDR4 SO-DIMM slots, dual-channel capable''; ''Up to 64GB DDR4-3200''. Ryzen 3 5425U, Ryzen 5 5625U and Ryzen 7 5825U are special
+    bid in EMEA per PSREF. Ethernet: 1x RJ-45 (Realtek RTL8111EPV DASH / RTL8111HN non-DASH).'
+- model: Lenovo ThinkPad L14 Gen 4 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad L14 Gen 4 AMD
+  - ThinkPad L14 Gen 4
+  - L14 Gen 4 AMD
+  - Lenovo L14 Gen 4 AMD
+  cpu_options:
+  - AMD Ryzen 3 PRO 7330U
+  - AMD Ryzen 5 PRO 7530U
+  - AMD Ryzen 7 PRO 7730U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: 1x M.2 2242 PCIe 3.0 x4 slot (up to 2TB; SSDs 256GB/512GB/1TB/2TB PCIe 4.0 x4 downgraded to near 3.0 x4)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin); 100W USB-C slim (3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_L14_Gen_4_AMD/ThinkPad_L14_Gen_4_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF L14 Gen 4 spec PDF (rev August 06 2025). PSREF: ''Two DDR4 SO-DIMM slots, dual-channel capable''; ''Up to 64GB DDR4-3200''. Ethernet: 1x RJ-45 (Realtek RTL8111EPV) in Standard Ports.'
+- model: Lenovo ThinkPad T14 Gen 1 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T14 Gen 1 AMD
+  - ThinkPad T14 Gen 1
+  - T14 Gen 1 AMD
+  - Lenovo T14 Gen 1 AMD
+  cpu_options:
+  - AMD Ryzen 3 PRO 4450U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 PRO 4750U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 8
+  - 16
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 1x M.2 (2242 PCIe 3.0 x2 up to 512GB, or 2280 PCIe 3.0 x4 Opal2 up to 1TB; one drive)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_1_AMD/ThinkPad_T14_Gen_1_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF T14 Gen 1 spec PDF (rev November 11 2022). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 24GB (8GB soldered
+    + 16GB SO-DIMM)'' or ''Up to 32GB (16GB soldered + 16GB SO-DIMM)''; max_memory_gb=32 is the larger of the two; soldered_memory_gb is 8 or 16 depending on configuration. PSREF CPU table splits the names
+    across lines (Ryzen 3 PRO 4450U / Ryzen 5 PRO 4650U / Ryzen 7 PRO 4750U). Ethernet: 1x RJ-45 (Realtek RTL8111EPV) in Standard Ports.'
+- model: Lenovo ThinkPad T14 Gen 2 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T14 Gen 2 AMD
+  - ThinkPad T14 Gen 2
+  - T14 Gen 2 AMD
+  - Lenovo T14 Gen 2 AMD
+  cpu_options:
+  - AMD Ryzen 3 PRO 5450U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 PRO 5850U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 8
+  - 16
+  memory_type: DDR4-3200
+  max_memory_gb: 48
+  storage: 1x M.2 2280 PCIe 3.0 x4 slot (accepts 2242 up to 256GB or 2280 up to 2TB)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_2_AMD/ThinkPad_T14_Gen_2_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF T14 Gen 2 spec PDF (rev July 20 2023). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 40GB (8GB soldered
+    + 32GB SO-DIMM)'' or ''Up to 48GB (16GB soldered + 32GB SO-DIMM)''; max_memory_gb=48 is the larger; soldered_memory_gb is 8 or 16 by configuration. Ethernet: 1x RJ-45 (Realtek RTL8111H-CG) in Standard
+    Ports.'
+- model: Lenovo ThinkPad T14 Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T14 Gen 3 AMD
+  - ThinkPad T14 Gen 3
+  - T14 Gen 3 AMD
+  - Lenovo T14 Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 5 PRO 6650U
+  - AMD Ryzen 7 PRO 6850U
+  memory_slots: 0
+  soldered_memory_gb:
+  - 8
+  - 16
+  - 32
+  memory_type: LPDDR5-6400
+  max_memory_gb: 32
+  storage: 1x M.2 2280 PCIe 4.0 x4 slot (up to 2TB)
+  ethernet: 'yes'
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14_Gen_3_AMD/ThinkPad_T14_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF T14 Gen 3 spec PDF (rev July 19 2023). PSREF Max Memory lists ''8GB / 16GB / 32GB soldered memory, not upgradable''; Memory Slots: ''Memory soldered to systemboard, no slots, dual-channel''.
+    soldered_memory_gb varies by configuration (8, 16 or 32); max_memory_gb=32. Ethernet: 1x RJ-45 (Realtek RTL8111EPV DASH / RTL8111HN non-DASH) in Standard Ports.'
+- model: Lenovo ThinkPad T14s Gen 1 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T14s Gen 1 AMD
+  - ThinkPad T14s Gen 1
+  - T14s Gen 1 AMD
+  - Lenovo T14s Gen 1 AMD
+  cpu_options:
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 PRO 4750U
+  memory_slots: 0
+  soldered_memory_gb:
+  - 8
+  - 16
+  - 32
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 1x M.2 (2242 PCIe 3.0 x2 up to 512GB, or 2280 PCIe 3.0 x4 Opal2 up to 1TB; one drive)
+  ethernet: dongle
+  charger: 45W USB-C (2-pin/3-pin); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14s_Gen_1_AMD/ThinkPad_T14s_Gen_1_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF T14s Gen 1 spec PDF (rev November 11 2022). PSREF Max Memory lists ''8GB / 16GB / 32GB soldered memory, not upgradable''; Memory Slots: ''Memory soldered to systemboard, no slots,
+    dual-channel''. soldered_memory_gb varies by configuration; max_memory_gb=32. Ethernet: no full-size RJ-45; ''mini RJ-45 to RJ-45 via optional ThinkPad Ethernet Extension Adapter Gen 2'' (Ethernet extension
+    connector is a standard port). PSREF CPU table splits names across lines.'
+- model: Lenovo ThinkPad T14s Gen 2 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T14s Gen 2 AMD
+  - ThinkPad T14s Gen 2
+  - T14s Gen 2 AMD
+  - Lenovo T14s Gen 2 AMD
+  cpu_options:
+  - AMD Ryzen 3 PRO 5450U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 5800U
+  - AMD Ryzen 7 PRO 5850U
+  memory_slots: 0
+  soldered_memory_gb:
+  - 8
+  - 16
+  - 32
+  memory_type: LPDDR4x-4266
+  max_memory_gb: 32
+  storage: 1x M.2 2280 PCIe 3.0 x4 slot (accepts 2242 256GB or 2280 up to 2TB)
+  ethernet: dongle
+  charger: 45W USB-C (2-pin/3-pin; integrated-graphics models only); 65W USB-C (2-pin/3-pin); 65W USB-C slim (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T14s_Gen_2_AMD/ThinkPad_T14s_Gen_2_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF T14s Gen 2 spec PDF (rev July 19 2023). PSREF Max Memory lists ''8GB / 16GB / 32GB soldered memory, not upgradable''; Memory Slots: ''Memory soldered to systemboard, no slots, dual-channel''.
+    max_memory_gb=32. Ethernet: mini RJ-45 extension connector requiring optional ThinkPad Ethernet Extension Adapter Gen 2; PSREF also lists a ''No onboard Ethernet'' option and says models without the
+    Ethernet icon do not support wired Ethernet via that connector (use Lenovo USB-C to Ethernet adapter). Ryzen 3 PRO 5450U and Ryzen 5 5600U not available in EMEA per PSREF.'
+- model: Lenovo ThinkPad E14 Gen 2 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad E14 Gen 2 AMD
+  - ThinkPad E14 Gen 2
+  - E14 Gen 2 AMD
+  - Lenovo E14 Gen 2 AMD
+  cpu_options:
+  - AMD Ryzen 3 4300U
+  - AMD Ryzen 5 4500U
+  - AMD Ryzen 5 4600U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 4700U
+  - AMD Ryzen 7 4800U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 4
+  - 8
+  memory_type: DDR4-3200
+  max_memory_gb: 24
+  storage: Up to 2x M.2 SSD (M.2 2242 up to 512GB; M.2 2280 up to 1TB), PCIe 3.0 x4
+  ethernet: 'yes'
+  charger: 65W USB-C (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E14_Gen_2_AMD/ThinkPad_E14_Gen_2_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF E14 Gen 2 spec PDF (rev September 29 2022). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 20GB (4GB
+    soldered + 16GB SO-DIMM)'' or ''Up to 24GB (8GB soldered + 16GB SO-DIMM)''; max_memory_gb=24 is the larger; soldered_memory_gb 4 or 8. Ryzen 5 4600U, Ryzen 5 PRO 4650U and Ryzen 7 4800U not available
+    in EMEA per PSREF. Ethernet: 1x RJ-45 (Realtek RTL8111GUS). PSREF does not state which slot type each M.2 drive uses.'
+- model: Lenovo ThinkPad E15 Gen 2 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad E15 Gen 2 AMD
+  - ThinkPad E15 Gen 2
+  - E15 Gen 2 AMD
+  - Lenovo E15 Gen 2 AMD
+  cpu_options:
+  - AMD Ryzen 3 4300U
+  - AMD Ryzen 5 4500U
+  - AMD Ryzen 5 4600U
+  - AMD Ryzen 5 PRO 4650U
+  - AMD Ryzen 7 4700U
+  - AMD Ryzen 7 4800U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 4
+  - 8
+  memory_type: DDR4-3200
+  max_memory_gb: 24
+  storage: Up to 2x M.2 SSD (M.2 2242 up to 512GB; M.2 2280 up to 1TB), PCIe 3.0 x4
+  ethernet: 'yes'
+  charger: 65W USB-C (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E15_Gen_2_AMD/ThinkPad_E15_Gen_2_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF E15 Gen 2 spec PDF (rev September 29 2022). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 20GB (4GB
+    soldered + 16GB SO-DIMM)'' or ''Up to 24GB (8GB soldered + 16GB SO-DIMM)''; max_memory_gb=24 is the larger; soldered_memory_gb 4 or 8. Ryzen 5 4600U, Ryzen 5 PRO 4650U and Ryzen 7 4800U not available
+    in EMEA per PSREF. Ethernet: 1x RJ-45 (Realtek RTL8111GUS). PSREF does not state which slot type each M.2 drive uses.'
+- model: Lenovo ThinkPad E14 Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad E14 Gen 3 AMD
+  - ThinkPad E14 Gen 3
+  - E14 Gen 3 AMD
+  - Lenovo E14 Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 3 5300U
+  - AMD Ryzen 5 5500U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 5700U
+  - AMD Ryzen 7 5800U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 4
+  - 8
+  memory_type: DDR4-3200
+  max_memory_gb: 24
+  storage: Up to 2x M.2 SSD (M.2 2242 up to 512GB; M.2 2280 up to 1TB), PCIe 3.0 x4
+  ethernet: 'yes'
+  charger: 65W USB-C (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E14_Gen_3_AMD/ThinkPad_E14_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF E14 Gen 3 spec PDF (rev March 13 2023). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 20GB (4GB soldered
+    + 16GB SO-DIMM)'' or ''Up to 24GB (8GB soldered + 16GB SO-DIMM)''; max_memory_gb=24 is the larger; soldered_memory_gb 4 or 8 (4GB soldered NOT available in EMEA). Ryzen 5 5600U, Ryzen 5 PRO 5650U and
+    Ryzen 7 5800U not available in EMEA per PSREF. Ethernet: 1x RJ-45 (Realtek RTL8111GUS).'
+- model: Lenovo ThinkPad E15 Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad E15 Gen 3 AMD
+  - ThinkPad E15 Gen 3
+  - E15 Gen 3 AMD
+  - Lenovo E15 Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 3 5300U
+  - AMD Ryzen 5 5500U
+  - AMD Ryzen 5 5600U
+  - AMD Ryzen 5 PRO 5650U
+  - AMD Ryzen 7 5700U
+  - AMD Ryzen 7 5800U
+  memory_slots: 1
+  soldered_memory_gb:
+  - 4
+  - 8
+  memory_type: DDR4-3200
+  max_memory_gb: 24
+  storage: Up to 2x M.2 SSD (M.2 2242 up to 512GB; M.2 2280 up to 1TB), PCIe 3.0 x4
+  ethernet: 'yes'
+  charger: 65W USB-C (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_E15_Gen_3_AMD/ThinkPad_E15_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-08'
+  note: 'Source: PSREF E15 Gen 3 spec PDF (rev March 13 2023). PSREF Memory Slots: ''One memory soldered to systemboard, one DDR4 SO-DIMM slot, dual-channel capable''. Max Memory: ''Up to 20GB (4GB soldered
+    + 16GB SO-DIMM)'' or ''Up to 24GB (8GB soldered + 16GB SO-DIMM)''; max_memory_gb=24 is the larger; soldered_memory_gb 4 or 8 (4GB soldered NOT available in EMEA). Ryzen 5 5600U, Ryzen 5 PRO 5650U and
+    Ryzen 7 5800U not available in EMEA per PSREF. Ethernet: 1x RJ-45 (Realtek RTL8111GUS).'
+- model: Dell Latitude 5411
+  vendor: Dell
+  aliases:
+  - Latitude 5411
+  - Dell 5411
+  cpu_options:
+  - Intel Core i5-10300H
+  - Intel Core i5-10400H
+  - Intel Core i7-10850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2933
+  max_memory_gb: 64
+  storage: One M.2 2280/2230 slot for SSD plus one 2.5-inch SATA HDD (up to 1 TB); M.2 PCIe NVMe up to 1 TB
+  ethernet: 'yes'
+  charger: 90 W barrel (7.4 mm), 90 W USB-C, or 130 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-14-5411-laptop_owners-manual2_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Dell Latitude 5411 Setup and specifications guide (Reg. Model P98G008). Memory table: "Slots: Two-SODIMM slots", "Type: Dual-channel DDR4", "Speed: 2933 MHz", "Maximum memory: 64 GB", "Minimum
+    memory: 4 GB", "Memory size per slot: 32 GB". Processors table lists only i5-10300H, i5-10400H, i7-10850H (35 W in Dell table; 4/4/6 cores); i5-10500H is NOT listed. Network: "One Flip-Down RJ-45 port
+    10/100/1000 Mbps". Adapter table: E5 90 W barrel, E5 90 W Type-C, E5 130 W Type-C.'
+- model: Dell Latitude 5511
+  vendor: Dell
+  aliases:
+  - Latitude 5511
+  - Dell 5511
+  cpu_options:
+  - Intel Core i5-10300H
+  - Intel Core i5-10400H
+  - Intel Core i7-10850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2933
+  max_memory_gb: 64
+  storage: One 2.5-inch SATA HDD (up to 1 TB) or one M.2 2230/2280 SSD (PCIe Gen3x4 NVMe, up to 1 TB)
+  ethernet: 'yes'
+  charger: 90 W 7.4 mm barrel, 90 W USB-C, or 130 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-15-5511-laptop_Setup-Guide_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Dell Latitude 5511 Setup and specifications guide, May 2023 Rev. A02 (Reg. Model P80F004). Memory table: "Slots: Two-SODIMM slots", "Type: Dual-channel DDR4", "Speed: 2933 MHz", "Maximum memory:
+    64 GB", "Minimum memory: 4 GB". Processors table lists i5-10300H, i5-10400H, i7-10850H only (Dell wattage 35 W, cores 4/4/6). The i5-10500H named in the request does not appear anywhere in this document.
+    Ports table: "Network: One RJ-45 port". The service manual (https://dl.dell.com/topicspdf/latitude-15-5511-laptop_owners-manual2_en-us.pdf, May 2023 Rev. A01) was also fetched.'
+- model: Dell Latitude 5421
+  vendor: Dell
+  aliases:
+  - Latitude 5421
+  - Dell 5421
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i5-11500H
+  - Intel Core i7-11850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: One M.2 2230/2280 slot only (PCIe NVMe Gen3 x4 up to 1 TB; Gen4 x4 up to 2 TB); no 2.5-inch bay listed
+  ethernet: 'yes'
+  charger: 90 W USB-C (UMA configuration only) or 130 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-14-5421-laptop_owners-manual_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Latitude 5421 Setup and Specifications, May 2023 Rev. A04 (Reg. Model P137G). Memory table: "Memory slots: Two SO-DIMM slots", "Memory type: DDR4", "Memory speed: 3200 MHz", "Maximum memory configuration:
+    64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, 32 GB". Processor table: i5-11400H (6C/12T, 2.70-4.50 GHz), i5-11500H (6C/12T, 2.90-4.60 GHz), i7-11850H (8C/16T, 2.50-4.80
+    GHz), all listed at 37.5 W in this document (the 5521 document lists 45 W for the same SKUs). Ports: "Network port: One RJ-45 Ethernet port". Storage: "Your computer supports ... M.2 drive x1". Adapter
+    note: "90 W is supported only in UMA configuration."'
+- model: Dell Latitude 5521
+  vendor: Dell
+  aliases:
+  - Latitude 5521
+  - Dell 5521
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i5-11500H
+  - Intel Core i7-11850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: Up to two M.2 2230/2280 SSDs (PCIe Gen3x4/Gen4x4 NVMe, up to 2 TB) plus one 2.5-inch SATA HDD (up to 2 TB)
+  ethernet: 'yes'
+  charger: 90 W USB-C (UMA configuration only) or 130 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual53314237-latitude-5521-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Latitude 5521 Setup and Specifications, May 2023 Rev. A02 (Reg. Model P104F). The spec table row is "Memory slots: Dual-channel" (no slot count), "Memory type: DDR4", "Memory speed: 3200 MHz",
+    "Maximum memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, 32 GB"; configurations include "64 GB, 2 x 32 GB, DDR4, 3200 MHz". The slot count of
+    2 comes from the Latitude 5521 Service Manual, June 2023 Rev. A03 (https://dl.dell.com/topicspdf/latitude-15-5521-laptop_owners-manual_en-us.pdf), which states twice: "NOTE: Latitude 5521 supports two
+    memory slots." Processor table: i5-11400H, i5-11500H (both 6C/12T), i7-11850H (8C/16T), 45 W. Ports: "Network port: One RJ-45 port". Adapter: "90 W AC adapter, USB-C" with "NOTE: 90 W is supported only
+    in UMA configuration", and 130 W USB-C.'
+- model: Dell Latitude 5410
+  vendor: Dell
+  aliases:
+  - Latitude 5410
+  - Dell 5410
+  cpu_options:
+  - Intel Core i5-8365U
+  - Intel Core i3-10110U
+  - Intel Core i5-10210U
+  - Intel Core i5-10310U
+  - Intel Core i7-10610U
+  - Intel Core i7-10810U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2667
+  max_memory_gb: 32
+  storage: One M.2 2230/2280 NVMe SSD (up to 1 TB) or one 2.5-inch SATA HDD (500 GB/1 TB)
+  ethernet: 'yes'
+  charger: 65 W or 90 W barrel; 65 W or 90 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-14-5410-laptop_owners-manual2_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Latitude 5410 Setup and specifications guide, June 2024 Rev. A02 (Reg. Model P98G007). Memory table: "Slots: Two SoDIMM", "Type: DDR4", "Speed: 2666 Mhz operates at 2400 MHz for Intel 8th Generation;
+    3200 Mhz operates at 2667 MHz for Intel 10th Generation", "Maximum memory: 32 GB", "Minimum memory: 4 GB" (so 10th-gen runs at 2667). Only the i7-10810U is 6-core (6C/12T, 15 W, 1.1-4.9 GHz). Ports:
+    "Network: One Flip-down RJ-45 port".'
+- model: Dell Latitude 5510
+  vendor: Dell
+  aliases:
+  - Latitude 5510
+  - Dell 5510
+  cpu_options:
+  - Intel Core i3-10110U
+  - Intel Core i5-10210U
+  - Intel Core i5-10310U
+  - Intel Core i7-10610U
+  - Intel Core i7-10810U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2667
+  max_memory_gb: 32
+  storage: One M.2 2230/2280 NVMe SSD (up to 1 TB) or one 2.5-inch SATA HDD (up to 1 TB)
+  ethernet: 'yes'
+  charger: 65 W or 90 W barrel; 65 W or 90 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-15-5510-laptop_owners-manual2_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Latitude 5510 Setup and Specifications, October 2020 Rev. A01 (Reg. Model P80F002). Memory table: "Slots: Two SoDIMM", "Type: DDR4", "Speed: 3200 Mhz operates at 2667 MHz for Intel 10th Generation",
+    "Maximum memory: 32 GB", "Minimum memory: 4 GB". i7-10810U is 6C/12T, 15 W. Ports: "Network: One Flip-down RJ-45 port".'
+- model: Dell Latitude 7410
+  vendor: Dell
+  aliases:
+  - Latitude 7410
+  - Dell 7410
+  - Latitude 7410 2-in-1
+  cpu_options:
+  - Intel Core i5-10210U
+  - Intel Core i5-10310U
+  - Intel Core i7-10610U
+  - Intel Core i7-10810U
+  memory_slots: 0
+  soldered_memory_gb:
+  - 4
+  - 8
+  - 16
+  - 32
+  memory_type: DDR4-2666
+  max_memory_gb: 32
+  storage: One M.2 2230 (up to 512 GB) or 2280 (up to 1 TB) PCIe x4 NVMe SSD / SED; no SATA bay
+  ethernet: dongle
+  charger: 65 W or 90 W USB-C
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/latitude-14-7410-2-in-1-laptop_owners-manual2_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-09'
+  note: 'Latitude 7410 Setup and Specifications, May 2020 Rev. A00 (Reg. Models P119G and P131G, i.e. clamshell and 2-in-1 share this document). Memory table: "Memory slots: Built on system board", "Memory
+    type: Dual-channel DDR4", "Memory speed: 2666 MHz", "Maximum memory configuration: 32 GB", "Minimum memory configuration: 4 GB"; supported: 4 GB 1x4, 8 GB 2x4, 16 GB 2x8, 32 GB 2x16 (soldered, no SODIMM
+    slot). i7-10810U (vPro) is 6C/12T, 15 W, 1.1-4.9 GHz. The external ports table lists two USB 3.2 Gen 1 Type-A, two USB 3.2 Gen 2 Type-C (Thunderbolt 3), audio jack and HDMI 2.0, and no RJ-45; ethernet=dongle
+    is an inference from that absence (the document has no Ethernet table). The PDF slug is the 2-in-1 one; a guessed clamshell slug (latitude-14-7410-laptop) returned 404, but the document header names
+    both regulatory models. memory_slots set to 0 from ''Built on system board'': all memory is soldered, so the installed amount is the ceiling.'
+# Added 2026-10-12: workstation and gaming models with 8+ core CPUs; 0/1-slot ones are here so a 2-slot requirement can reject them.
+- model: Dell Precision 3560
+  vendor: Dell
+  aliases:
+  - Precision 3560
+  - Dell Precision 3560
+  cpu_options:
+  - Intel Core i5-1135G7
+  - Intel Core i5-1145G7
+  - Intel Core i7-1165G7
+  - Intel Core i7-1185G7
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: One or two M.2 2280 PCIe NVMe SSD slots depending on configuration (M.2 2230 up to 512 GB; M.2 2280 Gen3 up to 1 TB, Gen4 2 TB)
+  ethernet: 'yes'
+  charger: 65 W, 90 W or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual21327477-precision-3560-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 3560 Setup and Specifications, January 2023 Rev. A03 (Reg. Model P104F001). Memory table: "Memory slots: Two SO-DIMM slots", "Memory type: DDR4", "Memory speed: 3200 MHz", "Maximum memory
+    configuration: 64 GB", "Minimum memory configuration: 4 GB", "Memory size per slot: 4 GB, 8 GB, 16 GB, 32 GB, 64 GB". Processor table lists only four 4C/8T 11th-gen U-series CPUs (i5-1135G7, i5-1145G7,
+    i7-1165G7, i7-1185G7, 17.5 W), so this model has no 8-core option (the H-series 3561 is a different model). Ports: "Network port: One RJ45 Ethernet port". Internal slots: "One M.2 2280 slot for solid-state
+    drive" or "Two M.2 2280 slots" depending on configuration. Adapters: 65 W, 90 W, 130 W AC adapter, USB-C. Catalog review 2026-10-12: dropped aliases that could match another model (bare "Dell NNNN"
+    numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF).'
+- model: Dell Precision 3570
+  vendor: Dell
+  aliases:
+  - Precision 3570
+  - Dell Precision 3570
+  cpu_options:
+  - Intel Core i5-1235U
+  - Intel Core i5-1245U
+  - Intel Core i5-1250P
+  - Intel Core i7-1255U
+  - Intel Core i7-1265U
+  - Intel Core i7-1270P
+  - Intel Core i7-1280P
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 or DDR5-4800
+  max_memory_gb: 64
+  storage: Two M.2 2230/2280 SSD slots (PCIe NVMe Gen3/Gen4 x4)
+  ethernet: 'yes'
+  charger: 65 W, 90 W or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual52863538-precision-3570-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 3570 Setup and Specifications, March 2022 Rev. A00 (Reg. Model P104F, Type P104F005). Memory table: "Memory slots: Two-SoDIMM", "Memory type: DDR4, DDR5", "Memory speed: 3200 MHz, 4800
+    MHz", "Maximum memory configuration: 64 GB", "Minimum memory configuration: 4 GB", "Memory size per slot: 4 GB, 8 GB, 16 GB, 32 GB"; configurations include "64 GB, 2 x 32 GB, DDR4, 3200 MHz, dual-channel"
+    and "64 GB, 2 x 32 GB, DDR5, 4800 MHz, dual-channel". Processor table (12th gen): i5-1235U, i5-1245U, i7-1255U, i7-1265U (10 cores / 12 threads, 15 W); i5-1250P, i7-1270P (12 cores / 16 threads, 28
+    W); i7-1280P (14 cores / 20 threads, 28 W). No H-series option. Ports: "Network port: One RJ45 Ethernet port". Internal slots: "Two M.2 2230/2280 slots for solid-state drive". Adapters: 65 W, 90 W,
+    130 W USB-C.'
+- model: Dell Precision 3571
+  vendor: Dell
+  aliases:
+  - Precision 3571
+  - Dell Precision 3571
+  cpu_options:
+  - Intel Core i5-12500H
+  - Intel Core i5-12600H
+  - Intel Core i7-12700H
+  - Intel Core i7-12800H
+  - Intel Core i9-12900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: Two M.2 2230/2280 SSD slots (PCIe NVMe) plus one 2.5-inch SATA HDD bay
+  ethernet: 'yes'
+  charger: 90 W (UMA only) or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual30934414-precision-3571-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 3571 Setup and Specifications, May 2024 Rev. A02 (Reg. Model P104F, Type P104F007/P104F008). Memory table: "Memory slots: Two-SoDIMM", "Memory type: DDR5", "Memory speed: 4800 MT/s",
+    "Maximum memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, 32 GB"; includes "64 GB, 2 x 32 GB, DDR5, 4800 MT/s, dual-channel". Processor table:
+    i5-12500H and i5-12600H (12C/16T, 45 W), i7-12700H, i7-12800H and i9-12900H (14C/20T, 45 W). Ports: "Network port: One RJ45 Ethernet port (flip down)". Internal slots: "One SATA 3.0 slot for 2.5-inch
+    hard drive", "Two M.2 2230/2280 slots for solid-state drive". Adapters: 90 W and 130 W USB-C.'
+- model: Dell Precision 3580
+  vendor: Dell
+  aliases:
+  - Precision 3580
+  - Dell Precision 3580
+  cpu_options:
+  - Intel Core i5-1335U
+  - Intel Core i7-1355U
+  - Intel Core i5-1340P
+  - Intel Core i5-1350P
+  - Intel Core i7-1360P
+  - Intel Core i7-1370P
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 or DDR5-4800/5200
+  max_memory_gb: 64
+  storage: M.2 2230/2280 SSD slot plus a second M.2 2230 SSD slot (PCIe Gen4 x4 NVMe, up to 2 TB)
+  ethernet: 'yes'
+  charger: 65 W, 100 W or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual35189341-precision-3580-owner-s-manual.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 3580 Owner''s Manual, August 2026 Rev. A09 (Reg. Model P127F001); the specifications chapter is in this manual. Memory table: "Memory slots: Two-SODIMM slots", "Memory type: Single-channel/Dual-channel
+    DDR4 and DDR5", "Memory speed: 3200 MT/s, 4800 MT/s, 5200 MT/s", "Maximum memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, or 32 GB". Processor
+    table (13th gen): i5-1335U and i7-1355U (10 cores: 2P+8E, 15 W); i5-1340P, i5-1350P, i7-1360P (12 cores: 4P+8E, 28 W); i7-1370P (14 cores: 6P+8E, 28 W). No H-series option. Ports: "Network port: One
+    RJ-45 port". Internal slots: one M.2 2230/2280 and one M.2 2230 slot for solid-state drive. Adapters: 65 W, 100 W, 130 W USB-C.'
+- model: Dell Precision 7550
+  vendor: Dell
+  aliases:
+  - Precision 7550
+  - Dell Precision 7550
+  cpu_options:
+  - Intel Core i5-10400H
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Core i9-10885H
+  - Intel Xeon W-10855M
+  - Intel Xeon W-10885M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: M.2 PCIe Gen3 x4 NVMe SSD slots (M.2 2230 up to 256 GB; M.2 2280 up to 2 TB)
+  ethernet: 'yes'
+  charger: 180 W adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/precision-15-7550-laptop_owners-manual_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 7550 Setup and specifications guide, November 2022 Rev. A06 (Reg. Model P93F, Type P93F001). Memory table: "Slots: Four-SODIMM slots", "Type: Dual channel DDR4", "Speed: 2666 MHz, 2933
+    MHz, 3200 MHz", "Maximum memory: 128 GB", "Minimum memory: 8 GB", "Memory size per slot: 4 GB, 8GB, 16 GB, 32 GB"; configurations are ECC SODIMM and non-ECC SODIMM, e.g. "32 GB DDR4 ... 4 x 8 GB" across
+    SODIMM1-4. Processor table (Table 3): i5-10400H (4C), i7-10750H and i7-10850H (6C), i7-10875H (8C/16T), i9-10885H (8C/16T), Xeon W-10855M (6C), Xeon W-10885M (8C/16T), all 45 W. Ethernet: Intel I219-LM;
+    Network 1 RJ-45 port 10/100/1000 Mbps. Adapter: 180 W.'
+- model: Dell Precision 7560
+  vendor: Dell
+  aliases:
+  - Precision 7560
+  - Dell Precision 7560
+  cpu_options:
+  - Intel Core i5-11500H
+  - Intel Core i7-11600H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11855M
+  - Intel Xeon W-11955M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200/3466 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Up to three M.2 SSDs (one M.2 2280 and/or two M.2 2230 or 2280; PCIe NVMe Gen3 and Gen4, up to 4 TB)
+  ethernet: 'yes'
+  charger: 180 W E5 DC-in adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual37830433-precision-7560-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 7560 Setup and specifications, April 2023 Rev. A04 (Reg. Model P93F, Type P93F002). Memory table: "Memory slots: Four-SODIMM slots", "Memory type: DDR4", "Memory speed: 3200 MHz, 3466
+    MHz", "Maximum memory configuration: 128 GB", "Minimum memory configuration: 4 GB", "Memory size per slot: 4 GB, 8GB, 16 GB, 32 GB"; ECC and non-ECC configurations, e.g. "128 GB, 4 x 32 GB, DDR4, 3200
+    MHz, ECC". Processor table (45 W): i5-11500H and i7-11600H (6C/12T), i7-11800H, i7-11850H, i9-11950H (8C/16T), Xeon W-11855M (6C/12T), Xeon W-11955M (8C/16T). Ports: "Network port: One RJ-45 Ethernet
+    port 10/100/1000 Mbps". Adapter: "180 W E5 DC-in".'
+- model: Dell Precision 5560
+  vendor: Dell
+  aliases:
+  - Precision 5560
+  - Dell Precision 5560
+  cpu_options:
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11955M
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 64
+  storage: Two M.2 2230/2280 SSD slots (PCIe Gen4 x4 NVMe, up to 2 TB)
+  ethernet: dongle
+  charger: 90 W (UMA) or 130 W (discrete) USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/topicspdf/precision-15-5560-laptop_owners-manual_en-us.pdf
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Precision 5560 Setup and Specifications, March 2022 Rev. A02 (Reg. Model P91F, Type P91F002). Memory table: "Memory slots: Two SODIMM slots", "Memory type: DDR4 ECC or non-ECC", "Memory speed:
+    3200 MHz", "Maximum memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB and, 32 GB". Processor table (45 W): i5-11500H (6C/12T), i7-11800H, i7-11850H,
+    i9-11950H, Xeon W-11955M (8C/16T). No RJ-45 port is listed in the document (USB-C/Thunderbolt 4 only), so Ethernet needs a dongle. Internal slots: "Two M.2 2230/2280 slot for solid-state drives". Adapters:
+    90 W and 130 W USB Type-C.'
+- model: Dell Latitude 5531
+  vendor: Dell
+  aliases:
+  - Latitude 5531
+  - Dell 5531
+  - Dell Latitude 5531
+  cpu_options:
+  - Intel Core i5-12500H
+  - Intel Core i5-12600H
+  - Intel Core i7-12800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: Two M.2 2230/2280 SSD slots (PCIe NVMe) plus one 2.5-inch SATA HDD bay
+  ethernet: 'yes'
+  charger: 90 W (UMA only) or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual30533468-latitude-5531-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Latitude 5531 Setup and Specifications, May 2023 Rev. A01 (Reg. Model P104F, Type P104F007/P104F008). Memory table: "Memory slots: Two-SoDIMM", "Memory type: DDR5", "Memory speed: 4800 MHz", "Maximum
+    memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, 32 GB". Processor table (45 W): i5-12500H and i5-12600H (12 cores / 16 threads), i7-12800H (14
+    cores / 20 threads). Ports: "Network port: One RJ45 Ethernet port". Internal slots: "One SATA 3.0 slot for 2.5-inch hard drive", "Two M.2 2230/2280 slots for solid-state drive". Adapters: 90 W (UMA
+    only) and 130 W USB-C.'
+- model: Dell Latitude 5431
+  vendor: Dell
+  aliases:
+  - Latitude 5431
+  - Dell 5431
+  - Dell Latitude 5431
+  cpu_options:
+  - Intel Core i5-1240P
+  - Intel Core i5-1250P
+  - Intel Core i7-1270P
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: One M.2 2230/2280 SSD slot (PCIe NVMe, up to 2 TB)
+  ethernet: 'yes'
+  charger: 90 W or 130 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual56895521-latitude-5431-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Latitude 5431 Setup and Specifications, May 2023 Rev. A01 (Reg. Model P137G, Type P137G007/P137G008). Memory table: "Memory slots: Two-SoDIMM", "Memory type: DDR5", "Memory speed: 4800 MHz", "Maximum
+    memory configuration: 64 GB", "Minimum memory configuration: 8 GB", "Memory size per slot: 8 GB, 16 GB, 32 GB". Processor table (28 W): i5-1240P, i5-1250P, i7-1270P, all 12 cores / 16 threads (4P+8E).
+    Ports: "Network port: One RJ45 Ethernet port". Internal slots: "One M.2 2230/2280 slot for solid-state drive". Adapters: 90 W and 130 W USB-C.'
+- model: Lenovo ThinkPad P15v Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15v Gen 2
+  - Lenovo P15v Gen 2
+  - P15v Gen 2
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 3.0 x4 slots (up to 2 TB)
+  ethernet: 'yes'
+  charger: 135W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15v_Gen_2/ThinkPad_P15v_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15v Gen 2 spec PDF (rev May 22 2023). PSREF Max Memory: "Up to 64GB DDR4-3200"; Memory Slots: "Two DDR4 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR4-3200 non-ECC". Processors:
+    i5-11400H (6C/12T), i7-11800H, i7-11850H, i9-11950H (all 8C/16T). Ethernet: Intel I219-LM/I219-V, 1x RJ-45.'
+- model: Lenovo ThinkPad P15v Gen 3 (Intel)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15v Gen 3 Intel
+  - Lenovo P15v Gen 3 Intel
+  - P15v Gen 3 Intel
+  cpu_options:
+  - Intel Core i5-12500H
+  - Intel Core i7-12700H
+  - Intel Core i7-12800H
+  - Intel Core i9-12900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 4.0 x4 slots (up to 2 TB each, 4 TB max)
+  ethernet: 'yes'
+  charger: 135W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15v_Gen_3_Intel/ThinkPad_P15v_Gen_3_Intel_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15v Gen 3 (Intel) spec PDF (rev May 06 2024). PSREF Max Memory: "Up to 64GB DDR5-4800"; Memory Slots: "Two DDR5 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR5-4800 non-ECC".
+    Processors: i5-12500H (12 cores: 4P+8E), i7-12700H, i7-12800H, i9-12900H (14 cores: 6P+8E). Ethernet: Intel I219-LM/I219-V, 1x RJ-45.'
+- model: Lenovo ThinkPad P15v Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15v Gen 3 AMD
+  - Lenovo P15v Gen 3 AMD
+  - P15v Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 5 PRO 6650H
+  - AMD Ryzen 7 PRO 6850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 4.0 x4 slots (up to 2 TB each, 4 TB max)
+  ethernet: 'yes'
+  charger: 135W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15v_Gen_3_AMD/ThinkPad_P15v_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15v Gen 3 (AMD) spec PDF (rev March 27 2024). PSREF Max Memory: "Up to 64GB DDR5-4800"; Memory Slots: "Two DDR5 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR5-4800 non-ECC".
+    Processors: Ryzen 5 PRO 6650H (6C/12T), Ryzen 7 PRO 6850H (8C/16T). Ethernet: Realtek RTL8111HN/RTL8111EPV, 1x RJ-45.'
+- model: Lenovo ThinkPad T15p Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T15p Gen 2
+  - Lenovo T15p Gen 2
+  - T15p Gen 2
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 3.0 x4 slots
+  ethernet: 'yes'
+  charger: 135W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T15p_Gen_2/ThinkPad_T15p_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad T15p Gen 2 spec PDF (rev May 22 2023). PSREF Max Memory: "Up to 64GB DDR4-3200"; Memory Slots: "Two DDR4 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR4-3200 non-ECC". Processors:
+    i5-11400H, i5-11500H (6C/12T), i7-11800H, i7-11850H (8C/16T). Ethernet: Intel I219-LM/I219-V, 1x RJ-45.'
+- model: Lenovo ThinkPad P14s Gen 3 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P14s Gen 3 AMD
+  - Lenovo P14s Gen 3 AMD
+  - P14s Gen 3 AMD
+  cpu_options:
+  - AMD Ryzen 5 PRO 6650U
+  - AMD Ryzen 7 PRO 6850U
+  memory_slots: 0
+  soldered_memory_gb:
+  - 16
+  - 32
+  memory_type: LPDDR5-6400 non-ECC
+  max_memory_gb: 32
+  storage: 1x M.2 2280 PCIe 4.0 x4 slot (up to 2 TB)
+  ethernet: 'yes'
+  charger: 45W, 65W or 65W slim USB-C AC adapter (2-pin/3-pin)
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P14s_Gen_3_AMD/ThinkPad_P14s_Gen_3_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P14s Gen 3 (AMD) spec PDF (rev November 10 2023). PSREF Max Memory: "16GB soldered memory, not upgradable" / "32GB soldered memory, not upgradable"; Memory Slots: "Memory soldered
+    to systemboard, no slots, dual-channel"; Memory Type: "LPDDR5-6400 non-ECC". The 8-core Ryzen 7 PRO 6850U is a 15-28 W U-series part, but the board has no SO-DIMM slots. Processors: Ryzen 5 PRO 6650U
+    (6C/12T), Ryzen 7 PRO 6850U (8C/16T). Ports: "1x Ethernet (RJ-45)".'
+- model: Lenovo ThinkPad P1 Gen 4
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P1 Gen 4
+  - Lenovo P1 Gen 4
+  - P1 Gen 4
+  cpu_options:
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11855M
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 64
+  storage: Two M.2 2280 slots (one PCIe 3.0 x4, one PCIe 4.0 x4)
+  ethernet: dongle
+  charger: 135W, 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P1_Gen_4/ThinkPad_P1_Gen_4_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P1 Gen 4 spec PDF (rev July 19 2023). PSREF Max Memory: "Up to 64GB DDR4-3200"; Memory Slots: "Two DDR4 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR4-3200 ECC" / "DDR4-3200
+    non-ECC" (ECC on Xeon models). Processors: i7-11800H, i7-11850H, i9-11950H (8C/16T), Xeon W-11855M (6C/12T). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P15 Gen 1
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15 Gen 1
+  - Lenovo P15 Gen 1
+  - P15 Gen 1
+  cpu_options:
+  - Intel Core i5-10400H
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Core i9-10885H
+  - Intel Core i9-10980HK
+  - Intel Xeon W-10855M
+  - Intel Xeon W-10885M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-2933 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Up to two drives, 2x M.2 2280 SSD (up to 2 TB)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15_Gen_1/ThinkPad_P15_Gen_1_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15 Gen 1 spec PDF (rev June 15 2022). PSREF Max Memory: "Up to 128GB DDR4-2933"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-10400H (4C), i7-10750H,
+    i7-10850H (6C), i7-10875H, i9-10885H, i9-10980HK (8C/16T), Xeon W-10855M (6C), Xeon W-10885M (8C/16T). Onboard Gigabit Ethernet (Intel I219); Ports list "Ethernet (RJ-45)".'
+- model: Lenovo ThinkPad P15 Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15 Gen 2
+  - Lenovo P15 Gen 2
+  - P15 Gen 2
+  cpu_options:
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11855M
+  - Intel Xeon W-11955M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Three M.2 2280 slots (two PCIe 3.0 x4, one PCIe 4.0 x4)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15_Gen_2/ThinkPad_P15_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15 Gen 2 spec PDF (rev May 22 2023). PSREF Max Memory: "Up to 128GB (4x 32GB DDR4 SO-DIMM)"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-11500H
+    (6C), i7-11800H, i7-11850H, i9-11950H (8C/16T), Xeon W-11855M (6C), Xeon W-11955M (8C/16T). Ethernet: 2.5GbE Intel I225-LM/I225-V, 1x RJ-45.'
+- model: Lenovo ThinkPad P15v Gen 1
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P15v Gen 1
+  - Lenovo P15v Gen 1
+  - P15v Gen 1
+  cpu_options:
+  - Intel Core i5-10300H
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Xeon W-10855M
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2933 (ECC or non-ECC)
+  max_memory_gb: 64
+  storage: Up to two drives, 2x M.2 2280 SSD (up to 2 TB)
+  ethernet: 'yes'
+  charger: 135W slim tip (2-pin or 3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P15v_Gen_1/ThinkPad_P15v_Gen_1_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P15v Gen 1 spec PDF (rev June 15 2022). PSREF Max Memory: "Up to 64GB DDR4-2933"; Memory Slots: "Two DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-10300H (4C), i7-10750H,
+    i7-10850H (6C), i7-10875H (8C/16T), Xeon W-10855M (6C). Onboard Gigabit Ethernet (Intel I219); Ports list "Ethernet (RJ-45)".'
+- model: Lenovo ThinkPad P16 Gen 1
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P16 Gen 1
+  - Lenovo P16 Gen 1
+  - P16 Gen 1
+  cpu_options:
+  - Intel Core i5-12600HX
+  - Intel Core i7-12800HX
+  - Intel Core i7-12850HX
+  - Intel Core i9-12900HX
+  - Intel Core i9-12950HX
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR5-4800 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Two M.2 2280 PCIe 4.0 x4 slots
+  ethernet: dongle
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P16_Gen_1/ThinkPad_P16_Gen_1_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P16 Gen 1 spec PDF (rev July 20 2023). PSREF Max Memory: "Up to 128GB (4x 32GB DDR5 SO-DIMM)"; Memory Slots: "Four DDR5 SO-DIMM slots, dual-channel capable"; the system runs at DDR5-4000
+    (DDR5-3600 with 4x 32GB) due to platform limitation. Processors: i5-12600HX (12 cores: 4P+8E), i7-12800HX, i7-12850HX, i9-12900HX, i9-12950HX (16 cores: 8P+8E). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P16 Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P16 Gen 2
+  - Lenovo P16 Gen 2
+  - P16 Gen 2
+  cpu_options:
+  - Intel Core i5-13600HX
+  - Intel Core i7-13700HX
+  - Intel Core i7-13850HX
+  - Intel Core i9-13950HX
+  - Intel Core i9-13980HX
+  - Intel Core i7-14700HX
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR5-5600 (ECC or non-ECC)
+  max_memory_gb: 192
+  storage: Two M.2 2280 PCIe 4.0 x4 slots
+  ethernet: dongle
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P16_Gen_2/ThinkPad_P16_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P16 Gen 2 spec PDF (rev December 22 2025). PSREF Max Memory: "Models with ECC memory: Up to 128GB (4x 32GB SODIMM DDR5-5600 ECC)", "Models with Non-ECC memory: Up to 192GB (4x 48GB
+    SODIMM DDR5-5600 Non-ECC)"; Memory Slots: "Four DDR5 SODIMM slots, dual-channel capable"; max_memory_gb=192 is the non-ECC figure. Processors: i5-13600HX (14 cores), i7-13700HX (16 cores), i7-13850HX
+    (20 cores), i9-13950HX, i9-13980HX (24 cores), i7-14700HX (20 cores). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P16v Gen 1 (Intel)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P16v Gen 1 Intel
+  - Lenovo P16v Gen 1 Intel
+  - P16v Gen 1 Intel
+  cpu_options:
+  - Intel Core i5-13500H
+  - Intel Core i7-13700H
+  - Intel Core i7-13800H
+  - Intel Core i9-13900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-5600 non-ECC (runs at 5200 MT/s)
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 4.0 x4 slots
+  ethernet: dongle
+  charger: 135W or 170W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P16v_Gen_1_Intel/ThinkPad_P16v_Gen_1_Intel_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P16v Gen 1 (Intel) spec PDF (rev December 22 2025). PSREF Max Memory: "Up to 64GB (2x 32GB DDR5 SODIMM)"; Memory Slots: "Two DDR5 SODIMM slots, dual-channel capable"; Memory Type:
+    "DDR5-5600 non-ECC", runs at 5200 MT/s. Processors: i5-13500H (12 cores: 4P+8E), i7-13700H, i7-13800H, i9-13900H (14 cores: 6P+8E). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P16v Gen 1 (AMD)
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P16v Gen 1 AMD
+  - Lenovo P16v Gen 1 AMD
+  - P16v Gen 1 AMD
+  cpu_options:
+  - AMD Ryzen 5 PRO 7640HS
+  - AMD Ryzen 7 7840HS
+  - AMD Ryzen 7 PRO 7840HS
+  - AMD Ryzen 9 PRO 7940HS
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-5600 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 4.0 x4 slots
+  ethernet: dongle
+  charger: 135W or 170W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P16v_Gen_1_AMD/ThinkPad_P16v_Gen_1_AMD_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P16v Gen 1 (AMD) spec PDF (rev September 23 2025). PSREF Max Memory: "Up to 64GB (2x 32GB DDR5 SODIMM)"; Memory Slots: "Two DDR5 SODIMM slots, dual-channel capable"; Memory Type:
+    "DDR5-5600 non-ECC". Processors: Ryzen 5 PRO 7640HS (6C/12T), Ryzen 7 7840HS, Ryzen 7 PRO 7840HS, Ryzen 9 PRO 7940HS (8C/16T). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P17 Gen 1
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P17 Gen 1
+  - Lenovo P17 Gen 1
+  - P17 Gen 1
+  cpu_options:
+  - Intel Core i5-10400H
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Core i9-10885H
+  - Intel Core i9-10980HK
+  - Intel Xeon W-10855M
+  - Intel Xeon W-10885M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-2933 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Up to two drives, 2x M.2 2280 SSD (up to 2 TB)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P17_Gen_1/ThinkPad_P17_Gen_1_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P17 Gen 1 spec PDF (rev June 15 2022). PSREF Max Memory: "Up to 128GB DDR4-2933"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-10400H (4C), i7-10750H,
+    i7-10850H (6C), i7-10875H, i9-10885H, i9-10980HK (8C/16T), Xeon W-10855M (6C), Xeon W-10885M (8C/16T). Onboard Gigabit Ethernet (Intel I219); Ports list "Ethernet (RJ-45)".'
+- model: Lenovo ThinkPad P17 Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P17 Gen 2
+  - Lenovo P17 Gen 2
+  - P17 Gen 2
+  cpu_options:
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11855M
+  - Intel Xeon W-11955M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Three M.2 2280 slots (two PCIe 3.0 x4, one PCIe 4.0 x4)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P17_Gen_2/ThinkPad_P17_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P17 Gen 2 spec PDF (rev May 22 2023). PSREF Max Memory: "Up to 128GB (4x 32GB DDR4 SO-DIMM)"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-11500H
+    (6C), i7-11800H, i7-11850H, i9-11950H (8C/16T), Xeon W-11855M (6C), Xeon W-11955M (8C/16T). Ethernet: 2.5GbE Intel I225-LM/I225-V, 1x RJ-45.'
+- model: Lenovo ThinkPad P1 Gen 3
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P1 Gen 3
+  - Lenovo P1 Gen 3
+  - P1 Gen 3
+  cpu_options:
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Core i9-10885H
+  - Intel Xeon W-10855M
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-2933 (ECC or non-ECC)
+  max_memory_gb: 64
+  storage: Up to two drives, 2x M.2 2280 SSD (up to 2 TB)
+  ethernet: dongle
+  charger: 135W slim tip (2-pin or 3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P1_Gen_3/ThinkPad_P1_Gen_3_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P1 Gen 3 spec PDF (rev June 15 2022). PSREF Max Memory: "Up to 64GB DDR4-2933"; Memory Slots: "Two DDR4 DIMM slots, dual-channel capable" (PSREF says DIMM, not SO-DIMM; the slots
+    are the laptop SO-DIMM type). Processors: i7-10750H, i7-10850H (6C), i7-10875H, i9-10885H (8C/16T), Xeon W-10855M (6C). Ethernet: "Ethernet support via optional Lenovo USB-C to Ethernet Adapter".'
+- model: Lenovo ThinkPad P1 Gen 5
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P1 Gen 5
+  - Lenovo P1 Gen 5
+  - P1 Gen 5
+  cpu_options:
+  - Intel Core i7-12700H
+  - Intel Core i7-12800H
+  - Intel Core i9-12900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 2280 PCIe 4.0 x4 slots (one slot on models with GeForce/RTX A3000 or higher graphics)
+  ethernet: dongle
+  charger: 135W, 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P1_Gen_5/ThinkPad_P1_Gen_5_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P1 Gen 5 spec PDF (rev May 06 2024). PSREF Max Memory: "Up to 64GB DDR5-4800"; Memory Slots: "Two DDR5 SO-DIMM slots, dual-channel capable"; Memory Type: "DDR5-4800 non-ECC". Processors:
+    i7-12700H, i7-12800H, i9-12900H (14 cores: 6P+8E). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad P1 Gen 6
+  vendor: Lenovo
+  aliases:
+  - ThinkPad P1 Gen 6
+  - Lenovo P1 Gen 6
+  - P1 Gen 6
+  cpu_options:
+  - Intel Core i7-13700H
+  - Intel Core i7-13800H
+  - Intel Core i9-13900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-5600 non-ECC (runs at 5200 MT/s)
+  max_memory_gb: 96
+  storage: Two M.2 2280 PCIe 4.0 x4 slots (one slot on models with higher-end graphics)
+  ethernet: dongle
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P1_Gen_6/ThinkPad_P1_Gen_6_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad P1 Gen 6 spec PDF (rev September 15 2025). PSREF Max Memory: "Up to 96GB (2x 48GB DDR5 SODIMM)"; Memory Slots: "Two DDR5 SODIMM slots, dual-channel capable"; Memory Type: "DDR5-5600
+    non-ECC", runs at 5200 MT/s. Processors: i7-13700H, i7-13800H, i9-13900H (14 cores: 6P+8E). Ethernet: "No onboard Ethernet".'
+- model: Lenovo ThinkPad T15g Gen 1
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T15g Gen 1
+  - Lenovo T15g Gen 1
+  - T15g Gen 1
+  cpu_options:
+  - Intel Core i5-10400H
+  - Intel Core i7-10750H
+  - Intel Core i7-10850H
+  - Intel Core i7-10875H
+  - Intel Core i9-10885H
+  - Intel Core i9-10980HK
+  - Intel Xeon W-10855M
+  - Intel Xeon W-10885M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-2933 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Up to two drives, 2x M.2 2280 SSD (up to 2 TB)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T15g_Gen_1/ThinkPad_T15g_Gen_1_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad T15g Gen 1 spec PDF (rev June 15 2022). PSREF Max Memory: "Up to 128GB DDR4-2933"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-10400H (4C), i7-10750H,
+    i7-10850H (6C), i7-10875H, i9-10885H, i9-10980HK (8C/16T), Xeon W-10855M (6C), Xeon W-10885M (8C/16T). Onboard Gigabit Ethernet (Intel I219); Ports list "Ethernet (RJ-45)".'
+- model: Lenovo ThinkPad T15g Gen 2
+  vendor: Lenovo
+  aliases:
+  - ThinkPad T15g Gen 2
+  - Lenovo T15g Gen 2
+  - T15g Gen 2
+  cpu_options:
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11950H
+  - Intel Xeon W-11855M
+  - Intel Xeon W-11955M
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Three M.2 2280 slots (two PCIe 3.0 x4, one PCIe 4.0 x4)
+  ethernet: 'yes'
+  charger: 170W or 230W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_T15g_Gen_2/ThinkPad_T15g_Gen_2_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'PSREF ThinkPad T15g Gen 2 spec PDF (rev May 22 2023). PSREF Max Memory: "Up to 128GB (4x 32GB DDR4 SO-DIMM)"; Memory Slots: "Four DDR4 SO-DIMM slots, dual-channel capable". Processors: i5-11500H
+    (6C), i7-11800H, i7-11850H, i9-11950H (8C/16T), Xeon W-11855M (6C), Xeon W-11955M (8C/16T). Ethernet: 2.5GbE Intel I225-LM/I225-V, 1x RJ-45.'
+- model: HP ZBook Power G8
+  vendor: HP
+  aliases:
+  - ZBook Power G8
+  - HP ZBook Power 15.6 inch G8
+  - HP ZBook Power G8 Mobile Workstation
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i5-11500H
+  - Intel Core i7-11800H
+  - Intel Core i7-11850H
+  - Intel Core i9-11900H
+  - Intel Core i9-11950H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 non-ECC
+  max_memory_gb: 64
+  storage: Two M.2 NVMe SSD slots (primary up to PCIe Gen 4 x4, secondary PCIe Gen 3 x4; up to 4 TB through two drives)
+  ethernet: 'yes'
+  charger: HP Slim Smart 120 W (UMA graphics) or 150 W (discrete graphics) AC adapter
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/document/ish_4140726-4140628-16
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'HP Support "HP ZBook Power 15.6 inch G8 Mobile Workstation PC specifications" (HP-hosted product specification document). MEMORY: "Standard: Supports dual-channel memory, (2) DDR4 SODIMM slots
+    (customer accessible/upgradeable)"; "Maximum: 64 GB DDR4-3200 non-ECC SDRAM". PROCESSORS: i9-11950H, i9-11900H, i7-11850H, i7-11800H (8 cores), i5-11500H, i5-11400H (6 cores). Ports: "(1) RJ-45 (Ethernet)
+    port". Power adapters: 120 W (UMA) and 150 W (discrete). Storage: "Maximum 4 TB through two M.2 NVMe drives".'
+- model: HP ZBook Power G9
+  vendor: HP
+  aliases:
+  - ZBook Power G9
+  - HP ZBook Power 15.6 inch G9
+  - HP ZBook Power G9 Mobile Workstation
+  cpu_options:
+  - Intel Core i5-12500H
+  - Intel Core i5-12600H
+  - Intel Core i7-12700H
+  - Intel Core i7-12800H
+  - Intel Core i9-12900H
+  - Intel Core i9-12900HK
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: M.2 PCIe Gen 4.0 x4 NVMe SSD (256 GB to 4 TB)
+  ethernet: 'yes'
+  charger: HP Slim Smart 120 W or 150 W (discrete graphics only) AC adapter
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/document/ish_5994641-5994705-16
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'HP Support "HP ZBook Power 15.6 inch G9 Mobile Workstation PC specifications" (HP-hosted product specification document). MEMORY: "Standard: (2) SODIMMs, Supports Dual Channel Memory, DDR5-4800
+    (transfer rates up to 4800 MT/s)"; "Maximum: 64 GB"; configurations 8 GB (1 x 8 GB) to 64 GB (2 x 32 GB). PROCESSORS: i5-12500H, i5-12600H (12 cores / 16 threads), i7-12700H, i7-12800H, i9-12900H, i9-12900HK
+    (14 cores / 20 threads). Ports: "(1) RJ-45 Ethernet port". The document lists M.2 SSD options only, not a slot count.'
+- model: HP ZBook Power G10 A
+  vendor: HP
+  aliases:
+  - ZBook Power G10 A
+  - HP ZBook Power 15.6 inch G10 A
+  - HP ZBook Power G10 A Mobile Workstation
+  cpu_options:
+  - AMD Ryzen 5 7640HS
+  - AMD Ryzen 5 PRO 7640HS
+  - AMD Ryzen 7 7840HS
+  - AMD Ryzen 7 PRO 7840HS
+  - AMD Ryzen 9 7940HS
+  - AMD Ryzen 9 PRO 7940HS
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-5600
+  max_memory_gb: 64
+  storage: Two M.2 NVMe PCIe Gen 4.0 x4 SSD slots (primary and secondary; 8 TB maximum through two drives)
+  ethernet: 'yes'
+  charger: HP Smart 120 W or 150 W (discrete graphics only) external AC adapter
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/document/ish_8428016-8428060-16
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'HP Support "HP ZBook Power 15.6 inch G10 A Mobile Workstation PC specifications" (HP-hosted product specification document). MEMORY: "Standard: (2) SODIMM slots, Supports Dual Channel Memory, Supports
+    up to 5600 MT/s"; "Maximum: 64 GB"; configurations "64 GB DDR5-5600 (2 x 32 GB)" down to "8 GB DDR5-5600 (1 x 8 GB)". PROCESSORS: Ryzen 5 7640HS and Ryzen 5 PRO 7640HS (6 cores); Ryzen 7 7840HS, Ryzen
+    7 PRO 7840HS, Ryzen 9 7940HS, Ryzen 9 PRO 7940HS (8 cores). Ports (left side): "(1) RJ-45/Ethernet port". Storage: "Maximum storage: 8 TB through two M.2 NVMe drivers" with primary and secondary SSD.
+    G10 A is the AMD model; the Intel ZBook Power G10 is a different model.'
+- model: HP ZBook Fury 15 G8
+  vendor: HP
+  aliases:
+  - ZBook Fury 15 G8
+  - HP ZBook Fury 15.6 inch G8
+  - HP ZBook Fury G8
+  cpu_options:
+  - Intel Xeon W-11955M
+  - Intel Core i9-11950H
+  - Intel Core i9-11900H
+  - Intel Core i7-11850H
+  - Intel Core i7-11800H
+  - Intel Core i5-11500H
+  memory_slots: 4
+  soldered_memory_gb: null
+  memory_type: DDR4-3200 (ECC or non-ECC)
+  max_memory_gb: 128
+  storage: Up to four M.2 NVMe SSDs (PCIe Gen 3 x4) plus one 2.5-inch SATA HDD; 8 TB maximum
+  ethernet: 'yes'
+  charger: HP Slim Smart 120 W, 150 W or 200 W UltraSlim Smart AC adapter
+  cooling_note: null
+  source_url: https://www.hp.com/h20195/v2/GetPDF.aspx/c07606964.pdf
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'QuickSpecs HP ZBook Fury 15.6 Inch G8 Mobile Workstation PC, c07606964, Version 25, March 13 2023 (HP-hosted). MEMORY: "Maximum Memory: 128 GB DDR4-3200 non-ECC SDRAM; 128 GB DDR4-3200 ECC SDRAM";
+    "4 DDR4 SODIMMS"; "Supports Dual Channel Memory"; "Slots are customer accessible / upgradeable". PROCESSOR: Xeon W-11955M, Core i9-11950H, i9-11900H, i7-11850H, i7-11800H (8 cores each) and Core i5-11500H
+    (6 cores). Ports (left side): "1 RJ-45". Storage: "Max Storage 8TB through four M.2 NVMe drives; 6TB through two M.2 NVMe drives and one 2.5 inch SATA drive". Power: 120 W, 150 W, 200 W adapters.'
+- model: HP EliteBook 865 G9
+  vendor: HP
+  aliases:
+  - EliteBook 865 G9
+  - HP 865 G9
+  - HP EliteBook 865 16 inch G9
+  cpu_options:
+  - AMD Ryzen 9 PRO 6950HS
+  - AMD Ryzen 7 PRO 6850HS
+  - AMD Ryzen 7 PRO 6850U
+  - AMD Ryzen 5 PRO 6650U
+  - AMD Ryzen 7 6800U
+  - AMD Ryzen 5 6600U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 64
+  storage: M.2 PCIe Gen 4.0 x4 NVMe SSD (256 GB to 2 TB)
+  ethernet: dongle
+  charger: HP 100 W + 10 W Slim USB-C and USB-A, HP Smart 65 W USB-C, or HP Smart 45 W USB-C AC adapter
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/document/ish_6107160-6107216-16
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'HP Support "HP EliteBook 865 16 inch G9 Notebook PC specifications" (HP-hosted product specification document). MEMORY: "Standard: (2) SODIMM slots, DDR5-4800 SDRAM (system runs at 4800 MT/s),
+    Supports dual-channel memory"; "Maximum: 64 GB". PROCESSORS: Ryzen 9 PRO 6950HS, Ryzen 7 PRO 6850HS, Ryzen 7 PRO 6850U, Ryzen 7 6800U (8 cores), Ryzen 5 PRO 6650U, Ryzen 5 6600U (6 cores). Ports list
+    USB4 Type-C x2, USB-A x2, HDMI 2.0 and combo jack; no RJ-45 port is listed, so Ethernet needs a dongle. The document lists M.2 SSD options only, not a slot count.'
+- model: HP EliteBook 865 G10
+  vendor: HP
+  aliases:
+  - EliteBook 865 G10
+  - HP 865 G10
+  - HP EliteBook 865 16 inch G10
+  cpu_options:
+  - AMD Ryzen 9 PRO 7940HS
+  - AMD Ryzen 7 PRO 7840HS
+  - AMD Ryzen 7 PRO 7840U
+  - AMD Ryzen 5 PRO 7540U
+  - AMD Ryzen 7 7840U
+  - AMD Ryzen 5 7540U
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-5600
+  max_memory_gb: 64
+  storage: M.2 PCIe Gen 4.0 x4 NVMe SSD (256 GB to 2 TB)
+  ethernet: dongle
+  charger: HP Smart 65 W USB-C or HP 100 W + 10 W Slim USB-C and USB-A AC adapter
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/document/ish_8110986-8111030-16
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'HP Support "HP EliteBook 865 16 inch G10 Notebook PC specifications" (HP-hosted product specification document). MEMORY: "Standard: (2) SODIMM slots, Supports Dual Channel Memory"; "Maximum: 64
+    GB"; configurations "64 GB DDR5-5600 RAM (2 x 32 GB)" down to "8 GB DDR5-5600 RAM (1 x 8 GB)". PROCESSORS: Ryzen 9 PRO 7940HS, Ryzen 7 PRO 7840HS, Ryzen 7 PRO 7840U, Ryzen 7 7840U (8 cores / 16 threads),
+    Ryzen 5 PRO 7540U, Ryzen 5 7540U (6 cores / 12 threads). Ports list USB4 Type-C x2, USB-A x2, HDMI 2.1 and combo jack; no RJ-45 port is listed, so Ethernet needs a dongle. The document lists M.2 SSD
+    options only, not a slot count.'
+- model: Lenovo Legion 5 15ARH05
+  vendor: Lenovo
+  aliases:
+  - Legion 5 15ARH05
+  - Legion 5-15ARH05
+  - Lenovo 15ARH05
+  cpu_options:
+  - AMD Ryzen 5 4600H
+  - AMD Ryzen 7 4800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: One 2.5-inch HDD (up to 2 TB) plus one M.2 SSD (2242 up to 512 GB, 2280 up to 1 TB)
+  ethernet: 'yes'
+  charger: 135 W or 170 W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Lenovo_Legion_5_15ARH05/Lenovo_Legion_5_15ARH05_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo Legion 5 15ARH05 PSREF Product Specifications, October 15 2021. Rows: "Memory Slots: Two DDR4 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 32GB DDR4-3200". Processor table: Ryzen
+    5 4600H (6C/12T), Ryzen 7 4800H (8C/16T), DDR4-3200. Ethernet (RJ-45) is listed in the ports diagram. Machine-type aliases (82xx) are from general knowledge, not the PSREF document. Catalog review 2026-10-12:
+    dropped aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF).'
+- model: Lenovo Legion 5 15ACH6
+  vendor: Lenovo
+  aliases:
+  - Legion 5 15ACH6
+  - Legion 5-15ACH6
+  - Lenovo 15ACH6
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: null
+  storage: Up to two drives, 2x M.2 SSD (2242 up to 512 GB, 2280 up to 1 TB)
+  ethernet: 'yes'
+  charger: See PSREF Power Adapter section (slim tip 3-pin adapters, offerings depend on the country); 135 W is typical for the non-H models
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15ACH6/Legion_5_15ACH6_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo Legion 5 15ACH6 PSREF Product Specifications, November 14 2022. Rows: "Memory Slots: Two DDR4 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 16GB DDR4-3200 offering". Processor
+    table: Ryzen 5 5600H (6C/12T), Ryzen 7 5800H (8C/16T). The 15ACH6H is a separate PSREF document with 32GB max; the 15ACH6 lists 16GB, a test-result figure ("based on the test results with current Lenovo
+    memory offerings") not a hardware limit. Ethernet (RJ-45) is listed in the ports diagram. Machine-type aliases (82xx) are from general knowledge, not the PSREF document. Catalog review 2026-10-12: dropped
+    aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF). Catalog review 2026-10-12: max_memory_gb left
+    null. PSREF''s "Up to 16GB" is, by Lenovo''s own footnote, based on the memory Lenovo tested, not a hardware limit, and as a ceiling it would wrongly reject the model under a 32 GB minimum.'
+- model: Lenovo Legion 5 15ACH6H
+  vendor: Lenovo
+  aliases:
+  - Legion 5 15ACH6H
+  - Legion 5-15ACH6H
+  - Lenovo 15ACH6H
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: Up to two drives, 2x M.2 SSD (PCIe)
+  ethernet: 'yes'
+  charger: 230 W or 300 W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_15ACH6H/Legion_5_15ACH6H_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo Legion 5 15ACH6H PSREF Product Specifications, November 14 2022. Rows: "Memory Slots: Two DDR4 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 32GB DDR4-3200 offering". Processor
+    table: Ryzen 5 5600H (6C/12T), Ryzen 7 5800H (8C/16T). Adapter: "230W slim tip (3-pin) AC adapter" and "300W slim tip (3-pin) AC adapter". Ethernet (RJ-45) is listed in the ports diagram. Machine-type
+    aliases (82xx) are from general knowledge, not the PSREF document. Catalog review 2026-10-12: dropped aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro,
+    and Lenovo machine-type codes not read from PSREF).'
+- model: Lenovo Legion 5 Pro 16ACH6H
+  vendor: Lenovo
+  aliases:
+  - Legion 5 Pro 16ACH6H
+  - Legion 5 Pro-16ACH6H
+  - Lenovo 16ACH6H
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: Up to two drives, 2x M.2 SSD
+  ethernet: 'yes'
+  charger: 230 W or 300 W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_Pro_16ACH6H/Legion_5_Pro_16ACH6H_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo Legion 5 Pro 16ACH6H PSREF Product Specifications, September 25 2023. Rows: "Memory Slots: Two DDR4 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 32GB DDR4-3200 offering". Processor
+    table: Ryzen 5 5600H (6C/12T), Ryzen 7 5800H (8C/16T). Adapter: 230W and 300W slim tip (3-pin). Ethernet (RJ-45) is listed in the ports diagram. Machine-type aliases (82xx) are from general knowledge,
+    not the PSREF document. Catalog review 2026-10-12: dropped aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read
+    from PSREF).'
+- model: Lenovo Legion 5 Pro 16ARH7H
+  vendor: Lenovo
+  aliases:
+  - Legion 5 Pro 16ARH7H
+  - Legion 5 Pro-16ARH7H
+  - Lenovo 16ARH7H
+  cpu_options:
+  - AMD Ryzen 5 6600H
+  - AMD Ryzen 7 6800H
+  - AMD Ryzen 9 6900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 32
+  storage: Two M.2 2280 PCIe 4.0 x4 slots (2280 up to 1 TB, 2242 up to 512 GB per the document)
+  ethernet: 'yes'
+  charger: 230 W or 300 W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/Legion/Legion_5_Pro_16ARH7H/Legion_5_Pro_16ARH7H_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo Legion 5 Pro 16ARH7H PSREF Product Specifications, December 25 2023. Rows: "Memory Slots: Two DDR5 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 32GB DDR5-4800 offering", "Memory
+    Type: DDR5-4800". Processor table: Ryzen 5 6600H (6C/12T), Ryzen 7 6800H (8C/16T), Ryzen 9 6900HX (8C/16T). Ethernet (RJ-45) is listed in the ports diagram. Adapter: 230W and 300W slim tip (3-pin).
+    Machine-type aliases (82xx) are from general knowledge, not the PSREF document. Catalog review 2026-10-12: dropped aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro,
+    and Lenovo machine-type codes not read from PSREF).'
+- model: Lenovo IdeaPad Gaming 3 15ACH6
+  vendor: Lenovo
+  aliases:
+  - IdeaPad Gaming 3 15ACH6
+  - IdeaPad Gaming 3-15ACH6
+  - Lenovo 15ACH6 IdeaPad
+  cpu_options:
+  - AMD Ryzen 5 5500H
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: null
+  storage: 'RTX 3060 models: two M.2 SSDs (2242 up to 512 GB, 2280 up to 1 TB); other models: two M.2 SSDs or one 2.5-inch HDD (up to 1 TB) plus one M.2 SSD'
+  ethernet: 'yes'
+  charger: 135 W or 170 W slim tip (3-pin) AC adapter
+  cooling_note: null
+  source_url: https://psref.lenovo.com/syspool/Sys/PDF/IdeaPad/IdeaPad_Gaming_3_15ACH6/IdeaPad_Gaming_3_15ACH6_Spec.PDF
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Lenovo IdeaPad Gaming 3 15ACH6 PSREF Product Specifications, December 13 2024. Rows: "Memory Slots: Two DDR4 SO-DIMM slots, dual-channel capable", "Max Memory: Up to 16GB DDR4-3200 offering" (a
+    test-result figure, not a hardware limit). Processor table: Ryzen 5 5500H (4C/8T), Ryzen 5 5600H (6C/12T), Ryzen 7 5800H (8C/16T). Ethernet (RJ-45) is listed in the ports diagram. Machine-type aliases
+    (82xx) are from general knowledge, not the PSREF document. Catalog review 2026-10-12: dropped aliases that could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and
+    Lenovo machine-type codes not read from PSREF). Catalog review 2026-10-12: max_memory_gb left null. PSREF''s "Up to 16GB" is, by Lenovo''s own footnote, based on the memory Lenovo tested, not a hardware
+    limit, and as a ceiling it would wrongly reject the model under a 32 GB minimum.'
+- model: Dell G15 5515
+  vendor: Dell
+  aliases:
+  - G15 5515
+  - Inspiron G15 5515
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: Two M.2 2230/2280 PCIe Gen3 x4 NVMe slots (2230 up to 1 TB, 2280 up to 2 TB) plus one M.2 2230 WiFi slot
+  ethernet: 'yes'
+  charger: 180 W or 240 W barrel (7.4 x 5.1 mm)
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual39563452-dell-g15-5515-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Dell G15 5515 Setup and Specifications, Rev. A05. Spec table rows: "Memory slots: Two SoDIMM slots", "Memory type: DDR4", "Maximum memory configuration: 32 GB". Processor table: Ryzen 5 5600H (6C/12T),
+    Ryzen 7 5800H (8C/16T), 45 W. Ports: RJ-45 Ethernet port is listed. Adapter table types: 180 W or 240 W barrel (7.4 x 5.1 mm). Catalog review 2026-10-12: dropped aliases that could match another model
+    (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF).'
+- model: Dell G15 5520
+  vendor: Dell
+  aliases:
+  - G15 5520
+  - Inspiron G15 5520
+  cpu_options:
+  - Intel Core i5-12500H
+  - Intel Core i7-12700H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 32
+  storage: One M.2 2230/2280 PCIe Gen3/Gen4 x4 NVMe slot (up to 1 TB for 2230) plus one M.2 2230 WiFi slot
+  ethernet: 'yes'
+  charger: 180 W or 240 W barrel (7.4 x 5.1 mm)
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual13802080-dell-g15-5520-setup-and-specifications.pdf?language=en-us&ps=true
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Dell G15 5520 Setup and Specifications, Rev. A03. Spec table rows: "Memory slots: Two SoDIMM slots", "Memory type: Dual-channel DDR5", "Maximum memory configuration: 32 GB". Processor table: i5-12500H
+    (12C/16T), i7-12700H (14C/20T), 45 W. Ports: RJ-45 Ethernet port is listed. Adapter table types: 180 W or 240 W barrel (7.4 x 5.1 mm). Catalog review 2026-10-12: dropped aliases that could match another
+    model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF).'
+- model: Dell G15 5525
+  vendor: Dell
+  aliases:
+  - G15 5525
+  - Inspiron G15 5525
+  cpu_options:
+  - AMD Ryzen 5 6600H
+  - AMD Ryzen 7 6800H
+  - AMD Ryzen 9 6900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 32
+  storage: One M.2 2230/2280 slot (2280 PCIe Gen4 x4 NVMe up to 2 TB) plus one M.2 2230 WiFi slot
+  ethernet: 'yes'
+  charger: 180 W or 240 W barrel (7.4 x 5.1 mm)
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual16186096-dell-g15-5525-setup-and-specifications.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Dell G15 5525 Setup and Specifications, Rev. A03. Spec table rows: "Memory slots: Two SoDIMM slots", "Memory type: DDR5", "Maximum memory configuration: 32 GB". Processor table: Ryzen 5 6600H (6C/12T),
+    Ryzen 7 6800H (8C/16T), Ryzen 9 6900HX (8C/16T), 45 W. Ports: RJ-45 Ethernet port is listed. Adapter table types: 180 W or 240 W barrel (7.4 x 5.1 mm). Catalog review 2026-10-12: dropped aliases that
+    could match another model (bare "Dell NNNN" numbers shared with Latitude/Inspiron/Vostro, and Lenovo machine-type codes not read from PSREF).'
+- model: Dell G15 5530
+  vendor: Dell
+  aliases:
+  - G15 5530
+  - Dell 5530 G15
+  - Dell G15 5530
+  cpu_options:
+  - Intel Core i5-13450HX
+  - Intel Core i7-13650HX
+  - Intel Core i7-13700HX
+  - Intel Core i9-13900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 32
+  storage: Two M.2 2230/2280 PCIe Gen4 x4 NVMe slots (2230 up to 1 TB, 2280 up to 2 TB) plus one M.2 2230 WiFi slot
+  ethernet: 'yes'
+  charger: 180 W, 240 W or 330 W barrel (7.4 x 5.1 mm)
+  cooling_note: null
+  source_url: https://dl.dell.com/content/manual2618121-dell-g15-5530-owner-s-manual.pdf?language=en-us
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Dell G15 5530 Owner''s Manual, Rev. A10 (the memory speed row reads "DDR5 4800 MT/s"). Spec table rows: "Memory slots: Two SoDIMM slots", "Memory type: DDR5", "Maximum memory configuration: 32
+    GB". Processor table: i5-13450HX (10C/16T), i7-13650HX (14C/20T), i7-13700HX (16C/24T), i9-13900HX (24C/32T), 55 W. Ports: RJ-45 Ethernet port is listed. Adapter table types: 180 W, 240 W or 330 W barrel
+    (7.4 x 5.1 mm).'
+- model: HP Victus 16-e0xxx (AMD)
+  vendor: HP
+  aliases:
+  - Victus 16-e0
+  - Victus 16-e0xxx
+  - HP Victus 16 e0
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 'One or two M.2 2280 PCIe NVMe SSDs per the document ("Primary storage: PCIe, NVMe, M.2 2280 solid-state drives")'
+  ethernet: 'yes'
+  charger: 150 W or 200 W HP Smart AC adapter (4.5 mm)
+  cooling_note: null
+  source_url: http://h10032.www1.hp.com/ctg/Manual/c07595967.pdf
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'Victus by HP 16 Laptop PC (model numbers 16-e0xxx) Maintenance and Service Guide, First Edition May 2021. Rows: "Two SODIMM slots, dual-channel support", "DDR4-3200", supported configurations "32
+    GB (16 x 2)" and "16 GB (8 x 2)". Processors: "AMD Ryzen 7 5800H ... 8 core", "AMD Ryzen 5 5600H ... 6 core". Ports: "RJ-45/network jack: Integrated 10/100/1000 NIC".'
+- model: HP Omen 16-c0xxx (AMD)
+  vendor: HP
+  aliases:
+  - Omen 16-c0
+  - OMEN by HP 16-c0
+  - HP Omen 16 c0
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  - AMD Ryzen 9 5900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: 'One or two M.2 2280 PCIe NVMe SSDs per the document ("Primary storage: PCIe, NVMe, M.2 2280 solid-state drives")'
+  ethernet: 'yes'
+  charger: 150 W, 200 W or 230 W HP Smart AC adapter (4.5 mm)
+  cooling_note: null
+  source_url: https://kaas.hpcloud.hp.com/pdf-public/pdf_12140762_en-US-1.pdf
+  verification: verified
+  verified_on: '2026-10-12'
+  note: 'OMEN by HP 16 Laptop PC (model numbers 16-c0xxx) Maintenance and Service Guide, First Edition May 2021. Rows: "Two SODIMM slots, dual-channel support", "DDR4-3200", supported configurations "32
+    GB (16 x 2)" and "16 GB (8 x 2)". Processors: "AMD Ryzen 9 5900HX ... 8 core, 45W", "AMD Ryzen 7 5800H ... 8 core", "AMD Ryzen 5 5600H ... 6 core". The Intel Omen 16-b0xxx / 16-c0xxx Intel variants
+    are different models. Ports: "RJ-45/network jack: Integrated 10/100/1000 NIC".'
+- model: ASUS ROG Zephyrus G14 GA401
+  vendor: ASUS
+  aliases:
+  - Zephyrus G14 GA401
+  - ROG Zephyrus G14 GA401
+  - GA401IV
+  - GA401QM
+  - GA401QE
+  - GA401IU
+  - GA401II
+  - GA401QC
+  cpu_options:
+  - AMD Ryzen 7 4800HS
+  - AMD Ryzen 9 4900HS
+  - AMD Ryzen 7 5800HS
+  - AMD Ryzen 9 5900HS
+  - AMD Ryzen 5 4600HS
+  memory_slots: 1
+  soldered_memory_gb:
+  - 8
+  - 16
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: dongle
+  charger: 180 W AC adapter (20 V, 9 A) on the GA401QM page
+  cooling_note: null
+  source_url: https://rog.asus.com/us/laptops/rog-zephyrus/2021-rog-zephyrus-g14-series/spec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: 'Slot and memory rows were read from ASUS pages (GA401QM: "16GB DDR4 on board / 16GB DDR4-3200 SO-DIMM / Max Capacity: 32GB"; "1x DDR4 SO-DIMM slot"; "Ryzen 9 5900HS"), but the CPU list for the
+    whole model family was not read from a complete multi-SKU table, so the CPU options below are partly from general knowledge. One user-accessible SO-DIMM slot plus soldered memory (8 or 16 GB; the 16
+    GB soldered figure is read, the 8 GB option is from general knowledge). No RJ-45 on the G14 (USB-C/dongle). Hard 1-slot model: the evaluator will reject it, catalogued so the rejection is explicit.'
+- model: ASUS ROG Zephyrus G14 GA402
+  vendor: ASUS
+  aliases:
+  - Zephyrus G14 GA402
+  - ROG Zephyrus G14 GA402
+  - GA402RJ
+  - GA402RK
+  - GA402RM
+  cpu_options:
+  - AMD Ryzen 7 6800HS
+  - AMD Ryzen 9 6900HS
+  memory_slots: 1
+  soldered_memory_gb:
+  - 8
+  - 16
+  memory_type: DDR5-4800
+  max_memory_gb: 24
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: dongle
+  charger: 180 W AC adapter (assumed, not read)
+  cooling_note: null
+  source_url: https://rog.asus.com/laptops/rog-zephyrus/rog-zephyrus-g14-2022-series/spec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Slot and memory rows were read from ASUS pages ("8GB DDR5 on board / 8GB DDR5-4800 SO-DIMM / Max 24GB"; "1x DDR5 SO-DIMM slot"), but the CPU list for the whole model family was not read from a complete
+    multi-SKU table, so the CPU options below are partly from general knowledge. One SO-DIMM slot plus soldered memory. The 2023 GA402N/GA402X (Ryzen 7 7735HS / 9 7940HS) are a different generation and
+    are not covered. No RJ-45.
+- model: ASUS ROG Zephyrus G15 GA503
+  vendor: ASUS
+  aliases:
+  - Zephyrus G15 GA503
+  - ROG Zephyrus G15 GA503
+  - GA503QM
+  - GA503QR
+  - GA503QS
+  - GA503QC
+  cpu_options:
+  - AMD Ryzen 7 5800HS
+  - AMD Ryzen 9 5900HS
+  memory_slots: 1
+  soldered_memory_gb:
+  - 8
+  - 16
+  memory_type: DDR4-3200
+  max_memory_gb: 48
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: 'yes'
+  charger: 200 W AC adapter (assumed, not read)
+  cooling_note: null
+  source_url: https://rog.asus.com/laptops/rog-zephyrus/2021-rog-zephyrus-g15-series/spec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Slot and memory rows were read from ASUS pages ("16GB DDR4 on board + 16GB DDR4-3200 SO-DIMM, Max 48GB"; "1x DDR4 SO-DIMM slot"; RJ45 listed), but the CPU list for the whole model family was not
+    read from a complete multi-SKU table, so the CPU options below are partly from general knowledge. One SO-DIMM slot plus soldered memory (the 2021 GA503Q generation, DDR4). The 2022 GA503R is DDR5 with
+    Ryzen 9 6900HS and is not covered by this entry. Hard 1-slot model.
+- model: ASUS ROG Strix G15 G513
+  vendor: ASUS
+  aliases:
+  - Strix G15 G513
+  - ROG Strix G15 G513
+  - G513QR
+  - G513QM
+  - G513QY
+  - G513IH
+  - G513IE
+  - G513IC
+  - G513RC
+  - G513RM
+  - G513RW
+  cpu_options:
+  - AMD Ryzen 7 4800H
+  - AMD Ryzen 7 5800H
+  - AMD Ryzen 9 5900HX
+  - AMD Ryzen 5 5600H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: 'yes'
+  charger: 240 W or 280 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://rog.asus.com/laptops/rog-strix/rog-strix-g15-2021-series/spec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: 'Slot and memory rows were read from ASUS pages ("2x DDR4 SO-DIMM slots", max 32GB; CPUs seen: Ryzen 7 4800H and Ryzen 9 5900HX), but the CPU list for the whole model family was not read from a
+    complete multi-SKU table, so the CPU options below are partly from general knowledge. The G513R suffix machines (2022, 6800H/6900HX, DDR5) are a different generation and are not covered; do not match
+    them to this entry. The URL is the ROG Strix G15 2021 spec page; it was not re-fetched after the final search.'
+- model: ASUS TUF Gaming A15 FA506I (2020)
+  vendor: ASUS
+  aliases:
+  - TUF Gaming A15 FA506I
+  - TUF A15 FA506IU
+  - TUF A15 FA506IV
+  - TUF A15 FA506IH
+  - TUF A15 FA506II
+  - TUF A15 FA506IC
+  cpu_options:
+  - AMD Ryzen 5 4600H
+  - AMD Ryzen 7 4800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: 'yes'
+  charger: 150 W or 180 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://www.asus.com/ca-en/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a15/techspec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Slot and memory rows were read from ASUS pages (), but the CPU list for the whole model family was not read from a complete multi-SKU table, so the CPU options below are partly from general knowledge.
+    The ASUS FA506I page rendered no spec rows (only the FA506IH/IV/IU headers), so the slot count could not be read from ASUS for this generation. 2 slots / 32 GB are inferred from the FA506Q (2021) page
+    and general knowledge of this chassis. Do not treat as verified.
+- model: ASUS TUF Gaming A15 FA506Q (2021)
+  vendor: ASUS
+  aliases:
+  - TUF Gaming A15 FA506Q
+  - TUF A15 FA506QM
+  - TUF A15 FA506QR
+  - TUF A15 FA506QE
+  - TUF A15 FA506QC
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  - AMD Ryzen 9 5900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: 'yes'
+  charger: 150 W or 200 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://www.asus.com/nz/laptops/for-gaming/tuf-gaming/2021-asus-tuf-gaming-a15/techspec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Slot and memory rows were read from ASUS pages ("2x DDR4 SO-DIMM slots", max 32GB), but the CPU list for the whole model family was not read from a complete multi-SKU table, so the CPU options below
+    are partly from general knowledge. Same row appears on the 2021 TUF A15 refresh page.
+- model: ASUS TUF Gaming A15 FA507 (2022)
+  vendor: ASUS
+  aliases:
+  - TUF Gaming A15 FA507
+  - TUF A15 FA507RM
+  - TUF A15 FA507RE
+  - TUF A15 FA507RC
+  - TUF A15 FA507RR
+  - TUF A15 FA507RW
+  cpu_options:
+  - AMD Ryzen 5 6600H
+  - AMD Ryzen 7 6800H
+  - AMD Ryzen 9 6900HX
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR5-4800
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s); the page row count was not checked
+  ethernet: 'yes'
+  charger: 200 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://www.asus.com/laptops/for-gaming/tuf-gaming/asus-tuf-gaming-a15-2022/techspec/
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Slot and memory rows were read from ASUS pages ("2x DDR5 SO-DIMM slots", max 32GB), but the CPU list for the whole model family was not read from a complete multi-SKU table, so the CPU options below
+    are partly from general knowledge. FA507N/FA507X (2023) are a different generation and are not covered.
+- model: HP Omen 15-en0xxx (AMD)
+  vendor: HP
+  aliases:
+  - Omen 15-en0
+  - OMEN by HP 15-en0
+  - HP Omen 15 en0
+  cpu_options:
+  - AMD Ryzen 5 4600H
+  - AMD Ryzen 7 4800H
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: Up to two M.2 NVMe SSDs (not verified)
+  ethernet: 'yes'
+  charger: 150 W, 200 W or 230 W HP Smart AC adapter (assumed, not read)
+  cooling_note: null
+  source_url: https://support.hp.com/us-en/product/details/model/29074830
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: 'No usable HP document: the HP spec pages for the 15-en0000 returned 404 and the support-manuals page only offers a User Guide that does not state the slot count. Two SODIMM slots / 32 GB is typical
+    for the OMEN 15 chassis but was not read. CPU list is from general knowledge.'
+- model: Acer Nitro 5 AN515-45
+  vendor: Acer
+  aliases:
+  - Nitro 5 AN515-45
+  - Acer AN515-45
+  cpu_options:
+  - AMD Ryzen 5 5600H
+  - AMD Ryzen 7 5800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s) plus a 2.5-inch drive bay (not verified)
+  ethernet: 'yes'
+  charger: 135 W or 180 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://store.acer.com/en-us/nitro-5-gaming-laptop-an515-45-r7s0
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Only search snippets of the Acer store listing were seen ("2 memory slots, 32 GB max, DDR4"); the page itself and an Acer user manual or spec sheet were not read. CPU list is from general knowledge.
+- model: Acer Nitro 5 AN515-58
+  vendor: Acer
+  aliases:
+  - Nitro 5 AN515-58
+  - Acer AN515-58
+  cpu_options:
+  - Intel Core i5-12450H
+  - Intel Core i5-12500H
+  - Intel Core i7-12700H
+  - Intel Core i9-12900H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200/DDR5-4800 (varies by SKU)
+  max_memory_gb: 32
+  storage: M.2 NVMe SSD slot(s) (not verified)
+  ethernet: 'yes'
+  charger: 135 W or 180 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://store.acer.com/en-us/nitro-5-gaming-laptop-an515-58-74tl
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: Only search snippets of the Acer store listing were seen ("2 slots, 32 GB max, DDR4 or DDR5 depending on SKU"); one community post claimed 4 slots, which is unconfirmed and probably wrong. The Acer
+    page itself was not read. CPU list is from general knowledge (13th-gen i5-13500H / i7-13700H also exist on later SKUs).
+- model: MSI Katana GF66 11UX
+  vendor: MSI
+  aliases:
+  - Katana GF66 11UX
+  - Katana GF66 11UC
+  - Katana GF66 11UD
+  - Katana GF66 11UE
+  cpu_options:
+  - Intel Core i5-11400H
+  - Intel Core i7-11800H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: One or two M.2 NVMe SSD slots (not verified)
+  ethernet: 'yes'
+  charger: 180 W or 240 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://www.msi.com/Laptop/Katana-GF66-11UX/Specification
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: The MSI specification page returned HTTP 403 to curl and was not read in the browser; search snippets said "DDR4-3200, 2 slots, 64GB max". CPU list is from general knowledge. Do not trust the MS-1582
+    alias (not read from MSI).
+- model: MSI Katana GF66 12UX
+  vendor: MSI
+  aliases:
+  - Katana GF66 12UX
+  - Katana GF66 12UC
+  - Katana GF66 12UD
+  - Katana GF66 12UE
+  - Katana GF66 12UG
+  cpu_options:
+  - Intel Core i5-12450H
+  - Intel Core i7-12650H
+  - Intel Core i7-12700H
+  memory_slots: 2
+  soldered_memory_gb: null
+  memory_type: DDR4-3200
+  max_memory_gb: 64
+  storage: One or two M.2 NVMe SSD slots (not verified)
+  ethernet: 'yes'
+  charger: 180 W or 240 W barrel (assumed, not read)
+  cooling_note: null
+  source_url: https://www.msi.com/Laptop/Katana-GF66-12UX/Specification
+  verification: unverified
+  verified_on: '2026-10-12'
+  note: The MSI specification page returned HTTP 403 and was not read; search snippets said "DDR4-3200, 2 slots, 64GB max". CPU list is from general knowledge.

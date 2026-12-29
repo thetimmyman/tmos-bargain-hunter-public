@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% macro find(ev, key) %}{% for f in ev.findings or [] %}{% if f.key == key %}{{ caller(f) }}{% endif %}{% endfor %}{% endmacro %}
+{% block body %}
+<h1>Deal feed</h1>
+<form class="toolbar" method="get">
+  <select name="show" onchange="this.form.submit()">
+    <option value="deals" {{ 'selected' if show != 'rejected' }}>Matches &amp; review queue</option>
+    <option value="rejected" {{ 'selected' if show == 'rejected' }}>Rejected (why)</option>
+  </select>
+  <select name="tier" onchange="this.form.submit()">
+    <option value="">All tiers</option>
+    {% for t in TIERS %}<option value="{{ t }}" {{ 'selected' if tier == t }}>{{ t|capitalize }}</option>{% endfor %}
+  </select>
+  <select name="search" onchange="this.form.submit()">
+    <option value="0">All searches</option>
+    {% for s in searches %}<option value="{{ s.id }}" {{ 'selected' if search == s.id }}>{{ s.name }}</option>{% endfor %}
+  </select>
+  <span class="muted small">{{ rows|length }} listings</span>
+</form>
+{% if not rows %}
+<div class="panel muted">Nothing yet. Searches poll on their own schedule; see <a href="/performance">Performance</a> for the last run of each.</div>
+{% endif %}
+<div class="cards">
+{% for r in rows %}
+  {% set ev = r.evaluation or {} %}
+  <a class="card" href="/listings/{{ r.id }}" style="color:inherit;text-decoration:none">
+    {% if r.image_url %}<img src="{{ r.image_url }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+    <div class="body">
+      <div class="row">
+        <span class="tier {{ r.tier or ('reject' if r.decision == 'reject' else 'none') }}">{{ r.tier or r.decision }}</span>
+        {% if r.watched %}<span class="chip">watching</span>{% endif %}
+        {% if r.status != 'active' %}<span class="chip">{{ r.status }}</span>{% endif %}
+        <span class="spacer"></span>
+        {% if r.score is not none %}<span class="score">{{ r.score }}</span>{% endif %}
+      </div>
+      <div class="title">{{ ev.headline or r.title }}</div>
+      <div class="muted small">{{ r.title }}</div>
+      <div class="row">
+        <span class="price">{{ r.delivered|money }}</span>
+        <span class="muted small">delivered{% if not r.shipping_known %} (shipping ?){% endif %}</span>
+        {% for b in r.buying_options %}<span class="chip">{{ b|replace('_', ' ')|lower }}</span>{% endfor %}
+      </div>
+      <div class="small">
+        {% call(f) find(ev, 'cpu_cores') %}<span class="chip">{{ f.value }}</span> <span class="prov {{ f.provenance }}">{{ f.provenance }}</span>{% endcall %}
+        {% call(f) find(ev, 'ram_max') %}<span class="chip">max {{ f.value }}</span>{% endcall %}
+        {% call(f) find(ev, 'ram_slots') %}<span class="chip">{{ f.value }} slots</span>{% endcall %}
+      </div>
+      {% if r.decision == 'reject' %}<div class="small muted">Rejected: {{ r.reject_reason }}</div>{% endif %}
+      {% if ev.flags %}<div class="small" style="color:var(--review)">{{ ev.flags[:2]|join(' · ') }}</div>{% endif %}
+      <div class="row small muted"><span>{{ r.search_name }}</span><span class="spacer"></span><span>seen {{ r.first_seen_at|ago }}</span>
+        {% if ev.get('max_offer') is not none %}<span>· max {{ ev.max_offer|money }}</span>{% endif %}</div>
+    </div>
+  </a>
+{% endfor %}
+</div>
+{% endblock %}

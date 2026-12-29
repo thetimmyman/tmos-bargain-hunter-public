@@ -1,0 +1,421 @@
+[
+ {
+  "summary": {
+   "itemId": "v1|900000100001|0",
+   "title": "HP EliteBook 845 G8 Ryzen 7 PRO 5850U 14\" cracked screen for parts",
+   "price": {
+    "value": "48.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100001",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Powers on and boots to BIOS. Cracked LCD, otherwise fine. No SSD, no charger."
+  },
+  "age_minutes": 3
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100002|0",
+   "title": "Lenovo ThinkPad L14 Gen 2 AMD Ryzen 5 PRO 5650U no ssd",
+   "price": {
+    "value": "62.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100002",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Tested working, boots to BIOS. Missing SSD. Light scratches."
+  },
+  "age_minutes": 11
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100003|0",
+   "title": "Lenovo ThinkPad L14 Gen 1 AMD Ryzen 7 PRO 4750U untested",
+   "price": {
+    "value": "55.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100003",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Untested, sold as-is. No charger to test."
+  },
+  "age_minutes": 17
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100004|0",
+   "title": "HP ProBook 445 G7 Ryzen 3 4300U for parts",
+   "price": {
+    "value": "28.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100004",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Powers on."
+  },
+  "age_minutes": 22
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100005|0",
+   "title": "Lenovo ThinkPad L14 Gen 3 AMD Ryzen 5 PRO 5675U liquid damage",
+   "price": {
+    "value": "40.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100005",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Coffee spill, does not power on."
+  },
+  "age_minutes": 26
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100006|0",
+   "title": "HP EliteBook 845 G9 Ryzen 7 PRO 6850U broken hinge",
+   "price": {
+    "value": "97.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE",
+    "BEST_OFFER"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100006",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "15.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Boots to Windows. Left hinge broken. Battery will not hold a charge."
+  },
+  "age_minutes": 31
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100007|0",
+   "title": "Keyboard for HP EliteBook 845 G8",
+   "price": {
+    "value": "19.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100007",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": ""
+  },
+  "age_minutes": 40
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100008|0",
+   "title": "HP EliteBook 835 G8 AMD Ryzen 7 laptop for parts",
+   "price": {
+    "value": "58.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100008",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   }
+  },
+  "detail": {
+   "description": "Powers on, BIOS locked."
+  },
+  "age_minutes": 45
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100009|0",
+   "title": "Lenovo ThinkPad L14 Gen 4 AMD Ryzen 7 PRO 7730U bad screen",
+   "price": {
+    "value": "79.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "AUCTION"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100009",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "currentBidPrice": {
+    "value": "41.00",
+    "currency": "USD"
+   },
+   "bidCount": 3,
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Powers on, external display works, LCD dead."
+  },
+  "age_minutes": 52,
+  "ends_in_hours": 6
+ },
+ {
+  "summary": {
+   "itemId": "v1|900000100010|0",
+   "title": "Dell Latitude 5511 i7-10850H 32GB for parts",
+   "price": {
+    "value": "70.00",
+    "currency": "USD"
+   },
+   "buyingOptions": [
+    "FIXED_PRICE"
+   ],
+   "condition": "For parts or not working",
+   "conditionId": "7000",
+   "itemWebUrl": "https://example.invalid/itm/900000100010",
+   "categories": [
+    {
+     "categoryId": "177"
+    }
+   ],
+   "seller": {
+    "username": "synthetic_seller",
+    "feedbackPercentage": "99.4",
+    "feedbackScore": 840
+   },
+   "itemLocation": {
+    "country": "US",
+    "city": "Springfield"
+   },
+   "shippingOptions": [
+    {
+     "shippingCost": {
+      "value": "12.00",
+      "currency": "USD"
+     }
+    }
+   ]
+  },
+  "detail": {
+   "description": "Powers on and boots to BIOS. Cracked palmrest."
+  },
+  "age_minutes": 60
+ }
+]

@@ -1,0 +1,156 @@
+{% extends "base.html" %}
+{% block title %}{{ l.title }}{% endblock %}
+{% block body %}
+{% set best = matches[0] if matches else None %}
+{% set ev = best.evaluation if best else {} %}
+<div class="row">
+  {% if best %}<span class="tier {{ best.tier or ('reject' if best.decision == 'reject' else 'none') }}">{{ best.tier or best.decision }}</span>{% endif %}
+  {% if l.status != 'active' %}<span class="chip">{{ l.status }}</span>{% endif %}
+  <span class="spacer"></span>
+  {% if best and best.score is not none %}<span class="score">{{ best.score }}/100</span>{% endif %}
+</div>
+<h1>{{ ev.headline or l.title }}</h1>
+<p class="muted">{{ l.title }}</p>
+{% if stale %}<div class="notice warn">Listing data last refreshed {{ l.last_seen_at|ago }} — check eBay for the current price and availability.</div>{% endif %}
+<div class="row" style="margin-bottom:14px">
+  <a class="btn primary" href="{{ l.url }}" target="_blank" rel="noopener">Open on eBay</a>
+  <form class="inline" method="post" action="/listings/{{ l.id }}/watch">
+    <input type="hidden" name="on" value="{{ '0' if l.watched else '1' }}">
+    <button>{{ 'Unwatch' if l.watched else 'Add to watchlist' }}</button>
+  </form>
+  {% if best %}
+  <form class="inline" method="post" action="/listings/{{ l.id }}/feedback">
+    <input type="hidden" name="search_id" value="{{ best.search_id }}">
+    <button name="value" value="false_positive">Not a deal (false positive)</button>
+    <button name="value" value="good">Good find</button>
+  </form>{% if best.feedback %}<span class="chip">marked {{ best.feedback|replace('_', ' ') }}</span>{% endif %}
+  {% endif %}
+</div>
+
+<div class="grid2">
+<div class="panel">
+  <h2 style="margin-top:0">Pricing</h2>
+  <div class="kv">
+    <div>Delivered</div><div class="price">{{ l.delivered|money }}{% if not l.shipping_known %} <span class="small muted">shipping not reported</span>{% endif %}</div>
+    <div>Item / bid</div><div>{{ l.price|money }}{% if l.current_bid %} · current bid {{ l.current_bid|money }} ({{ l.bid_count or 0 }} bids){% endif %}</div>
+    <div>Shipping</div><div>{{ l.shipping_cost|money if l.shipping_known else '?' }}</div>
+    <div>Listing type</div><div>{% for b in l.buying_options %}<span class="chip">{{ b|replace('_', ' ')|lower }}</span>{% endfor %}</div>
+    {% if l.item_end_at %}<div>Ends</div><div>{{ l.item_end_at.strftime('%a %d %b %H:%M UTC') }} ({{ l.item_end_at|ago }})</div>{% endif %}
+    {% if ev.get('expected_value') is not none %}<div>Risk-adjusted value</div><div>{{ ev.expected_value|money }}</div>{% endif %}
+    {% if ev.get('max_offer') is not none %}<div>Recommended max</div><div><b>{{ ev.max_offer|money }}</b> delivered{% if l.shipping_known %} (≈ {{ (ev.max_offer - (l.shipping_cost or 0)|float)|money }} item){% endif %}</div>{% endif %}
+    {% for k, v in (ev.extra_costs or {}).items() %}<div>Expected extra</div><div>{{ k }}: {{ v|money }}</div>{% endfor %}
+  </div>
+  {% if history|length > 1 %}
+  <h2>Price history</h2>
+  <div class="tablewrap" tabindex="0"><table>{% for h in history %}<tr><td>{{ h.observed_at.strftime('%d %b %H:%M') }}</td><td>{{ h.price|money }}</td><td>ship {{ h.shipping_cost|money }}</td>{% if h.current_bid %}<td>bid {{ h.current_bid|money }}</td>{% endif %}</tr>{% endfor %}</table></div>
+  {% endif %}
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">Hardware &amp; evidence</h2>
+  <div class="tablewrap" tabindex="0"><table>
+  {% for f in ev.findings or [] %}
+    <tr><td class="muted">{{ f.label }}</td><td>{{ f.value if f.value is not none else '—' }}{% if f.detail %}<div class="small muted">{{ f.detail if not f.detail.startswith('http') else '' }}{% if f.detail.startswith('http') %}<a href="{{ f.detail }}" target="_blank" rel="noopener">source</a>{% endif %}</div>{% endif %}</td>
+      <td><span class="prov {{ f.provenance }}">{{ f.provenance }}</span></td></tr>
+  {% endfor %}
+  </table></div>
+  <p class="small muted">verified = manufacturer documentation in the catalog · seller = stated in the listing · inferred = derived, not stated · unknown = not available</p>
+</div>
+</div>
+
+{% if ev.risks or ev.flags %}
+<div class="panel">
+  <h2 style="margin-top:0">Risks and open questions</h2>
+  <ul>{% for x in ev.flags or [] %}<li>{{ x }}</li>{% endfor %}{% for x in ev.risks or [] %}<li>{{ x }}</li>{% endfor %}</ul>
+</div>
+{% endif %}
+
+{% if ev.score_factors %}
+<div class="panel">
+  <h2 style="margin-top:0">Score breakdown</h2>
+  <div class="tablewrap" tabindex="0"><table><tr><th>Factor</th><th>Score</th><th>Weight</th><th></th></tr>
+  {% for f in ev.score_factors %}<tr><td>{{ f.label }}</td><td>{{ f.score }}</td><td>{{ '%.0f'|format(f.weight * 100) }}%</td>
+    <td style="width:40%"><div class="bar"><span style="width:{{ f.score }}%"></span></div></td></tr>{% endfor %}
+  </table></div>
+  <p class="small muted">Weights and tier thresholds are in Settings → scoring.</p>
+</div>
+{% endif %}
+
+{% for a in analyses %}
+<div class="panel">
+  <h2 style="margin-top:0">AI review <span class="prov inferred">ai-inferred · {{ a.model or '' }}</span></h2>
+  {% if a.status == 'done' %}
+    {% set r = a.result %}
+    <p>{{ r.summary }}</p>
+    <div class="kv">
+      <div>Board works (estimate)</div><div>{{ '%.0f%%'|format(r.board_functional_probability * 100) if r.board_functional_probability is not none else '—' }}</div>
+      <div>ID confidence</div><div>{{ '%.0f%%'|format(r.hardware_id_confidence * 100) if r.hardware_id_confidence is not none else '—' }}</div>
+      <div>Board-only suitability</div><div>{{ r.motherboard_only_suitability }}</div>
+      <div>Missing</div><div>{{ (r.missing_components or [])|join(', ') or '—' }}</div>
+      <div>Extra costs</div><div>{% for c in r.expected_additional_costs or [] %}{{ c.item }} {{ c.usd|money }}{% if not loop.last %}, {% endif %}{% endfor %}</div>
+      <div>Concerns</div><div>{{ (r.concerns or [])|join('; ') or '—' }}</div>
+    </div>
+    <p class="small muted">Heuristic estimates from the listing text, not calibrated against outcomes.</p>
+  {% else %}<p class="muted">{{ a.status }}{% if a.error %}: {{ a.error }}{% endif %}</p>{% endif %}
+</div>
+{% endfor %}
+
+<div class="grid2">
+<div class="panel">
+  <h2 style="margin-top:0">Listing</h2>
+  <div class="kv">
+    <div>Condition</div><div>{{ l.condition or '—' }}</div>
+    {% if l.condition_description %}<div>Seller notes</div><div>{{ l.condition_description }}</div>{% endif %}
+    <div>Seller feedback</div><div>{{ l.seller_feedback_pct or '?' }}% · {{ l.seller_feedback_score or '?' }}</div>
+    <div>Location</div><div>{{ l.location_city or '' }} {{ l.location_postal or '' }} {{ l.location_country or '' }}</div>
+    <div>First seen</div><div>{{ l.first_seen_at|ago }}{% if l.item_created_at %} (listed {{ l.item_created_at|ago }}){% endif %}</div>
+    <div>Last seen</div><div>{{ l.last_seen_at|ago }}</div>
+  </div>
+  {% if l.aspects %}<h2>Item specifics <span class="prov seller">seller</span></h2>
+  <div class="kv">{% for k, v in l.aspects.items() %}<div>{{ k }}</div><div>{{ v|join(', ') }}</div>{% endfor %}</div>{% endif %}
+  {% if l.description %}<details><summary>Description</summary><pre style="white-space:pre-wrap">{{ l.description }}</pre></details>{% endif %}
+  {% if l.image_urls %}<details><summary>Photos ({{ l.image_urls|length }})</summary>
+    <div class="cards">{% for u in l.image_urls %}<a href="{{ u }}" target="_blank" rel="noopener"><img src="{{ u }}" loading="lazy" referrerpolicy="no-referrer" style="width:100%;border-radius:8px"></a>{% endfor %}</div></details>{% endif %}
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">Matched searches</h2>
+  <div class="tablewrap" tabindex="0"><table>{% for m in matches %}<tr><td><a href="/searches/{{ m.search_id }}">{{ m.search_name }}</a></td><td>{{ m.decision }}</td><td>{{ m.score if m.score is not none else '' }}</td><td class="small muted">{{ m.reject_reason or '' }}</td></tr>{% endfor %}</table></div>
+  <h2>Alerts</h2>
+  {% if not notes %}<p class="muted small">None sent.</p>{% endif %}
+  <div class="tablewrap" tabindex="0"><table>{% for n in notes %}<tr><td>{{ n.kind }}</td><td>{{ n.status }}</td><td class="small">{{ n.sent_at|ago if n.sent_at else '' }}{% if n.latency_ms %} · {{ '%.1f'|format(n.latency_ms / 1000) }}s after discovery{% endif %}</td><td class="small muted">{{ n.error or '' }}</td></tr>{% endfor %}</table></div>
+  {% if l.watched %}
+  <h2>Watchlist</h2>
+  <form method="post" action="/listings/{{ l.id }}/watch">
+    <input type="hidden" name="on" value="1">
+    <div class="field"><label>Note</label><input name="note" value="{{ l.watch_note or '' }}"></div>
+    <div class="field"><label>Target price</label><input name="target_price" inputmode="decimal" value="{{ l.target_price or '' }}"></div>
+    <button>Save</button>
+  </form>
+  {% endif %}
+</div>
+</div>
+
+<div class="panel">
+  <h2 style="margin-top:0">Outcome</h2>
+  <p class="small muted">Recording what happened calibrates which models and listing patterns work out.</p>
+  {% set o = outcome or {} %}
+  <form method="post" action="/listings/{{ l.id }}/outcome">
+    <div class="grid2">
+      <div class="field"><label>Decision</label><select name="decision">{% for d in ['purchased', 'rejected', 'missed'] %}<option {{ 'selected' if o.decision == d }}>{{ d }}</option>{% endfor %}</select></div>
+      <div class="field"><label>Purchase price (delivered)</label><input name="purchase_price" inputmode="decimal" value="{{ o.purchase_price or '' }}"></div>
+      <div class="field"><label>Additional expenses</label><input name="extra_costs" inputmode="decimal" value="{{ o.extra_costs or '' }}"></div>
+      <div class="field"><label>Condition on arrival</label><input name="arrival_condition" value="{{ o.arrival_condition or '' }}"></div>
+      <div class="field"><label>Booted</label><select name="booted"><option value="">?</option><option value="yes" {{ 'selected' if o.booted == true }}>yes</option><option value="no" {{ 'selected' if o.booted == false }}>no</option></select></div>
+      <div class="field"><label>Actual RAM (GB)</label><input name="actual_ram_gb" inputmode="numeric" value="{{ o.actual_ram_gb or '' }}"></div>
+      <div class="field"><label>Linux OK</label><select name="linux_ok"><option value="">?</option><option value="yes" {{ 'selected' if o.linux_ok == true }}>yes</option><option value="no" {{ 'selected' if o.linux_ok == false }}>no</option></select></div>
+      <div class="field"><label>Benchmark</label><input name="benchmark" value="{{ o.benchmark or '' }}"></div>
+      <div class="field"><label>Idle W</label><input name="idle_watts" inputmode="decimal" value="{{ o.idle_watts or '' }}"></div>
+      <div class="field"><label>Load W</label><input name="load_watts" inputmode="decimal" value="{{ o.load_watts or '' }}"></div>
+    </div>
+    <div class="field"><label>Long-term reliability</label><input name="reliability_note" value="{{ o.reliability_note or '' }}"></div>
+    <div class="field"><label>Notes</label><textarea name="notes" style="min-height:60px">{{ o.notes or '' }}</textarea></div>
+    <button class="primary">Save outcome</button>
+  </form>
+</div>
+{% endblock %}
